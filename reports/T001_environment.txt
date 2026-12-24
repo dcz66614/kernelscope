@@ -1,0 +1,26 @@
+P064 KernelScope T001 environment report
+date_utc: 2026-12-23T15:42:36Z
+workspace: /home/hatch/workspace/p064-establishment/P064-kernelscope
+--- python ---
+Python 3.12.3
+pip 24.0 from /home/hatch/workspace/p064-establishment/P064-kernelscope/.venv/lib/python3.12/site-packages/pip (python 3.12)
+Linux-7.0.0-58-generic-x86_64-with-glibc2.39
+/home/hatch/workspace/p064-establishment/P064-kernelscope/.venv/bin/python
+git version 2.43.0
+--- cpu/mem/disk ---
+4
+               total        used        free      shared  buff/cache   available
+Mem:            7997        6257         157         207        2124        1739
+/dev/mapper/rv  150G  101G   46G  69% /home/hatch
+--- key packages ---
+numpy 2.5.5
+scipy 1.18.1
+pandas 3.1.2
+streamlit 1.69.0
+plotly 7.2.0
+pytest 9.2.0
+ruff 0.17.8
+--- pip check ---
+No broken requirements found.
+--- import smoke ---
+1.0.0 kernelscope-algo/1.0.0

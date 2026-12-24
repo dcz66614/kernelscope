@@ -1,0 +1,24 @@
+id,requirement,evidence,status
+FR01,synthetic presets,data/synthetic.py; test_synthetic_truth,PARTIAL (KS-F semantics amended SPEC1.1)
+FR02,CSV/JSON import validation,io/; test_io/test_validate,PASS
+FR03,model assumption confirm,validate+decay; renorm key per-input (R1 P2-1 fix),PASS
+FR04,Volterra operator + oracle,core/volterra.py; G-K7 2.22e-16,PASS
+FR05,regularized inversion,core/inversion.py QR stacked; alpha=1.4 SPEC1.1,PASS except G-K2 accuracy FAIL
+FR06,sensitivity gate,1.05x neighbourhood; envelope band text fixed,PASS
+FR07,decay gate,core/decay.py,PASS
+FR08,long-time reconstruction,core/reconstruct.py; G-K4,PASS (noiseless only)
+FR09,correlation spectrum,core/spectrum.py; t0!=0 rejected,PASS
+FR10,export round-trip,report/build_report.py; preview=payload,PASS
+FR11,offline local,netns test T012,PASS
+FR12,five-tab Playwright screenshots,screenshots/ 5 PNG + README,PASS (R1 fix)
+FR13,seed reproducibility,G-K8 12 fixtures,PASS
+G-K1,noiseless <=5%,max 1.00% 30/30,PASS
+G-K2,60dB <=5%,gate 3/12 over max 6.24%,FAIL archived
+G-K3,40dB <=10% or reject,"0 violations, 0/12 allowed",PASS
+G-K4,reconstruction RMSE <=5%,max 0.616%,PASS
+G-K5,spectrum L2 <=5%,0.968%,PASS
+G-K6,false allow = 0,0/54,PASS
+G-K7,oracle <=1e-10,2.22e-16,PASS
+G-K8,repro <=1e-10,12 fixtures diff 0,PASS
+G-K9,P95<2s <512MiB,P95 1.19s 154MiB (post-QR repro),PASS
+G-K10,offline/0 human/no telemetry,netns PASS,PASS

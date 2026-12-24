@@ -1,0 +1,2902 @@
+{
+  "schema": "kernelscope.gate-summary/v1",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+    "numpy": "2.5.5"
+  },
+  "n_fixtures": 108,
+  "allow_rates": {
+    "clean_KS_A": {
+      "allowed": 10,
+      "n": 10
+    },
+    "clean_KS_B": {
+      "allowed": 10,
+      "n": 10
+    },
+    "clean_KS_C": {
+      "allowed": 10,
+      "n": 10
+    },
+    "clean_KS_ABC": {
+      "allowed": 30,
+      "n": 30
+    },
+    "noise60_KS_ABC": {
+      "allowed": 0,
+      "n": 12
+    },
+    "noise40_KS_ABC": {
+      "allowed": 0,
+      "n": 12
+    },
+    "rejection_DEF_all": {
+      "allowed": 0,
+      "n": 54
+    }
+  },
+  "gates": {
+    "G-K1": {
+      "status": "PASS",
+      "criterion": "clean KS-A/B/C kernel rel L2 <= 5%, cond <= 1e8",
+      "n": 30,
+      "max_kernel_error": 0.009973410090614004,
+      "mean_kernel_error": 0.0030181567221262656,
+      "max_condition_number": 79245.93170293239,
+      "allowed": 30,
+      "per_family_max_error": {
+        "KS-A": 0.0047414175835797275,
+        "KS-B": 0.008905714634799076,
+        "KS-C": 0.009973410090614004
+      }
+    },
+    "G-K2": {
+      "status": "FAIL",
+      "criterion": "60 dB KS-A/B/C kernel rel L2 <= 5% per fixture",
+      "n": 12,
+      "max_kernel_error": 0.06241003399458975,
+      "mean_kernel_error": 0.03315920961254202,
+      "over_gate": [
+        {
+          "fixture_id": "KS-A-02-n60",
+          "kernel_error": 0.05282290761187919,
+          "status": "REJECT_REGULARIZATION_UNSTABLE",
+          "sensitivity_diff": 0.848381944774402
+        },
+        {
+          "fixture_id": "KS-B-02-n60",
+          "kernel_error": 0.06233606780996789,
+          "status": "REJECT_REGULARIZATION_UNSTABLE",
+          "sensitivity_diff": 0.6255618319573496
+        },
+        {
+          "fixture_id": "KS-C-03-n60",
+          "kernel_error": 0.06241003399458975,
+          "status": "REJECT_REGULARIZATION_UNSTABLE",
+          "sensitivity_diff": 1.0396209801046243
+        }
+      ],
+      "allowed": 0,
+      "sensitivity_rejected": 12,
+      "note": "FAIL is the measured outcome under SPEC 1.1 / ADR-010 (robust GCV alpha=1.4 ratified, BOOK 5.5 ||D2 a|| penalty q=1, knot gap 0.010*t_max; KS-C calibration approved, KS-F per amended section 11.1): over-gate fixtures are sensitivity-rejected, not extrapolated, but the per-fixture 5% error gate itself is not met. Archived as FAIL (final review R2 FINAL_VERDICT: FAIL); PASS would need a future SPEC 2.0 decision."
+    },
+    "G-K3": {
+      "status": "PASS",
+      "criterion": "40 dB kernel rel L2 <= 10% or rejected",
+      "n": 12,
+      "max_kernel_error": 0.38390280498503004,
+      "allowed": 0,
+      "allowed_ids": [],
+      "violations": []
+    },
+    "G-K4": {
+      "status": "PASS",
+      "criterion": "gate-passing reconstruction RMSE <= 5% to 5x",
+      "n_gate_passing": 30,
+      "max_rmse_full": 0.005511680723310508,
+      "max_rmse_extrapolation": 0.00616374923693737
+    },
+    "G-K5": {
+      "status": "PASS",
+      "criterion": "spectrum normalized L2 <= 5% (true spectrum > 5% peak)",
+      "n_gate_passing": 30,
+      "max_spectrum_error_rectangular": 0.009678573789520382,
+      "max_spectrum_error_hann": 0.00425422096422352,
+      "min_mask_points": 8,
+      "median_mask_points": 26.5
+    },
+    "G-K6": {
+      "status": "PASS",
+      "criterion": "non-decaying/ill-conditioned false allows = 0 (>=20 fixtures)",
+      "n_rejection_fixtures": 54,
+      "false_allows": 0,
+      "clean_KS_F_allowed": 0,
+      "noise_KS_F_allowed": 0
+    },
+    "G-K7": {
+      "status": "PASS",
+      "criterion": "Volterra matrix vs independent double-loop Oracle <= 1e-10",
+      "max_abs_diff": 2.220446049250313e-16
+    },
+    "G-K8": {
+      "status": "PASS",
+      "criterion": "same-seed rerun max abs diff <= 1e-10",
+      "KS-A-01": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-A-02-n60": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-B-01": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-B-02-n60": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-C-01": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-C-01-n60": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-D-01": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-D-02": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-E-01": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-E-02": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-F-01": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "KS-F-02": {
+        "max_abs_kernel_diff": 0.0,
+        "max_abs_correlation_diff": 0.0
+      },
+      "max_abs_diff": 0.0
+    },
+    "G-K9": {
+      "status": "PASS",
+      "criterion": "512-point 5x pipeline P95 < 2s, peak RSS < 512MiB",
+      "runs": 25,
+      "median_seconds": 1.0302877139999964,
+      "p95_seconds": 1.1892861310000171,
+      "max_seconds": 1.4982154859999355,
+      "peak_rss_mib": 154.37109375
+    },
+    "G-K10": {
+      "status": "PASS",
+      "criterion": "offline start/run/export, 0 humans, no telemetry/API/LLM/GPU",
+      "method": "unshare -rn network namespace, loopback only, no external route",
+      "static": {
+        "network_import_hits": [],
+        "gather_usage_stats_false": true,
+        "server_address_loopback": true,
+        "server_headless": true
+      },
+      "inner": {
+        "external_connect": "blocked: OSError",
+        "apptest_exception": [],
+        "apptest_tabs": [
+          "\u6570\u636e\u68c0\u67e5",
+          "\u8bb0\u5fc6\u6838\u53cd\u6f14",
+          "\u8870\u51cf\u5224\u5b9a",
+          "\u957f\u65f6\u91cd\u5efa\u4e0e\u9891\u8c31",
+          "\u5bfc\u51fa\u4e0e\u62a5\u544a"
+        ],
+        "apptest_plotly_charts": 6,
+        "apptest_downloads": [
+          "\u4e0b\u8f7d analysis.json",
+          "\u4e0b\u8f7d kernel.csv",
+          "\u4e0b\u8f7d correlation_reconstructed.csv",
+          "\u4e0b\u8f7d spectrum.csv"
+        ],
+        "export_files": [
+          "analysis.json",
+          "correlation_reconstructed.csv",
+          "kernel.csv",
+          "spectrum.csv"
+        ],
+        "streamlit_healthz_status": 200
+      }
+    }
+  },
+  "overall": "FAIL",
+  "fixtures": [
+    {
+      "fixture_id": "KS-A-01",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.001504240543607012,
+      "condition_number": 75108.4238735139,
+      "sensitivity_diff": 2.1478114050842026e-05,
+      "tail_ratio": 0.00024665451494578275,
+      "true_tail_ratio": 0.00024650960868900096,
+      "decay_time": 0.7000000000000001
+    },
+    {
+      "fixture_id": "KS-A-02",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.004167412429937942,
+      "condition_number": 74036.12611739655,
+      "sensitivity_diff": 6.53344146210025e-05,
+      "tail_ratio": 7.620180097925164e-08,
+      "true_tail_ratio": 7.638353867785141e-08,
+      "decay_time": 0.4
+    },
+    {
+      "fixture_id": "KS-A-03",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.001079899990088013,
+      "condition_number": 64407.517018676655,
+      "sensitivity_diff": 7.037728600994839e-06,
+      "tail_ratio": 0.0012629546888024287,
+      "true_tail_ratio": 0.0012625481993559788,
+      "decay_time": 1.7
+    },
+    {
+      "fixture_id": "KS-A-04",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0009210021905017327,
+      "condition_number": 57048.857094937644,
+      "sensitivity_diff": 7.174852970268721e-06,
+      "tail_ratio": 0.00024703068725264913,
+      "true_tail_ratio": 0.0002469414548326874,
+      "decay_time": 1.401174168297456
+    },
+    {
+      "fixture_id": "KS-A-05",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0031892215965538635,
+      "condition_number": 59731.9128153947,
+      "sensitivity_diff": 2.027101461509419e-05,
+      "tail_ratio": 1.119840347036908e-06,
+      "true_tail_ratio": 1.1179125769263205e-06,
+      "decay_time": 0.5750000000000001
+    },
+    {
+      "fixture_id": "KS-A-06",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0015033578525680536,
+      "condition_number": 68592.60539624012,
+      "sensitivity_diff": 3.082896098219947e-05,
+      "tail_ratio": 0.00024664781619717377,
+      "true_tail_ratio": 0.00024650960868900096,
+      "decay_time": 1.05
+    },
+    {
+      "fixture_id": "KS-A-07",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.001966883772130817,
+      "condition_number": 60691.47920150634,
+      "sensitivity_diff": 4.1224766154501844e-05,
+      "tail_ratio": 4.857934413748544e-05,
+      "true_tail_ratio": 4.853839060836643e-05,
+      "decay_time": 0.8999999999999999
+    },
+    {
+      "fixture_id": "KS-A-08",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0014912018534977394,
+      "condition_number": 21079.517689835877,
+      "sensitivity_diff": 1.0017238230866475e-05,
+      "tail_ratio": 0.00024652903280194643,
+      "true_tail_ratio": 0.00024650960868900096,
+      "decay_time": 1.4000000000000001
+    },
+    {
+      "fixture_id": "KS-A-09",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0047414175835797275,
+      "condition_number": 70171.86185675641,
+      "sensitivity_diff": 1.8803343347856947e-05,
+      "tail_ratio": 3.210475668847846e-05,
+      "true_tail_ratio": 3.203845449395403e-05,
+      "decay_time": 0.4411764705882353
+    },
+    {
+      "fixture_id": "KS-A-10",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0011364528730995443,
+      "condition_number": 18541.150246514706,
+      "sensitivity_diff": 2.2044895741158632e-05,
+      "tail_ratio": 0.0009609358966387293,
+      "true_tail_ratio": 0.0009609678581213329,
+      "decay_time": 2.0500000000000003
+    },
+    {
+      "fixture_id": "KS-B-01",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.004030752653790488,
+      "condition_number": 62147.37078408508,
+      "sensitivity_diff": 9.683512441475575e-05,
+      "tail_ratio": 0.007557338171253082,
+      "true_tail_ratio": 0.007548336103283028,
+      "decay_time": 1.545
+    },
+    {
+      "fixture_id": "KS-B-02",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.008905714634799076,
+      "condition_number": 74423.93281159848,
+      "sensitivity_diff": 0.0001552170873777551,
+      "tail_ratio": 0.0038227086104959743,
+      "true_tail_ratio": 0.00381021862381334,
+      "decay_time": 0.755
+    },
+    {
+      "fixture_id": "KS-B-03",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.003399556526919456,
+      "condition_number": 37463.49826662557,
+      "sensitivity_diff": 2.5652738819921374e-05,
+      "tail_ratio": 0.007545044153186265,
+      "true_tail_ratio": 0.007538121210144015,
+      "decay_time": 2.05
+    },
+    {
+      "fixture_id": "KS-B-04",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.004035286750974467,
+      "condition_number": 49752.460309554386,
+      "sensitivity_diff": 0.00012051115793570314,
+      "tail_ratio": 0.0027692072616480106,
+      "true_tail_ratio": 0.002765756032419787,
+      "decay_time": 1.2152641878669275
+    },
+    {
+      "fixture_id": "KS-B-05",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.003245003072919614,
+      "condition_number": 42812.19674634154,
+      "sensitivity_diff": 7.23601663004829e-05,
+      "tail_ratio": 0.007157819212203349,
+      "true_tail_ratio": 0.007151540780116195,
+      "decay_time": 2.5125
+    },
+    {
+      "fixture_id": "KS-B-06",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.004393267516966594,
+      "condition_number": 52138.32439794638,
+      "sensitivity_diff": 0.00010323508703972235,
+      "tail_ratio": 0.0010818509709581159,
+      "true_tail_ratio": 0.0010804304504120465,
+      "decay_time": 0.945
+    },
+    {
+      "fixture_id": "KS-B-07",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0038907433520589934,
+      "condition_number": 63345.54076748185,
+      "sensitivity_diff": 2.6929059449082907e-05,
+      "tail_ratio": 0.0017305874254562926,
+      "true_tail_ratio": 0.0017286077772635808,
+      "decay_time": 1.04375
+    },
+    {
+      "fixture_id": "KS-B-08",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00325785707170838,
+      "condition_number": 56597.65702327316,
+      "sensitivity_diff": 5.0619066274740176e-05,
+      "tail_ratio": 0.0010286860581908705,
+      "true_tail_ratio": 0.0010277396644802603,
+      "decay_time": 0.635
+    },
+    {
+      "fixture_id": "KS-B-09",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0022031645914783507,
+      "condition_number": 52274.44875578351,
+      "sensitivity_diff": 6.97485807570391e-05,
+      "tail_ratio": 0.00651306569459074,
+      "true_tail_ratio": 0.00650942661491109,
+      "decay_time": 2.1825
+    },
+    {
+      "fixture_id": "KS-B-10",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0029292914134595375,
+      "condition_number": 33833.497303363845,
+      "sensitivity_diff": 2.1473092217299802e-05,
+      "tail_ratio": 0.0037600132960065374,
+      "true_tail_ratio": 0.003757249570206884,
+      "decay_time": 1.75
+    },
+    {
+      "fixture_id": "KS-C-01",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0013752273171253955,
+      "condition_number": 75738.98839847173,
+      "sensitivity_diff": 0.0018821364543285559,
+      "tail_ratio": 0.00886159732029576,
+      "true_tail_ratio": 0.008878522791954259,
+      "decay_time": 2.1590000000000003
+    },
+    {
+      "fixture_id": "KS-C-02",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0016286776544597217,
+      "condition_number": 71859.39362239084,
+      "sensitivity_diff": 0.0020952178427745506,
+      "tail_ratio": 0.010340919023959547,
+      "true_tail_ratio": 0.010253119862746834,
+      "decay_time": 3.3615000000000004
+    },
+    {
+      "fixture_id": "KS-C-03",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.009973410090614004,
+      "condition_number": 77800.66291549383,
+      "sensitivity_diff": 0.005422678738812227,
+      "tail_ratio": 0.013877686630910572,
+      "true_tail_ratio": 0.01247393392708077,
+      "decay_time": 1.725625
+    },
+    {
+      "fixture_id": "KS-C-04",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0025596409689353926,
+      "condition_number": 72511.51752992196,
+      "sensitivity_diff": 0.002532321337800126,
+      "tail_ratio": 0.012672446985289514,
+      "true_tail_ratio": 0.012186099871587945,
+      "decay_time": 2.729941291585127
+    },
+    {
+      "fixture_id": "KS-C-05",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.003379884401806542,
+      "condition_number": 71631.23480048231,
+      "sensitivity_diff": 0.0027234603539625308,
+      "tail_ratio": 0.010098209352958923,
+      "true_tail_ratio": 0.01001526240636478,
+      "decay_time": 1.755
+    },
+    {
+      "fixture_id": "KS-C-06",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0016581552950472843,
+      "condition_number": 79245.93170293239,
+      "sensitivity_diff": 0.0022014227887094877,
+      "tail_ratio": 0.011517561909623067,
+      "true_tail_ratio": 0.011637407439102332,
+      "decay_time": 1.9349999999999998
+    },
+    {
+      "fixture_id": "KS-C-07",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.002631431804996908,
+      "condition_number": 77662.50870751061,
+      "sensitivity_diff": 0.0020178018732808422,
+      "tail_ratio": 0.011610509409790176,
+      "true_tail_ratio": 0.011166888601749721,
+      "decay_time": 1.5125000000000002
+    },
+    {
+      "fixture_id": "KS-C-08",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0008144183447160217,
+      "condition_number": 68119.33799190918,
+      "sensitivity_diff": 0.0006821817459637725,
+      "tail_ratio": 0.010444323653722574,
+      "true_tail_ratio": 0.01039527132292027,
+      "decay_time": 3.51
+    },
+    {
+      "fixture_id": "KS-C-09",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.003341919466224815,
+      "condition_number": 76865.32419124631,
+      "sensitivity_diff": 0.0023548568936613587,
+      "tail_ratio": 0.010099810227790157,
+      "true_tail_ratio": 0.010015262406364779,
+      "decay_time": 1.17
+    },
+    {
+      "fixture_id": "KS-C-10",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0011902080492224773,
+      "condition_number": 72649.4848033464,
+      "sensitivity_diff": 0.0017005191833813918,
+      "tail_ratio": 0.011487990293051363,
+      "true_tail_ratio": 0.011316969071026825,
+      "decay_time": 1.9687500000000002
+    },
+    {
+      "fixture_id": "KS-D-01",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 9.375073584491493e-07,
+      "condition_number": 76905.98292713148,
+      "sensitivity_diff": 8.887805679414273e-10,
+      "tail_ratio": 0.9999999990395062,
+      "true_tail_ratio": 0.9999999999999998,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-02",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 2.3437612828938365e-06,
+      "condition_number": 66752.00803680212,
+      "sensitivity_diff": 5.430899080173137e-10,
+      "tail_ratio": 0.9999999997319138,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-03",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 2.083318983112097e-06,
+      "condition_number": 68536.9432194813,
+      "sensitivity_diff": 7.184187017328692e-10,
+      "tail_ratio": 0.9999999995181713,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-04",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 4.1666828964461205e-06,
+      "condition_number": 55408.50168834124,
+      "sensitivity_diff": 5.292993084836296e-10,
+      "tail_ratio": 0.9999999998152452,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-05",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 8.333396370781549e-06,
+      "condition_number": 36294.63662428028,
+      "sensitivity_diff": 1.7249128679889724e-10,
+      "tail_ratio": 0.9999999998966049,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-06",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 8.333195076168984e-07,
+      "condition_number": 77709.51220684354,
+      "sensitivity_diff": 1.06795193383458e-09,
+      "tail_ratio": 0.9999999988438841,
+      "true_tail_ratio": 0.9999999999999998,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-07",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 4.882846753359176e-06,
+      "condition_number": 51478.10078837108,
+      "sensitivity_diff": 5.04835262927206e-10,
+      "tail_ratio": 0.9999999997560495,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-08",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 6.250025515653209e-06,
+      "condition_number": 44745.71179385883,
+      "sensitivity_diff": 4.830882025906758e-10,
+      "tail_ratio": 0.9999999997408175,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-09",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 7.03128408495026e-06,
+      "condition_number": 41330.83116174891,
+      "sensitivity_diff": 1.5839490968158415e-10,
+      "tail_ratio": 0.9999999997743535,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-10",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 3.7500176675873664e-06,
+      "condition_number": 57828.59619535472,
+      "sensitivity_diff": 5.427122803797489e-10,
+      "tail_ratio": 0.9999999997549589,
+      "true_tail_ratio": 0.9999999999999998,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-01",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 8.234705950638078e-06,
+      "condition_number": 56434.21230497833,
+      "sensitivity_diff": 9.48643422974204e-08,
+      "tail_ratio": 0.8433300271223492,
+      "true_tail_ratio": 0.8433274125323491,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-02",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 9.720901656108883e-06,
+      "condition_number": 69286.48611907594,
+      "sensitivity_diff": 1.2143121943641276e-07,
+      "tail_ratio": 0.8081848886630479,
+      "true_tail_ratio": 0.8081813793385859,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-03",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 1.8193817492115424e-05,
+      "condition_number": 17953.55099743941,
+      "sensitivity_diff": 1.36190457373603e-07,
+      "tail_ratio": 0.8433279325551892,
+      "true_tail_ratio": 0.8433274125323492,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-04",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 1.6490568452069287e-05,
+      "condition_number": 19731.00755689864,
+      "sensitivity_diff": 4.42365945658401e-08,
+      "tail_ratio": 0.8433282320934469,
+      "true_tail_ratio": 0.8433274125323491,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-05",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 9.64554822276397e-06,
+      "condition_number": 79003.28774787443,
+      "sensitivity_diff": 5.296666604972986e-08,
+      "tail_ratio": 0.8081851262026821,
+      "true_tail_ratio": 0.808181379338586,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-06",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 1.147575231607021e-05,
+      "condition_number": 33018.82831003537,
+      "sensitivity_diff": 4.1276560456066294e-08,
+      "tail_ratio": 0.8373665027518726,
+      "true_tail_ratio": 0.8373646271511205,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-07",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 1.9931902542773732e-05,
+      "condition_number": 16988.98420246417,
+      "sensitivity_diff": 1.300718800703575e-07,
+      "tail_ratio": 0.8433276333683617,
+      "true_tail_ratio": 0.8433274125323489,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-08",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 2.6304152085626368e-05,
+      "condition_number": 16109.233365631248,
+      "sensitivity_diff": 1.1168431712072241e-07,
+      "tail_ratio": 0.8676084854447816,
+      "true_tail_ratio": 0.8676092034851924,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-09",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 1.3539494079730437e-05,
+      "condition_number": 59391.24369844456,
+      "sensitivity_diff": 2.417153205168582e-07,
+      "tail_ratio": 0.7528542930207943,
+      "true_tail_ratio": 0.7528502513759815,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-10",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 1.9082106393685137e-05,
+      "condition_number": 17351.407690268446,
+      "sensitivity_diff": 2.854518881781478e-08,
+      "tail_ratio": 0.8925953187028564,
+      "true_tail_ratio": 0.8925950936125917,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-01",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.000103921474351442,
+      "condition_number": 81916.71907749778,
+      "sensitivity_diff": 1.32515591420936e-06,
+      "tail_ratio": 0.1611397030840255,
+      "true_tail_ratio": 0.1611340450298296,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-02",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 9.891675391203359e-05,
+      "condition_number": 78647.87488438316,
+      "sensitivity_diff": 5.238086592931099e-07,
+      "tail_ratio": 0.1445963785575646,
+      "true_tail_ratio": 0.14459173195085628,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-03",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00011533200961688129,
+      "condition_number": 79025.97359823277,
+      "sensitivity_diff": 2.1159381569227173e-06,
+      "tail_ratio": 0.13125490390743388,
+      "true_tail_ratio": 0.1312500251413287,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-04",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00010388168184184185,
+      "condition_number": 79501.5822034089,
+      "sensitivity_diff": 1.3251457727427205e-06,
+      "tail_ratio": 0.16113955119775397,
+      "true_tail_ratio": 0.1611340450298296,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-05",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00011186800826946929,
+      "condition_number": 73919.66996861619,
+      "sensitivity_diff": 2.0536153149667017e-06,
+      "tail_ratio": 0.14333471837553874,
+      "true_tail_ratio": 0.1433298555265011,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-06",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00010182977025892967,
+      "condition_number": 46119.43408760331,
+      "sensitivity_diff": 1.3137204761949706e-06,
+      "tail_ratio": 0.2516372688638182,
+      "true_tail_ratio": 0.25163118644309973,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-07",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00011469618530832283,
+      "condition_number": 27232.070471072628,
+      "sensitivity_diff": 1.4872979536467215e-06,
+      "tail_ratio": 0.2228575300019658,
+      "true_tail_ratio": 0.22285431036970765,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-08",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00010346503793698591,
+      "condition_number": 8690.60118546946,
+      "sensitivity_diff": 6.125508345327668e-07,
+      "tail_ratio": 0.2516228740764186,
+      "true_tail_ratio": 0.2516311864430996,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-09",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00011824393903488442,
+      "condition_number": 77380.37715699151,
+      "sensitivity_diff": 1.5076287981219402e-06,
+      "tail_ratio": 0.07940045244077867,
+      "true_tail_ratio": 0.07939754823745244,
+      "decay_time": 1.8900000000000001
+    },
+    {
+      "fixture_id": "KS-F-10",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0001122411766825031,
+      "condition_number": 79589.51298095267,
+      "sensitivity_diff": 6.675592751896911e-07,
+      "tail_ratio": 0.11580655905830294,
+      "true_tail_ratio": 0.11580233726593964,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-A-01-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.027319022586186084,
+      "condition_number": 75145.61681096768,
+      "sensitivity_diff": 0.17542127298480673,
+      "tail_ratio": 0.013052285384461548,
+      "true_tail_ratio": 0.00024650960868900096,
+      "decay_time": 0.705
+    },
+    {
+      "fixture_id": "KS-A-01-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.06312956092679334,
+      "condition_number": 73570.50117343455,
+      "sensitivity_diff": 1.9636016480345904,
+      "tail_ratio": 0.007591371691367438,
+      "true_tail_ratio": 0.00024650960868900096,
+      "decay_time": 0.7000000000000001
+    },
+    {
+      "fixture_id": "KS-A-02-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.05282290761187919,
+      "condition_number": 74031.84499489526,
+      "sensitivity_diff": 0.848381944774402,
+      "tail_ratio": 0.02996171233063714,
+      "true_tail_ratio": 7.638353867785141e-08,
+      "decay_time": 0.375
+    },
+    {
+      "fixture_id": "KS-A-02-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.09353679143717965,
+      "condition_number": 73055.44705299322,
+      "sensitivity_diff": 1.3940441888917203,
+      "tail_ratio": 0.03891898124964688,
+      "true_tail_ratio": 7.638353867785141e-08,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-A-03-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.03210355668775283,
+      "condition_number": 64338.93409812123,
+      "sensitivity_diff": 0.41134198480730666,
+      "tail_ratio": 0.013379783585228852,
+      "true_tail_ratio": 0.0012625481993559788,
+      "decay_time": 1.69
+    },
+    {
+      "fixture_id": "KS-A-03-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.06616779550567667,
+      "condition_number": 63962.611480021355,
+      "sensitivity_diff": 1.3913180136328784,
+      "tail_ratio": 0.0017044290164723985,
+      "true_tail_ratio": 0.0012625481993559788,
+      "decay_time": 1.72
+    },
+    {
+      "fixture_id": "KS-A-04-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.01524851693190413,
+      "condition_number": 57022.24222088328,
+      "sensitivity_diff": 0.8176204691930027,
+      "tail_ratio": 0.0015972357723673968,
+      "true_tail_ratio": 0.0002469414548326874,
+      "decay_time": 1.401174168297456
+    },
+    {
+      "fixture_id": "KS-A-04-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.07280795777517031,
+      "condition_number": 56827.898173137066,
+      "sensitivity_diff": 0.32343569187749005,
+      "tail_ratio": 0.008953544419383189,
+      "true_tail_ratio": 0.0002469414548326874,
+      "decay_time": 1.385518590998043
+    },
+    {
+      "fixture_id": "KS-B-01-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.02113297047525009,
+      "condition_number": 62168.032028536414,
+      "sensitivity_diff": 0.4159821977316794,
+      "tail_ratio": 0.00845243789568554,
+      "true_tail_ratio": 0.007548336103283028,
+      "decay_time": 1.5374999999999999
+    },
+    {
+      "fixture_id": "KS-B-01-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.12730667013540592,
+      "condition_number": 61953.959017764435,
+      "sensitivity_diff": 0.6899243209014402,
+      "tail_ratio": 0.06036822635106009,
+      "true_tail_ratio": 0.007548336103283028,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-B-02-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.06233606780996789,
+      "condition_number": 74464.58386411365,
+      "sensitivity_diff": 0.6255618319573496,
+      "tail_ratio": 0.008049793805426171,
+      "true_tail_ratio": 0.00381021862381334,
+      "decay_time": 0.78
+    },
+    {
+      "fixture_id": "KS-B-02-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.1526916597726164,
+      "condition_number": 72894.49958283947,
+      "sensitivity_diff": 0.9891199537576112,
+      "tail_ratio": 0.06519441489936044,
+      "true_tail_ratio": 0.00381021862381334,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-B-03-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.02133660944577195,
+      "condition_number": 37458.642220559115,
+      "sensitivity_diff": 0.13074970297969943,
+      "tail_ratio": 0.00927255982008262,
+      "true_tail_ratio": 0.007538121210144015,
+      "decay_time": 2.09
+    },
+    {
+      "fixture_id": "KS-B-03-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.029000102193096875,
+      "condition_number": 37483.65524876988,
+      "sensitivity_diff": 0.10555348717244425,
+      "tail_ratio": 0.00799675835274883,
+      "true_tail_ratio": 0.007538121210144015,
+      "decay_time": 2.04
+    },
+    {
+      "fixture_id": "KS-B-04-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.015265905576546552,
+      "condition_number": 49755.99036707748,
+      "sensitivity_diff": 0.1579465644739169,
+      "tail_ratio": 0.003458364034538308,
+      "true_tail_ratio": 0.002765756032419787,
+      "decay_time": 1.2328767123287672
+    },
+    {
+      "fixture_id": "KS-B-04-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.06552231531276455,
+      "condition_number": 49925.84859120327,
+      "sensitivity_diff": 1.5125694590810186,
+      "tail_ratio": 0.006993462814420318,
+      "true_tail_ratio": 0.002765756032419787,
+      "decay_time": 1.2974559686888454
+    },
+    {
+      "fixture_id": "KS-C-01-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.049196193531045374,
+      "condition_number": 75643.75795483844,
+      "sensitivity_diff": 2.8103042240898644,
+      "tail_ratio": 0.027406696004681343,
+      "true_tail_ratio": 0.008878522791954259,
+      "decay_time": 2.1590000000000003
+    },
+    {
+      "fixture_id": "KS-C-01-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.1623169037598777,
+      "condition_number": 75420.819855681,
+      "sensitivity_diff": 1.764064701792483,
+      "tail_ratio": 0.025181763569365186,
+      "true_tail_ratio": 0.008878522791954259,
+      "decay_time": 1.8105000000000002
+    },
+    {
+      "fixture_id": "KS-C-02-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.025423478679840853,
+      "condition_number": 71845.74187738882,
+      "sensitivity_diff": 0.9096277076847012,
+      "tail_ratio": 0.005742634763885242,
+      "true_tail_ratio": 0.010253119862746834,
+      "decay_time": 3.321
+    },
+    {
+      "fixture_id": "KS-C-02-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.23632342164850442,
+      "condition_number": 70829.36772353799,
+      "sensitivity_diff": 2.1488232181881024,
+      "tail_ratio": 0.11507368052659557,
+      "true_tail_ratio": 0.010253119862746834,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-C-03-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.06241003399458975,
+      "condition_number": 77773.6179271895,
+      "sensitivity_diff": 1.0396209801046243,
+      "tail_ratio": 0.0559984925081038,
+      "true_tail_ratio": 0.01247393392708077,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-C-03-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.38390280498503004,
+      "condition_number": 76977.10149043347,
+      "sensitivity_diff": 1.6925422783657138,
+      "tail_ratio": 0.00673662967605132,
+      "true_tail_ratio": 0.01247393392708077,
+      "decay_time": 1.4575
+    },
+    {
+      "fixture_id": "KS-C-04-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.013315252019769599,
+      "condition_number": 72513.90457941317,
+      "sensitivity_diff": 0.4632645320709569,
+      "tail_ratio": 0.011164009149443245,
+      "true_tail_ratio": 0.012186099871587945,
+      "decay_time": 2.747553816046967
+    },
+    {
+      "fixture_id": "KS-C-04-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.12157535700358818,
+      "condition_number": 72664.21470615003,
+      "sensitivity_diff": 4.213443523378403,
+      "tail_ratio": 0.061544090681531737,
+      "true_tail_ratio": 0.012186099871587945,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-01-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0042743273707706525,
+      "condition_number": 76823.21250762741,
+      "sensitivity_diff": 0.09453701097880775,
+      "tail_ratio": 0.9989906018428265,
+      "true_tail_ratio": 0.9999999999999998,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-01-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00915726159442838,
+      "condition_number": 76193.85791880357,
+      "sensitivity_diff": 3.9737142851927048,
+      "tail_ratio": 0.9784455054838961,
+      "true_tail_ratio": 0.9999999999999998,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-02-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00016766191179010955,
+      "condition_number": 66737.24926827718,
+      "sensitivity_diff": 0.027980917457220388,
+      "tail_ratio": 0.9995966629495616,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-02-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0029787285445006776,
+      "condition_number": 66380.58108111146,
+      "sensitivity_diff": 0.3104614795288872,
+      "tail_ratio": 0.999777634794174,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-03-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.00010373800488807055,
+      "condition_number": 68506.16108399442,
+      "sensitivity_diff": 0.0795216325082306,
+      "tail_ratio": 0.9998359812651779,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-03-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0008924882212829281,
+      "condition_number": 67903.76715016783,
+      "sensitivity_diff": 0.49318755558094446,
+      "tail_ratio": 0.9998731538587827,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-04-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0001882915676275451,
+      "condition_number": 55427.78244424902,
+      "sensitivity_diff": 0.038145578873451165,
+      "tail_ratio": 0.9999751480185841,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-D-04-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0005891315588727845,
+      "condition_number": 55335.40568490568,
+      "sensitivity_diff": 0.3603743964901067,
+      "tail_ratio": 0.9999335935942059,
+      "true_tail_ratio": 1.0,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-01-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0024280063649074132,
+      "condition_number": 56453.883730137735,
+      "sensitivity_diff": 0.09672873102151469,
+      "tail_ratio": 0.8416483011178775,
+      "true_tail_ratio": 0.8433274125323491,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-01-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.010560357300743907,
+      "condition_number": 56656.12653668234,
+      "sensitivity_diff": 0.2068414073725426,
+      "tail_ratio": 0.8550910942141005,
+      "true_tail_ratio": 0.8433274125323491,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-02-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0031846583284946255,
+      "condition_number": 69234.7295227209,
+      "sensitivity_diff": 0.02250437393024376,
+      "tail_ratio": 0.8056689806705042,
+      "true_tail_ratio": 0.8081813793385859,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-02-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.1690339008981774,
+      "condition_number": 68962.24428194555,
+      "sensitivity_diff": 2.4758695235428267,
+      "tail_ratio": 0.5223178242260718,
+      "true_tail_ratio": 0.8081813793385859,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-03-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.002268256430744379,
+      "condition_number": 17938.524664334247,
+      "sensitivity_diff": 0.0384379450843035,
+      "tail_ratio": 0.8419555098954059,
+      "true_tail_ratio": 0.8433274125323492,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-03-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.0032524196431822183,
+      "condition_number": 17750.314438016972,
+      "sensitivity_diff": 0.055020441580545525,
+      "tail_ratio": 0.8380295074129325,
+      "true_tail_ratio": 0.8433274125323492,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-04-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.001497300454199951,
+      "condition_number": 19716.96584913211,
+      "sensitivity_diff": 0.04084038893978311,
+      "tail_ratio": 0.8434397018912704,
+      "true_tail_ratio": 0.8433274125323491,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-E-04-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.003225638133537603,
+      "condition_number": 19693.908492852905,
+      "sensitivity_diff": 0.05849585875524922,
+      "tail_ratio": 0.8386458879171855,
+      "true_tail_ratio": 0.8433274125323491,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-01-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.02980708903164392,
+      "condition_number": 81916.46225489945,
+      "sensitivity_diff": 1.8460138653225993,
+      "tail_ratio": 0.14229544653636853,
+      "true_tail_ratio": 0.1611340450298296,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-01-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.06852502565794755,
+      "condition_number": 80402.02498328939,
+      "sensitivity_diff": 5.589012876162649,
+      "tail_ratio": 0.11000665284990055,
+      "true_tail_ratio": 0.1611340450298296,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-02-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.022410728113753414,
+      "condition_number": 78828.9595148859,
+      "sensitivity_diff": 0.2380738820676005,
+      "tail_ratio": 0.13468485807662173,
+      "true_tail_ratio": 0.14459173195085628,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-02-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.044839439250253625,
+      "condition_number": 78323.18996352382,
+      "sensitivity_diff": 2.6176839554609854,
+      "tail_ratio": 0.13168755293135775,
+      "true_tail_ratio": 0.14459173195085628,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-03-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.02911011842100526,
+      "condition_number": 79017.4408455749,
+      "sensitivity_diff": 0.780251872421956,
+      "tail_ratio": 0.11357245827977747,
+      "true_tail_ratio": 0.1312500251413287,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-03-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.05683016207463082,
+      "condition_number": 77667.66254901953,
+      "sensitivity_diff": 2.739496019998195,
+      "tail_ratio": 0.1246338277540223,
+      "true_tail_ratio": 0.1312500251413287,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-04-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.04892876524580734,
+      "condition_number": 79647.31315019591,
+      "sensitivity_diff": 0.2777080071135269,
+      "tail_ratio": 0.1327002028955546,
+      "true_tail_ratio": 0.1611340450298296,
+      "decay_time": null
+    },
+    {
+      "fixture_id": "KS-F-04-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "kernel_relative_l2_error": 0.06420617005430297,
+      "condition_number": 79493.61365130368,
+      "sensitivity_diff": 6.323120117666831,
+      "tail_ratio": 0.18904080692723074,
+      "true_tail_ratio": 0.1611340450298296,
+      "decay_time": null
+    }
+  ],
+  "reconstruction_fixtures": [
+    {
+      "fixture_id": "KS-A-01",
+      "rmse_full": 2.096996852620724e-05,
+      "rmse_extrapolation": 2.321627508557452e-05,
+      "spectrum_error_rectangular": 3.991296796200672e-05,
+      "spectrum_mask_points_rectangular": 13,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 1.6601609276072434e-05,
+      "spectrum_mask_points_hann": 16
+    },
+    {
+      "fixture_id": "KS-A-02",
+      "rmse_full": 6.330896604521777e-06,
+      "rmse_extrapolation": 4.159635656164946e-06,
+      "spectrum_error_rectangular": 1.2086575821381996e-05,
+      "spectrum_mask_points_rectangular": 13,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 1.2397739946350821e-05,
+      "spectrum_mask_points_hann": 16
+    },
+    {
+      "fixture_id": "KS-A-03",
+      "rmse_full": 0.00012033642171155097,
+      "rmse_extrapolation": 0.00013443891004279214,
+      "spectrum_error_rectangular": 0.0003683751379465974,
+      "spectrum_mask_points_rectangular": 29,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.00021458087441037836,
+      "spectrum_mask_points_hann": 30
+    },
+    {
+      "fixture_id": "KS-A-04",
+      "rmse_full": 1.5439680892867485e-05,
+      "rmse_extrapolation": 1.6067458317086e-05,
+      "spectrum_error_rectangular": 5.6915279075913874e-05,
+      "spectrum_mask_points_rectangular": 34,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 4.2047078378718316e-05,
+      "spectrum_mask_points_hann": 35
+    },
+    {
+      "fixture_id": "KS-A-05",
+      "rmse_full": 1.0359784884461681e-05,
+      "rmse_extrapolation": 2.555866569610723e-06,
+      "spectrum_error_rectangular": 3.0479320074264338e-05,
+      "spectrum_mask_points_rectangular": 33,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 3.098482044649471e-05,
+      "spectrum_mask_points_hann": 35
+    },
+    {
+      "fixture_id": "KS-A-06",
+      "rmse_full": 1.9798520850555772e-05,
+      "rmse_extrapolation": 2.1466234600026774e-05,
+      "spectrum_error_rectangular": 5.112970634167616e-05,
+      "spectrum_mask_points_rectangular": 21,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 2.6842043186763378e-05,
+      "spectrum_mask_points_hann": 24
+    },
+    {
+      "fixture_id": "KS-A-07",
+      "rmse_full": 8.104265190034446e-06,
+      "rmse_extrapolation": 1.976566378970922e-06,
+      "spectrum_error_rectangular": 2.2783017766925167e-05,
+      "spectrum_mask_points_rectangular": 33,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 2.328799000291738e-05,
+      "spectrum_mask_points_hann": 35
+    },
+    {
+      "fixture_id": "KS-A-08",
+      "rmse_full": 3.216239714076563e-05,
+      "rmse_extrapolation": 1.113764893266882e-05,
+      "spectrum_error_rectangular": 0.00019458327285561266,
+      "spectrum_mask_points_rectangular": 111,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.00019192216005863458,
+      "spectrum_mask_points_hann": 111
+    },
+    {
+      "fixture_id": "KS-A-09",
+      "rmse_full": 3.442517951782541e-06,
+      "rmse_extrapolation": 2.56707782319585e-06,
+      "spectrum_error_rectangular": 4.179071893858706e-06,
+      "spectrum_mask_points_rectangular": 14,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 5.06740374541486e-06,
+      "spectrum_mask_points_hann": 14
+    },
+    {
+      "fixture_id": "KS-A-10",
+      "rmse_full": 5.9639677640619456e-05,
+      "rmse_extrapolation": 5.601405610292716e-05,
+      "spectrum_error_rectangular": 0.0003711992806811773,
+      "spectrum_mask_points_rectangular": 108,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0003320916981727841,
+      "spectrum_mask_points_hann": 108
+    },
+    {
+      "fixture_id": "KS-B-01",
+      "rmse_full": 0.001465268882468427,
+      "rmse_extrapolation": 0.0016386049011735797,
+      "spectrum_error_rectangular": 0.004799653481610471,
+      "spectrum_mask_points_rectangular": 31,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.002940111839619785,
+      "spectrum_mask_points_hann": 33
+    },
+    {
+      "fixture_id": "KS-B-02",
+      "rmse_full": 0.0013623672272534558,
+      "rmse_extrapolation": 0.0015235411309844238,
+      "spectrum_error_rectangular": 0.0027532090112319654,
+      "spectrum_mask_points_rectangular": 13,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.00110824091509548,
+      "spectrum_mask_points_hann": 17
+    },
+    {
+      "fixture_id": "KS-B-03",
+      "rmse_full": 0.000989680208399667,
+      "rmse_extrapolation": 0.0011065664681527243,
+      "spectrum_error_rectangular": 0.004800286998411142,
+      "spectrum_mask_points_rectangular": 69,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0038240424750909563,
+      "spectrum_mask_points_hann": 69
+    },
+    {
+      "fixture_id": "KS-B-04",
+      "rmse_full": 0.000387409359455007,
+      "rmse_extrapolation": 0.0004330765843357021,
+      "spectrum_error_rectangular": 0.0016642339619354727,
+      "spectrum_mask_points_rectangular": 42,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0012467639497513376,
+      "spectrum_mask_points_hann": 42
+    },
+    {
+      "fixture_id": "KS-B-05",
+      "rmse_full": 0.001011882897897997,
+      "rmse_extrapolation": 0.001131461841521022,
+      "spectrum_error_rectangular": 0.004580037930881575,
+      "spectrum_mask_points_rectangular": 60,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0035542431207248875,
+      "spectrum_mask_points_hann": 60
+    },
+    {
+      "fixture_id": "KS-B-06",
+      "rmse_full": 0.00015545603075074155,
+      "rmse_extrapolation": 0.0001732085597266916,
+      "spectrum_error_rectangular": 0.000611263949151935,
+      "spectrum_mask_points_rectangular": 46,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0004287129414020438,
+      "spectrum_mask_points_hann": 47
+    },
+    {
+      "fixture_id": "KS-B-07",
+      "rmse_full": 0.00022054303642897623,
+      "rmse_extrapolation": 0.0002465044834796495,
+      "spectrum_error_rectangular": 0.0006924273205475859,
+      "spectrum_mask_points_rectangular": 29,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0004081687746292883,
+      "spectrum_mask_points_hann": 31
+    },
+    {
+      "fixture_id": "KS-B-08",
+      "rmse_full": 0.00015341811090685564,
+      "rmse_extrapolation": 0.00017116898280298895,
+      "spectrum_error_rectangular": 0.0005535382026279283,
+      "spectrum_mask_points_rectangular": 39,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.00036242263893804716,
+      "spectrum_mask_points_hann": 40
+    },
+    {
+      "fixture_id": "KS-B-09",
+      "rmse_full": 0.001037118841791572,
+      "rmse_extrapolation": 0.0011597619366232386,
+      "spectrum_error_rectangular": 0.00408438986456962,
+      "spectrum_mask_points_rectangular": 45,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.002928285500857093,
+      "spectrum_mask_points_hann": 46
+    },
+    {
+      "fixture_id": "KS-B-10",
+      "rmse_full": 0.0004150890449137834,
+      "rmse_extrapolation": 0.00046365342510816385,
+      "spectrum_error_rectangular": 0.0021415443574601986,
+      "spectrum_mask_points_rectangular": 79,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0017377165842311169,
+      "spectrum_mask_points_hann": 79
+    },
+    {
+      "fixture_id": "KS-C-01",
+      "rmse_full": 0.0009528055844195276,
+      "rmse_extrapolation": 0.0010651129579696513,
+      "spectrum_error_rectangular": 0.0011652279248167972,
+      "spectrum_mask_points_rectangular": 8,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0005027938739955892,
+      "spectrum_mask_points_hann": 11
+    },
+    {
+      "fixture_id": "KS-C-02",
+      "rmse_full": 0.005511680723310508,
+      "rmse_extrapolation": 0.00616374923693737,
+      "spectrum_error_rectangular": 0.008932234860865718,
+      "spectrum_mask_points_rectangular": 10,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.004098729489890946,
+      "spectrum_mask_points_hann": 14
+    },
+    {
+      "fixture_id": "KS-C-03",
+      "rmse_full": 0.00410540304355961,
+      "rmse_extrapolation": 0.0045910915223398765,
+      "spectrum_error_rectangular": 0.004551717247458794,
+      "spectrum_mask_points_rectangular": 9,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0019982176177190483,
+      "spectrum_mask_points_hann": 9
+    },
+    {
+      "fixture_id": "KS-C-04",
+      "rmse_full": 0.00468870672703048,
+      "rmse_extrapolation": 0.005243102349057345,
+      "spectrum_error_rectangular": 0.009678573789520382,
+      "spectrum_mask_points_rectangular": 10,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.00425422096422352,
+      "spectrum_mask_points_hann": 13
+    },
+    {
+      "fixture_id": "KS-C-05",
+      "rmse_full": 0.0030044133819721627,
+      "rmse_extrapolation": 0.0033597397217454833,
+      "spectrum_error_rectangular": 0.004861731700559551,
+      "spectrum_mask_points_rectangular": 10,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.002133556403022259,
+      "spectrum_mask_points_hann": 14
+    },
+    {
+      "fixture_id": "KS-C-06",
+      "rmse_full": 0.0036455695915798524,
+      "rmse_extrapolation": 0.004076880236706586,
+      "spectrum_error_rectangular": 0.0037782313497302807,
+      "spectrum_mask_points_rectangular": 10,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0016332430691598067,
+      "spectrum_mask_points_hann": 9
+    },
+    {
+      "fixture_id": "KS-C-07",
+      "rmse_full": 0.003281530576353777,
+      "rmse_extrapolation": 0.00366975291798241,
+      "spectrum_error_rectangular": 0.00371809982726132,
+      "spectrum_mask_points_rectangular": 9,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0017429485214760726,
+      "spectrum_mask_points_hann": 10
+    },
+    {
+      "fixture_id": "KS-C-08",
+      "rmse_full": 0.004366312495416074,
+      "rmse_extrapolation": 0.0048828604782742225,
+      "spectrum_error_rectangular": 0.009344417045185363,
+      "spectrum_mask_points_rectangular": 13,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.003966584616032936,
+      "spectrum_mask_points_hann": 17
+    },
+    {
+      "fixture_id": "KS-C-09",
+      "rmse_full": 0.0024705292806546024,
+      "rmse_extrapolation": 0.0027627689671186634,
+      "spectrum_error_rectangular": 0.0028474554005941725,
+      "spectrum_mask_points_rectangular": 8,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.0012739660776202707,
+      "spectrum_mask_points_hann": 10
+    },
+    {
+      "fixture_id": "KS-C-10",
+      "rmse_full": 0.003911117980296172,
+      "rmse_extrapolation": 0.004372456248193635,
+      "spectrum_error_rectangular": 0.006150752834633475,
+      "spectrum_mask_points_rectangular": 9,
+      "spectrum_n_omega": 8192,
+      "spectrum_error_hann": 0.002841585420825276,
+      "spectrum_mask_points_hann": 13
+    }
+  ]
+}

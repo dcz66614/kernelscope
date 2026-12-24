@@ -1,0 +1,1454 @@
+{
+  "tuning_seed_base_910000": {
+    "summary": {
+      "n": 72,
+      "mean_error": 0.034652659893066984,
+      "rms_error": 0.040492932656746645,
+      "max_error": 0.10766501365007365,
+      "n_over_5pct": 16,
+      "oracle_mean_error": 0.0299802192248207,
+      "oracle_max_error": 0.07436046110781,
+      "oracle_n_over_5pct": 10,
+      "over_gate_sensitivity_rejected": 16,
+      "sensitivity_reject_fraction": 0.8055555555555556
+    },
+    "fixtures": [
+      {
+        "fixture_id": "TUNE-KS-A-01-n60-s0",
+        "group": "KS-A-01-n60",
+        "seed": 910001,
+        "relative_l2_error": 0.06082711641197249,
+        "oracle_lambda_error": 0.05670314123272048,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.2756405779861774
+      },
+      {
+        "fixture_id": "TUNE-KS-A-01-n60-s1",
+        "group": "KS-A-01-n60",
+        "seed": 911001,
+        "relative_l2_error": 0.06357258115299218,
+        "oracle_lambda_error": 0.04642839018899429,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.2121282756338645
+      },
+      {
+        "fixture_id": "TUNE-KS-A-01-n60-s2",
+        "group": "KS-A-01-n60",
+        "seed": 912001,
+        "relative_l2_error": 0.04364247705522971,
+        "oracle_lambda_error": 0.04308756882978239,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.436275967760964
+      },
+      {
+        "fixture_id": "TUNE-KS-A-01-n60-s3",
+        "group": "KS-A-01-n60",
+        "seed": 913001,
+        "relative_l2_error": 0.06679625732027195,
+        "oracle_lambda_error": 0.05383501716135099,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.44059792084715643
+      },
+      {
+        "fixture_id": "TUNE-KS-A-01-n60-s4",
+        "group": "KS-A-01-n60",
+        "seed": 914001,
+        "relative_l2_error": 0.07316761215522617,
+        "oracle_lambda_error": 0.049134997921898176,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.18632730809671233
+      },
+      {
+        "fixture_id": "TUNE-KS-A-01-n60-s5",
+        "group": "KS-A-01-n60",
+        "seed": 915001,
+        "relative_l2_error": 0.027011487634704956,
+        "oracle_lambda_error": 0.024263690342184507,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.6834923293501013
+      },
+      {
+        "fixture_id": "TUNE-KS-A-02-n60-s0",
+        "group": "KS-A-02-n60",
+        "seed": 910002,
+        "relative_l2_error": 0.03806723488264756,
+        "oracle_lambda_error": 0.03654232503862337,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.05334523556546065
+      },
+      {
+        "fixture_id": "TUNE-KS-A-02-n60-s1",
+        "group": "KS-A-02-n60",
+        "seed": 911002,
+        "relative_l2_error": 0.03618431279026113,
+        "oracle_lambda_error": 0.025716831679624377,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 3.1951651984302356
+      },
+      {
+        "fixture_id": "TUNE-KS-A-02-n60-s2",
+        "group": "KS-A-02-n60",
+        "seed": 912002,
+        "relative_l2_error": 0.035026395238570096,
+        "oracle_lambda_error": 0.03356916029186507,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.13807965468682623
+      },
+      {
+        "fixture_id": "TUNE-KS-A-02-n60-s3",
+        "group": "KS-A-02-n60",
+        "seed": 913002,
+        "relative_l2_error": 0.03541954210403842,
+        "oracle_lambda_error": 0.03527881702357616,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.4219443576531755
+      },
+      {
+        "fixture_id": "TUNE-KS-A-02-n60-s4",
+        "group": "KS-A-02-n60",
+        "seed": 914002,
+        "relative_l2_error": 0.03677916456339123,
+        "oracle_lambda_error": 0.035037472389709536,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 1.7001088567641303
+      },
+      {
+        "fixture_id": "TUNE-KS-A-02-n60-s5",
+        "group": "KS-A-02-n60",
+        "seed": 915002,
+        "relative_l2_error": 0.05392447853869659,
+        "oracle_lambda_error": 0.04594375823345627,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.9069336549578548
+      },
+      {
+        "fixture_id": "TUNE-KS-A-03-n60-s0",
+        "group": "KS-A-03-n60",
+        "seed": 910003,
+        "relative_l2_error": 0.03051363516390893,
+        "oracle_lambda_error": 0.02493150261667915,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.14699283506231353
+      },
+      {
+        "fixture_id": "TUNE-KS-A-03-n60-s1",
+        "group": "KS-A-03-n60",
+        "seed": 911003,
+        "relative_l2_error": 0.02830692045186422,
+        "oracle_lambda_error": 0.01663344960929267,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 1.2872715966896582
+      },
+      {
+        "fixture_id": "TUNE-KS-A-03-n60-s2",
+        "group": "KS-A-03-n60",
+        "seed": 912003,
+        "relative_l2_error": 0.04130770821419055,
+        "oracle_lambda_error": 0.04130770821038061,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.134360628043591
+      },
+      {
+        "fixture_id": "TUNE-KS-A-03-n60-s3",
+        "group": "KS-A-03-n60",
+        "seed": 913003,
+        "relative_l2_error": 0.04735009545038088,
+        "oracle_lambda_error": 0.03790419919598075,
+        "lambda_selected": 0.34145488738336005,
+        "sensitivity_diff": 0.1188783679393152
+      },
+      {
+        "fixture_id": "TUNE-KS-A-03-n60-s4",
+        "group": "KS-A-03-n60",
+        "seed": 914003,
+        "relative_l2_error": 0.01809477674811419,
+        "oracle_lambda_error": 0.011395041331810104,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.12960173724080426
+      },
+      {
+        "fixture_id": "TUNE-KS-A-03-n60-s5",
+        "group": "KS-A-03-n60",
+        "seed": 915003,
+        "relative_l2_error": 0.030689756270848762,
+        "oracle_lambda_error": 0.029090438941560517,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.11423738862585187
+      },
+      {
+        "fixture_id": "TUNE-KS-A-04-n60-s0",
+        "group": "KS-A-04-n60",
+        "seed": 910004,
+        "relative_l2_error": 0.017852983974981237,
+        "oracle_lambda_error": 0.01670157899594907,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.5001881602344537
+      },
+      {
+        "fixture_id": "TUNE-KS-A-04-n60-s1",
+        "group": "KS-A-04-n60",
+        "seed": 911004,
+        "relative_l2_error": 0.014776618373612861,
+        "oracle_lambda_error": 0.010771618018189393,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.12191727688387116
+      },
+      {
+        "fixture_id": "TUNE-KS-A-04-n60-s2",
+        "group": "KS-A-04-n60",
+        "seed": 912004,
+        "relative_l2_error": 0.024344044581694792,
+        "oracle_lambda_error": 0.02434292812049713,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.1797943790456026
+      },
+      {
+        "fixture_id": "TUNE-KS-A-04-n60-s3",
+        "group": "KS-A-04-n60",
+        "seed": 913004,
+        "relative_l2_error": 0.02420990647102553,
+        "oracle_lambda_error": 0.024185631199236918,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.6856504831198336
+      },
+      {
+        "fixture_id": "TUNE-KS-A-04-n60-s4",
+        "group": "KS-A-04-n60",
+        "seed": 914004,
+        "relative_l2_error": 0.03278858291617066,
+        "oracle_lambda_error": 0.019181635030730077,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 1.3846267953102611
+      },
+      {
+        "fixture_id": "TUNE-KS-A-04-n60-s5",
+        "group": "KS-A-04-n60",
+        "seed": 915004,
+        "relative_l2_error": 0.01925317811387213,
+        "oracle_lambda_error": 0.0134985599289819,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 3.0314753415296134
+      },
+      {
+        "fixture_id": "TUNE-KS-B-01-n60-s0",
+        "group": "KS-B-01-n60",
+        "seed": 910101,
+        "relative_l2_error": 0.01302825731113283,
+        "oracle_lambda_error": 0.013003841808181997,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.5609092899786443
+      },
+      {
+        "fixture_id": "TUNE-KS-B-01-n60-s1",
+        "group": "KS-B-01-n60",
+        "seed": 911101,
+        "relative_l2_error": 0.028646581897576837,
+        "oracle_lambda_error": 0.018435139863416095,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.04364236480680482
+      },
+      {
+        "fixture_id": "TUNE-KS-B-01-n60-s2",
+        "group": "KS-B-01-n60",
+        "seed": 912101,
+        "relative_l2_error": 0.014219994669060362,
+        "oracle_lambda_error": 0.014011182801339827,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.04105129564388071
+      },
+      {
+        "fixture_id": "TUNE-KS-B-01-n60-s3",
+        "group": "KS-B-01-n60",
+        "seed": 913101,
+        "relative_l2_error": 0.018785850451600892,
+        "oracle_lambda_error": 0.017795438587790598,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.07458870705560856
+      },
+      {
+        "fixture_id": "TUNE-KS-B-01-n60-s4",
+        "group": "KS-B-01-n60",
+        "seed": 914101,
+        "relative_l2_error": 0.012593939307526421,
+        "oracle_lambda_error": 0.011980029628568875,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.6757601637911966
+      },
+      {
+        "fixture_id": "TUNE-KS-B-01-n60-s5",
+        "group": "KS-B-01-n60",
+        "seed": 915101,
+        "relative_l2_error": 0.015014254696649349,
+        "oracle_lambda_error": 0.015002507509306338,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.05595812308985751
+      },
+      {
+        "fixture_id": "TUNE-KS-B-02-n60-s0",
+        "group": "KS-B-02-n60",
+        "seed": 910102,
+        "relative_l2_error": 0.10766501365007365,
+        "oracle_lambda_error": 0.03749869065681024,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.2549143472618496
+      },
+      {
+        "fixture_id": "TUNE-KS-B-02-n60-s1",
+        "group": "KS-B-02-n60",
+        "seed": 911102,
+        "relative_l2_error": 0.057899419853738934,
+        "oracle_lambda_error": 0.05177402128153039,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.6154936818230895
+      },
+      {
+        "fixture_id": "TUNE-KS-B-02-n60-s2",
+        "group": "KS-B-02-n60",
+        "seed": 912102,
+        "relative_l2_error": 0.07447090440295419,
+        "oracle_lambda_error": 0.07436046110781,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.5245127787561004
+      },
+      {
+        "fixture_id": "TUNE-KS-B-02-n60-s3",
+        "group": "KS-B-02-n60",
+        "seed": 913102,
+        "relative_l2_error": 0.06536505495458732,
+        "oracle_lambda_error": 0.051881313104027854,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.3922909209611912
+      },
+      {
+        "fixture_id": "TUNE-KS-B-02-n60-s4",
+        "group": "KS-B-02-n60",
+        "seed": 914102,
+        "relative_l2_error": 0.043532599973662926,
+        "oracle_lambda_error": 0.04325948640853486,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.7105855275875461
+      },
+      {
+        "fixture_id": "TUNE-KS-B-02-n60-s5",
+        "group": "KS-B-02-n60",
+        "seed": 915102,
+        "relative_l2_error": 0.047849777232616145,
+        "oracle_lambda_error": 0.0478940228042689,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.3562606690827719
+      },
+      {
+        "fixture_id": "TUNE-KS-B-03-n60-s0",
+        "group": "KS-B-03-n60",
+        "seed": 910103,
+        "relative_l2_error": 0.012018373498515348,
+        "oracle_lambda_error": 0.01058332002772051,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.11284010572533647
+      },
+      {
+        "fixture_id": "TUNE-KS-B-03-n60-s1",
+        "group": "KS-B-03-n60",
+        "seed": 911103,
+        "relative_l2_error": 0.014357795561961052,
+        "oracle_lambda_error": 0.013459831795627214,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.041614371413163806
+      },
+      {
+        "fixture_id": "TUNE-KS-B-03-n60-s2",
+        "group": "KS-B-03-n60",
+        "seed": 912103,
+        "relative_l2_error": 0.0152040424044518,
+        "oracle_lambda_error": 0.014593213339955256,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.021254427122731134
+      },
+      {
+        "fixture_id": "TUNE-KS-B-03-n60-s3",
+        "group": "KS-B-03-n60",
+        "seed": 913103,
+        "relative_l2_error": 0.013706112820495928,
+        "oracle_lambda_error": 0.013542618468809333,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.2734046517298893
+      },
+      {
+        "fixture_id": "TUNE-KS-B-03-n60-s4",
+        "group": "KS-B-03-n60",
+        "seed": 914103,
+        "relative_l2_error": 0.013046563961957634,
+        "oracle_lambda_error": 0.010079874327740915,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.0299165572811109
+      },
+      {
+        "fixture_id": "TUNE-KS-B-03-n60-s5",
+        "group": "KS-B-03-n60",
+        "seed": 915103,
+        "relative_l2_error": 0.011959485302531575,
+        "oracle_lambda_error": 0.010109615942914364,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.01871613550760821
+      },
+      {
+        "fixture_id": "TUNE-KS-B-04-n60-s0",
+        "group": "KS-B-04-n60",
+        "seed": 910104,
+        "relative_l2_error": 0.019290806428116026,
+        "oracle_lambda_error": 0.018047955010824835,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.07387516805247392
+      },
+      {
+        "fixture_id": "TUNE-KS-B-04-n60-s1",
+        "group": "KS-B-04-n60",
+        "seed": 911104,
+        "relative_l2_error": 0.016946707608508086,
+        "oracle_lambda_error": 0.01692463933387402,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.05791897866657846
+      },
+      {
+        "fixture_id": "TUNE-KS-B-04-n60-s2",
+        "group": "KS-B-04-n60",
+        "seed": 912104,
+        "relative_l2_error": 0.020767882542831424,
+        "oracle_lambda_error": 0.020271054792989806,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.09712668466312654
+      },
+      {
+        "fixture_id": "TUNE-KS-B-04-n60-s3",
+        "group": "KS-B-04-n60",
+        "seed": 913104,
+        "relative_l2_error": 0.021505892782221744,
+        "oracle_lambda_error": 0.021493903263994283,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 1.0936441236216758
+      },
+      {
+        "fixture_id": "TUNE-KS-B-04-n60-s4",
+        "group": "KS-B-04-n60",
+        "seed": 914104,
+        "relative_l2_error": 0.013954941673568831,
+        "oracle_lambda_error": 0.01397720673700012,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.06276062846866913
+      },
+      {
+        "fixture_id": "TUNE-KS-B-04-n60-s5",
+        "group": "KS-B-04-n60",
+        "seed": 915104,
+        "relative_l2_error": 0.014821252343170475,
+        "oracle_lambda_error": 0.014717121371837892,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.06206421372882098
+      },
+      {
+        "fixture_id": "TUNE-KS-C-01-n60-s0",
+        "group": "KS-C-01-n60",
+        "seed": 910201,
+        "relative_l2_error": 0.06279545933651297,
+        "oracle_lambda_error": 0.06121773870265957,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.19984132338562355
+      },
+      {
+        "fixture_id": "TUNE-KS-C-01-n60-s1",
+        "group": "KS-C-01-n60",
+        "seed": 911201,
+        "relative_l2_error": 0.03207291934871409,
+        "oracle_lambda_error": 0.029544899183127547,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.16670744647060373
+      },
+      {
+        "fixture_id": "TUNE-KS-C-01-n60-s2",
+        "group": "KS-C-01-n60",
+        "seed": 912201,
+        "relative_l2_error": 0.044619437456029275,
+        "oracle_lambda_error": 0.03687228958985208,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.3402325986361603
+      },
+      {
+        "fixture_id": "TUNE-KS-C-01-n60-s3",
+        "group": "KS-C-01-n60",
+        "seed": 913201,
+        "relative_l2_error": 0.05343900591605135,
+        "oracle_lambda_error": 0.050772289857219016,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.666860286211988
+      },
+      {
+        "fixture_id": "TUNE-KS-C-01-n60-s4",
+        "group": "KS-C-01-n60",
+        "seed": 914201,
+        "relative_l2_error": 0.020771494425931018,
+        "oracle_lambda_error": 0.020569370108345808,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.122828332994499
+      },
+      {
+        "fixture_id": "TUNE-KS-C-01-n60-s5",
+        "group": "KS-C-01-n60",
+        "seed": 915201,
+        "relative_l2_error": 0.07582480215743376,
+        "oracle_lambda_error": 0.06217735194685787,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.15155654611789632
+      },
+      {
+        "fixture_id": "TUNE-KS-C-02-n60-s0",
+        "group": "KS-C-02-n60",
+        "seed": 910202,
+        "relative_l2_error": 0.019007706331370323,
+        "oracle_lambda_error": 0.018948573979210844,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.3353818924627066
+      },
+      {
+        "fixture_id": "TUNE-KS-C-02-n60-s1",
+        "group": "KS-C-02-n60",
+        "seed": 911202,
+        "relative_l2_error": 0.0272931045150303,
+        "oracle_lambda_error": 0.02662404053468871,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 1.7855274022205612
+      },
+      {
+        "fixture_id": "TUNE-KS-C-02-n60-s2",
+        "group": "KS-C-02-n60",
+        "seed": 912202,
+        "relative_l2_error": 0.026928134759749082,
+        "oracle_lambda_error": 0.026334179390532265,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.43959417605495477
+      },
+      {
+        "fixture_id": "TUNE-KS-C-02-n60-s3",
+        "group": "KS-C-02-n60",
+        "seed": 913202,
+        "relative_l2_error": 0.022609863603429668,
+        "oracle_lambda_error": 0.02261587255563488,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.4399085680632842
+      },
+      {
+        "fixture_id": "TUNE-KS-C-02-n60-s4",
+        "group": "KS-C-02-n60",
+        "seed": 914202,
+        "relative_l2_error": 0.03449185870137137,
+        "oracle_lambda_error": 0.033838906118530736,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.17419282967287775
+      },
+      {
+        "fixture_id": "TUNE-KS-C-02-n60-s5",
+        "group": "KS-C-02-n60",
+        "seed": 915202,
+        "relative_l2_error": 0.0372411370941984,
+        "oracle_lambda_error": 0.03347956547102721,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.13136327783136068
+      },
+      {
+        "fixture_id": "TUNE-KS-C-03-n60-s0",
+        "group": "KS-C-03-n60",
+        "seed": 910203,
+        "relative_l2_error": 0.052730802708140075,
+        "oracle_lambda_error": 0.045394746289033665,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 1.0300859821430322
+      },
+      {
+        "fixture_id": "TUNE-KS-C-03-n60-s1",
+        "group": "KS-C-03-n60",
+        "seed": 911203,
+        "relative_l2_error": 0.06219000813167805,
+        "oracle_lambda_error": 0.06068975213066307,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 0.8845055801619471
+      },
+      {
+        "fixture_id": "TUNE-KS-C-03-n60-s2",
+        "group": "KS-C-03-n60",
+        "seed": 912203,
+        "relative_l2_error": 0.044903763205680076,
+        "oracle_lambda_error": 0.04150087914763387,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 1.6303492426062625
+      },
+      {
+        "fixture_id": "TUNE-KS-C-03-n60-s3",
+        "group": "KS-C-03-n60",
+        "seed": 913203,
+        "relative_l2_error": 0.08896597454592015,
+        "oracle_lambda_error": 0.06975526224976163,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 0.22204571438476753
+      },
+      {
+        "fixture_id": "TUNE-KS-C-03-n60-s4",
+        "group": "KS-C-03-n60",
+        "seed": 914203,
+        "relative_l2_error": 0.06268219489238008,
+        "oracle_lambda_error": 0.04955769044264877,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 1.070408435605157
+      },
+      {
+        "fixture_id": "TUNE-KS-C-03-n60-s5",
+        "group": "KS-C-03-n60",
+        "seed": 915203,
+        "relative_l2_error": 0.02190965958599967,
+        "oracle_lambda_error": 0.021417231582257577,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 0.48255451494803403
+      },
+      {
+        "fixture_id": "TUNE-KS-C-04-n60-s0",
+        "group": "KS-C-04-n60",
+        "seed": 910204,
+        "relative_l2_error": 0.02106303946863339,
+        "oracle_lambda_error": 0.021035789765822332,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.15300834798839272
+      },
+      {
+        "fixture_id": "TUNE-KS-C-04-n60-s1",
+        "group": "KS-C-04-n60",
+        "seed": 911204,
+        "relative_l2_error": 0.015890732447362933,
+        "oracle_lambda_error": 0.01580618693546138,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.0852177652503585
+      },
+      {
+        "fixture_id": "TUNE-KS-C-04-n60-s2",
+        "group": "KS-C-04-n60",
+        "seed": 912204,
+        "relative_l2_error": 0.027040420832930238,
+        "oracle_lambda_error": 0.026874003460214124,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.1485537771107934
+      },
+      {
+        "fixture_id": "TUNE-KS-C-04-n60-s3",
+        "group": "KS-C-04-n60",
+        "seed": 913204,
+        "relative_l2_error": 0.014342390154147563,
+        "oracle_lambda_error": 0.014046222404076335,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.45502475336030657
+      },
+      {
+        "fixture_id": "TUNE-KS-C-04-n60-s4",
+        "group": "KS-C-04-n60",
+        "seed": 914204,
+        "relative_l2_error": 0.020734379798909446,
+        "oracle_lambda_error": 0.02054541541364955,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.6446907910502518
+      },
+      {
+        "fixture_id": "TUNE-KS-C-04-n60-s5",
+        "group": "KS-C-04-n60",
+        "seed": 915204,
+        "relative_l2_error": 0.018884850975042673,
+        "oracle_lambda_error": 0.01877557542023314,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.3514233678074337
+      }
+    ]
+  },
+  "validation_seed_base_720000": {
+    "summary": {
+      "n": 72,
+      "mean_error": 0.035163581744884605,
+      "rms_error": 0.04008786479177109,
+      "max_error": 0.11554234751631476,
+      "n_over_5pct": 15,
+      "oracle_mean_error": 0.03001495755898266,
+      "oracle_max_error": 0.11238229692910148,
+      "oracle_n_over_5pct": 8,
+      "over_gate_sensitivity_rejected": 14,
+      "sensitivity_reject_fraction": 0.7083333333333334
+    },
+    "fixtures": [
+      {
+        "fixture_id": "VAL-KS-A-01-n60-s0",
+        "group": "KS-A-01-n60",
+        "seed": 720001,
+        "relative_l2_error": 0.027366433550010956,
+        "oracle_lambda_error": 0.021221766140581386,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.10582227850272574
+      },
+      {
+        "fixture_id": "VAL-KS-A-01-n60-s1",
+        "group": "KS-A-01-n60",
+        "seed": 721001,
+        "relative_l2_error": 0.051881134708912674,
+        "oracle_lambda_error": 0.0415560400609096,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 1.1372333553287857
+      },
+      {
+        "fixture_id": "VAL-KS-A-01-n60-s2",
+        "group": "KS-A-01-n60",
+        "seed": 722001,
+        "relative_l2_error": 0.061664674726614466,
+        "oracle_lambda_error": 0.03491052186230229,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.17250520124539234
+      },
+      {
+        "fixture_id": "VAL-KS-A-01-n60-s3",
+        "group": "KS-A-01-n60",
+        "seed": 723001,
+        "relative_l2_error": 0.03553958138035346,
+        "oracle_lambda_error": 0.035416294186967755,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.26126123476582014
+      },
+      {
+        "fixture_id": "VAL-KS-A-01-n60-s4",
+        "group": "KS-A-01-n60",
+        "seed": 724001,
+        "relative_l2_error": 0.059528037639003106,
+        "oracle_lambda_error": 0.05758391376089005,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.06975379829873746
+      },
+      {
+        "fixture_id": "VAL-KS-A-01-n60-s5",
+        "group": "KS-A-01-n60",
+        "seed": 725001,
+        "relative_l2_error": 0.06222851103420922,
+        "oracle_lambda_error": 0.03624648079741292,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.39523975529526595
+      },
+      {
+        "fixture_id": "VAL-KS-A-02-n60-s0",
+        "group": "KS-A-02-n60",
+        "seed": 720002,
+        "relative_l2_error": 0.040054812254989684,
+        "oracle_lambda_error": 0.03820548330314225,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.2608259795004543
+      },
+      {
+        "fixture_id": "VAL-KS-A-02-n60-s1",
+        "group": "KS-A-02-n60",
+        "seed": 721002,
+        "relative_l2_error": 0.036497172327565615,
+        "oracle_lambda_error": 0.030975823046883687,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.17369910472381292
+      },
+      {
+        "fixture_id": "VAL-KS-A-02-n60-s2",
+        "group": "KS-A-02-n60",
+        "seed": 722002,
+        "relative_l2_error": 0.03447864744337477,
+        "oracle_lambda_error": 0.027108303485761764,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.2452086491156708
+      },
+      {
+        "fixture_id": "VAL-KS-A-02-n60-s3",
+        "group": "KS-A-02-n60",
+        "seed": 723002,
+        "relative_l2_error": 0.03559951970687964,
+        "oracle_lambda_error": 0.0349109447144412,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.1783002684327907
+      },
+      {
+        "fixture_id": "VAL-KS-A-02-n60-s4",
+        "group": "KS-A-02-n60",
+        "seed": 724002,
+        "relative_l2_error": 0.035267997192830275,
+        "oracle_lambda_error": 0.03489417285179198,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.33116630485995846
+      },
+      {
+        "fixture_id": "VAL-KS-A-02-n60-s5",
+        "group": "KS-A-02-n60",
+        "seed": 725002,
+        "relative_l2_error": 0.03804717056129504,
+        "oracle_lambda_error": 0.033073971470932446,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.12329521115136532
+      },
+      {
+        "fixture_id": "VAL-KS-A-03-n60-s0",
+        "group": "KS-A-03-n60",
+        "seed": 720003,
+        "relative_l2_error": 0.02460318372967591,
+        "oracle_lambda_error": 0.012601444851212331,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.06213945911650498
+      },
+      {
+        "fixture_id": "VAL-KS-A-03-n60-s1",
+        "group": "KS-A-03-n60",
+        "seed": 721003,
+        "relative_l2_error": 0.017347435846453776,
+        "oracle_lambda_error": 0.008466915403117116,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.1501097110433388
+      },
+      {
+        "fixture_id": "VAL-KS-A-03-n60-s2",
+        "group": "KS-A-03-n60",
+        "seed": 722003,
+        "relative_l2_error": 0.02750699338162582,
+        "oracle_lambda_error": 0.017104424785944265,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.0640335708987398
+      },
+      {
+        "fixture_id": "VAL-KS-A-03-n60-s3",
+        "group": "KS-A-03-n60",
+        "seed": 723003,
+        "relative_l2_error": 0.03612006305756013,
+        "oracle_lambda_error": 0.030955981341064347,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.035700626639303255
+      },
+      {
+        "fixture_id": "VAL-KS-A-03-n60-s4",
+        "group": "KS-A-03-n60",
+        "seed": 724003,
+        "relative_l2_error": 0.03011775077998007,
+        "oracle_lambda_error": 0.027745269778118156,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.0915963126048651
+      },
+      {
+        "fixture_id": "VAL-KS-A-03-n60-s5",
+        "group": "KS-A-03-n60",
+        "seed": 725003,
+        "relative_l2_error": 0.029440449436465486,
+        "oracle_lambda_error": 0.026399453804365418,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.06620314159100314
+      },
+      {
+        "fixture_id": "VAL-KS-A-04-n60-s0",
+        "group": "KS-A-04-n60",
+        "seed": 720004,
+        "relative_l2_error": 0.03186567399765864,
+        "oracle_lambda_error": 0.031847088874914026,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 2.862797383618447
+      },
+      {
+        "fixture_id": "VAL-KS-A-04-n60-s1",
+        "group": "KS-A-04-n60",
+        "seed": 721004,
+        "relative_l2_error": 0.03468252787281556,
+        "oracle_lambda_error": 0.025859071520033788,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.079018231056924
+      },
+      {
+        "fixture_id": "VAL-KS-A-04-n60-s2",
+        "group": "KS-A-04-n60",
+        "seed": 722004,
+        "relative_l2_error": 0.02788086325062595,
+        "oracle_lambda_error": 0.02789721375533027,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 2.4313271409563826
+      },
+      {
+        "fixture_id": "VAL-KS-A-04-n60-s3",
+        "group": "KS-A-04-n60",
+        "seed": 723004,
+        "relative_l2_error": 0.035688725955628636,
+        "oracle_lambda_error": 0.01868504976713525,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 2.6040112910900826
+      },
+      {
+        "fixture_id": "VAL-KS-A-04-n60-s4",
+        "group": "KS-A-04-n60",
+        "seed": 724004,
+        "relative_l2_error": 0.03898336918428253,
+        "oracle_lambda_error": 0.03563261908011252,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.9052047958645353
+      },
+      {
+        "fixture_id": "VAL-KS-A-04-n60-s5",
+        "group": "KS-A-04-n60",
+        "seed": 725004,
+        "relative_l2_error": 0.020381153558303767,
+        "oracle_lambda_error": 0.02021134759313185,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 1.183603751488843
+      },
+      {
+        "fixture_id": "VAL-KS-B-01-n60-s0",
+        "group": "KS-B-01-n60",
+        "seed": 720101,
+        "relative_l2_error": 0.013480160913932289,
+        "oracle_lambda_error": 0.01259325967248944,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.3653635346998166
+      },
+      {
+        "fixture_id": "VAL-KS-B-01-n60-s1",
+        "group": "KS-B-01-n60",
+        "seed": 721101,
+        "relative_l2_error": 0.023164718455588634,
+        "oracle_lambda_error": 0.017939516303311375,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.06004380040069081
+      },
+      {
+        "fixture_id": "VAL-KS-B-01-n60-s2",
+        "group": "KS-B-01-n60",
+        "seed": 722101,
+        "relative_l2_error": 0.022098042684378264,
+        "oracle_lambda_error": 0.01688138181814926,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.042456382228818625
+      },
+      {
+        "fixture_id": "VAL-KS-B-01-n60-s3",
+        "group": "KS-B-01-n60",
+        "seed": 723101,
+        "relative_l2_error": 0.014165295718583815,
+        "oracle_lambda_error": 0.013873629076249797,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.0892357907127528
+      },
+      {
+        "fixture_id": "VAL-KS-B-01-n60-s4",
+        "group": "KS-B-01-n60",
+        "seed": 724101,
+        "relative_l2_error": 0.01972513774189295,
+        "oracle_lambda_error": 0.017709970516698235,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.0483402577135975
+      },
+      {
+        "fixture_id": "VAL-KS-B-01-n60-s5",
+        "group": "KS-B-01-n60",
+        "seed": 725101,
+        "relative_l2_error": 0.014289619846778349,
+        "oracle_lambda_error": 0.0142150795195592,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.5499035627112645
+      },
+      {
+        "fixture_id": "VAL-KS-B-02-n60-s0",
+        "group": "KS-B-02-n60",
+        "seed": 720102,
+        "relative_l2_error": 0.045935083224101954,
+        "oracle_lambda_error": 0.044848028846705155,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.5266480144506235
+      },
+      {
+        "fixture_id": "VAL-KS-B-02-n60-s1",
+        "group": "KS-B-02-n60",
+        "seed": 721102,
+        "relative_l2_error": 0.057637713614049534,
+        "oracle_lambda_error": 0.056060180030575855,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.6399148095582643
+      },
+      {
+        "fixture_id": "VAL-KS-B-02-n60-s2",
+        "group": "KS-B-02-n60",
+        "seed": 722102,
+        "relative_l2_error": 0.11554234751631476,
+        "oracle_lambda_error": 0.11238229692910148,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.3154523727795799
+      },
+      {
+        "fixture_id": "VAL-KS-B-02-n60-s3",
+        "group": "KS-B-02-n60",
+        "seed": 723102,
+        "relative_l2_error": 0.03524374852291637,
+        "oracle_lambda_error": 0.03535587882243009,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.1930484880538644
+      },
+      {
+        "fixture_id": "VAL-KS-B-02-n60-s4",
+        "group": "KS-B-02-n60",
+        "seed": 724102,
+        "relative_l2_error": 0.04563776345366999,
+        "oracle_lambda_error": 0.0412289261688037,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.18796550087463304
+      },
+      {
+        "fixture_id": "VAL-KS-B-02-n60-s5",
+        "group": "KS-B-02-n60",
+        "seed": 725102,
+        "relative_l2_error": 0.06174450429859942,
+        "oracle_lambda_error": 0.059661643931504464,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.22841716798961323
+      },
+      {
+        "fixture_id": "VAL-KS-B-03-n60-s0",
+        "group": "KS-B-03-n60",
+        "seed": 720103,
+        "relative_l2_error": 0.013016852204834077,
+        "oracle_lambda_error": 0.011432589900246802,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.25751435724709754
+      },
+      {
+        "fixture_id": "VAL-KS-B-03-n60-s1",
+        "group": "KS-B-03-n60",
+        "seed": 721103,
+        "relative_l2_error": 0.01867309785654192,
+        "oracle_lambda_error": 0.015073021643698822,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.02842810867715089
+      },
+      {
+        "fixture_id": "VAL-KS-B-03-n60-s2",
+        "group": "KS-B-03-n60",
+        "seed": 722103,
+        "relative_l2_error": 0.014303725235434729,
+        "oracle_lambda_error": 0.014164138883369747,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.047785422301555316
+      },
+      {
+        "fixture_id": "VAL-KS-B-03-n60-s3",
+        "group": "KS-B-03-n60",
+        "seed": 723103,
+        "relative_l2_error": 0.013233029148300053,
+        "oracle_lambda_error": 0.01259411035589877,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.015546649221934165
+      },
+      {
+        "fixture_id": "VAL-KS-B-03-n60-s4",
+        "group": "KS-B-03-n60",
+        "seed": 724103,
+        "relative_l2_error": 0.014631501242414148,
+        "oracle_lambda_error": 0.011956520479052003,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.031259599390505925
+      },
+      {
+        "fixture_id": "VAL-KS-B-03-n60-s5",
+        "group": "KS-B-03-n60",
+        "seed": 725103,
+        "relative_l2_error": 0.013068316307693178,
+        "oracle_lambda_error": 0.011341301644058891,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.08977823913755938
+      },
+      {
+        "fixture_id": "VAL-KS-B-04-n60-s0",
+        "group": "KS-B-04-n60",
+        "seed": 720104,
+        "relative_l2_error": 0.016891021029105256,
+        "oracle_lambda_error": 0.014612007590591898,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.5207778019506941
+      },
+      {
+        "fixture_id": "VAL-KS-B-04-n60-s1",
+        "group": "KS-B-04-n60",
+        "seed": 721104,
+        "relative_l2_error": 0.021834355928382974,
+        "oracle_lambda_error": 0.01924250688308426,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.129653741920567
+      },
+      {
+        "fixture_id": "VAL-KS-B-04-n60-s2",
+        "group": "KS-B-04-n60",
+        "seed": 722104,
+        "relative_l2_error": 0.0182054866165066,
+        "oracle_lambda_error": 0.017357336056141703,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.37683923233165634
+      },
+      {
+        "fixture_id": "VAL-KS-B-04-n60-s3",
+        "group": "KS-B-04-n60",
+        "seed": 723104,
+        "relative_l2_error": 0.01753230506563989,
+        "oracle_lambda_error": 0.016321036881415386,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.07442294467781037
+      },
+      {
+        "fixture_id": "VAL-KS-B-04-n60-s4",
+        "group": "KS-B-04-n60",
+        "seed": 724104,
+        "relative_l2_error": 0.021320735948382248,
+        "oracle_lambda_error": 0.018174152099981734,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.08263730605654873
+      },
+      {
+        "fixture_id": "VAL-KS-B-04-n60-s5",
+        "group": "KS-B-04-n60",
+        "seed": 725104,
+        "relative_l2_error": 0.01883204177422066,
+        "oracle_lambda_error": 0.017719221801149068,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.05193427107461349
+      },
+      {
+        "fixture_id": "VAL-KS-C-01-n60-s0",
+        "group": "KS-C-01-n60",
+        "seed": 720201,
+        "relative_l2_error": 0.06217573407039669,
+        "oracle_lambda_error": 0.03111532684920283,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.840944122550946
+      },
+      {
+        "fixture_id": "VAL-KS-C-01-n60-s1",
+        "group": "KS-C-01-n60",
+        "seed": 721201,
+        "relative_l2_error": 0.071059776704151,
+        "oracle_lambda_error": 0.0434049814113205,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 3.8178688305052964
+      },
+      {
+        "fixture_id": "VAL-KS-C-01-n60-s2",
+        "group": "KS-C-01-n60",
+        "seed": 722201,
+        "relative_l2_error": 0.08910506682640837,
+        "oracle_lambda_error": 0.039172827540939,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.3742688654354064
+      },
+      {
+        "fixture_id": "VAL-KS-C-01-n60-s3",
+        "group": "KS-C-01-n60",
+        "seed": 723201,
+        "relative_l2_error": 0.04905041178938379,
+        "oracle_lambda_error": 0.044982374234629606,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 4.675931319636085
+      },
+      {
+        "fixture_id": "VAL-KS-C-01-n60-s4",
+        "group": "KS-C-01-n60",
+        "seed": 724201,
+        "relative_l2_error": 0.02873991422377387,
+        "oracle_lambda_error": 0.028662400055370008,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.272172399609824
+      },
+      {
+        "fixture_id": "VAL-KS-C-01-n60-s5",
+        "group": "KS-C-01-n60",
+        "seed": 725201,
+        "relative_l2_error": 0.028605370772554605,
+        "oracle_lambda_error": 0.024342475597120113,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.9536099240237863
+      },
+      {
+        "fixture_id": "VAL-KS-C-02-n60-s0",
+        "group": "KS-C-02-n60",
+        "seed": 720202,
+        "relative_l2_error": 0.04165696919331239,
+        "oracle_lambda_error": 0.03580245247853092,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 1.070762543540713
+      },
+      {
+        "fixture_id": "VAL-KS-C-02-n60-s1",
+        "group": "KS-C-02-n60",
+        "seed": 721202,
+        "relative_l2_error": 0.02523003218412244,
+        "oracle_lambda_error": 0.02503786557134909,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.13538119941501897
+      },
+      {
+        "fixture_id": "VAL-KS-C-02-n60-s2",
+        "group": "KS-C-02-n60",
+        "seed": 722202,
+        "relative_l2_error": 0.033490472149050654,
+        "oracle_lambda_error": 0.03352218818758243,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.07889786201954109
+      },
+      {
+        "fixture_id": "VAL-KS-C-02-n60-s3",
+        "group": "KS-C-02-n60",
+        "seed": 723202,
+        "relative_l2_error": 0.02330472503093081,
+        "oracle_lambda_error": 0.022514531992986433,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 1.4080850225497579
+      },
+      {
+        "fixture_id": "VAL-KS-C-02-n60-s4",
+        "group": "KS-C-02-n60",
+        "seed": 724202,
+        "relative_l2_error": 0.02738732253475377,
+        "oracle_lambda_error": 0.0270972503617294,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.060017277256264705
+      },
+      {
+        "fixture_id": "VAL-KS-C-02-n60-s5",
+        "group": "KS-C-02-n60",
+        "seed": 725202,
+        "relative_l2_error": 0.04120949575901794,
+        "oracle_lambda_error": 0.04114825979920852,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.20472175571978427
+      },
+      {
+        "fixture_id": "VAL-KS-C-03-n60-s0",
+        "group": "KS-C-03-n60",
+        "seed": 720203,
+        "relative_l2_error": 0.05211496088985529,
+        "oracle_lambda_error": 0.05199242827627784,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 0.47795257605780705
+      },
+      {
+        "fixture_id": "VAL-KS-C-03-n60-s1",
+        "group": "KS-C-03-n60",
+        "seed": 721203,
+        "relative_l2_error": 0.06286656206755499,
+        "oracle_lambda_error": 0.05922531186120062,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 0.3213275509955858
+      },
+      {
+        "fixture_id": "VAL-KS-C-03-n60-s2",
+        "group": "KS-C-03-n60",
+        "seed": 722203,
+        "relative_l2_error": 0.05848258532307135,
+        "oracle_lambda_error": 0.047849838091281904,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 1.5877817376917662
+      },
+      {
+        "fixture_id": "VAL-KS-C-03-n60-s3",
+        "group": "KS-C-03-n60",
+        "seed": 723203,
+        "relative_l2_error": 0.06013925349392069,
+        "oracle_lambda_error": 0.05590238765747879,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 3.078319140169149
+      },
+      {
+        "fixture_id": "VAL-KS-C-03-n60-s4",
+        "group": "KS-C-03-n60",
+        "seed": 724203,
+        "relative_l2_error": 0.04316074719278577,
+        "oracle_lambda_error": 0.04208905234606988,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 2.5945322247858678
+      },
+      {
+        "fixture_id": "VAL-KS-C-03-n60-s5",
+        "group": "KS-C-03-n60",
+        "seed": 725203,
+        "relative_l2_error": 0.05811574141454925,
+        "oracle_lambda_error": 0.05450196594363714,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 1.7686873769774853
+      },
+      {
+        "fixture_id": "VAL-KS-C-04-n60-s0",
+        "group": "KS-C-04-n60",
+        "seed": 720204,
+        "relative_l2_error": 0.025754662651291015,
+        "oracle_lambda_error": 0.024453463967114515,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.3721316289018881
+      },
+      {
+        "fixture_id": "VAL-KS-C-04-n60-s1",
+        "group": "KS-C-04-n60",
+        "seed": 721204,
+        "relative_l2_error": 0.01756824370080647,
+        "oracle_lambda_error": 0.01668388035783932,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.2539379511560154
+      },
+      {
+        "fixture_id": "VAL-KS-C-04-n60-s2",
+        "group": "KS-C-04-n60",
+        "seed": 722204,
+        "relative_l2_error": 0.023367164394102694,
+        "oracle_lambda_error": 0.018152137066013783,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.773869791990092
+      },
+      {
+        "fixture_id": "VAL-KS-C-04-n60-s3",
+        "group": "KS-C-04-n60",
+        "seed": 723204,
+        "relative_l2_error": 0.017830205744363663,
+        "oracle_lambda_error": 0.017732167159062992,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 1.002856425630051
+      },
+      {
+        "fixture_id": "VAL-KS-C-04-n60-s4",
+        "group": "KS-C-04-n60",
+        "seed": 724204,
+        "relative_l2_error": 0.024360261810299207,
+        "oracle_lambda_error": 0.021197121788911855,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.5013996092723564
+      },
+      {
+        "fixture_id": "VAL-KS-C-04-n60-s5",
+        "group": "KS-C-04-n60",
+        "seed": 725204,
+        "relative_l2_error": 0.02402371878585778,
+        "oracle_lambda_error": 0.022246923561130047,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.35588007552690176
+      }
+    ]
+  },
+  "gate_60db": {
+    "summary": {
+      "n": 12,
+      "mean_error": 0.033159209612549964,
+      "rms_error": 0.03759361399314531,
+      "max_error": 0.06241003399464343,
+      "n_over_5pct": 3,
+      "oracle_mean_error": 0.028385040555075212,
+      "oracle_max_error": 0.05400169133033209,
+      "oracle_n_over_5pct": 2,
+      "over_gate_sensitivity_rejected": 3,
+      "sensitivity_reject_fraction": 1.0
+    },
+    "fixtures": [
+      {
+        "fixture_id": "KS-A-01-n60",
+        "group": "KS-A-01-n60",
+        "seed": 64061,
+        "relative_l2_error": 0.027319022586150436,
+        "oracle_lambda_error": 0.02262940500778366,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.17542127298484364
+      },
+      {
+        "fixture_id": "KS-A-02-n60",
+        "group": "KS-A-02-n60",
+        "seed": 64063,
+        "relative_l2_error": 0.052822907611900685,
+        "oracle_lambda_error": 0.03809319341058179,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.8483819447742204
+      },
+      {
+        "fixture_id": "KS-A-03-n60",
+        "group": "KS-A-03-n60",
+        "seed": 64065,
+        "relative_l2_error": 0.03210355668776595,
+        "oracle_lambda_error": 0.031157925800807593,
+        "lambda_selected": 0.12589254117941662,
+        "sensitivity_diff": 0.41134198480739737
+      },
+      {
+        "fixture_id": "KS-A-04-n60",
+        "group": "KS-A-04-n60",
+        "seed": 64067,
+        "relative_l2_error": 0.015248516931905974,
+        "oracle_lambda_error": 0.011894638225845387,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.8176204691938112
+      },
+      {
+        "fixture_id": "KS-B-01-n60",
+        "group": "KS-B-01-n60",
+        "seed": 64069,
+        "relative_l2_error": 0.021132970475248248,
+        "oracle_lambda_error": 0.021123766826815132,
+        "lambda_selected": 0.04641588833612791,
+        "sensitivity_diff": 0.4159821977318497
+      },
+      {
+        "fixture_id": "KS-B-02-n60",
+        "group": "KS-B-02-n60",
+        "seed": 64071,
+        "relative_l2_error": 0.062336067809953655,
+        "oracle_lambda_error": 0.05400169133033209,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.6255618319573567
+      },
+      {
+        "fixture_id": "KS-B-03-n60",
+        "group": "KS-B-03-n60",
+        "seed": 64073,
+        "relative_l2_error": 0.02133660944577482,
+        "oracle_lambda_error": 0.012142968336537845,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.1307497029798187
+      },
+      {
+        "fixture_id": "KS-B-04-n60",
+        "group": "KS-B-04-n60",
+        "seed": 64075,
+        "relative_l2_error": 0.015265905576543386,
+        "oracle_lambda_error": 0.01494351785283603,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.15794656447410668
+      },
+      {
+        "fixture_id": "KS-C-01-n60",
+        "group": "KS-C-01-n60",
+        "seed": 64077,
+        "relative_l2_error": 0.04919619353106459,
+        "oracle_lambda_error": 0.04626562308686302,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 2.810304224089437
+      },
+      {
+        "fixture_id": "KS-C-02-n60",
+        "group": "KS-C-02-n60",
+        "seed": 64079,
+        "relative_l2_error": 0.02542347867983937,
+        "oracle_lambda_error": 0.023660849979449013,
+        "lambda_selected": 0.017113283041617845,
+        "sensitivity_diff": 0.9096277076847599
+      },
+      {
+        "fixture_id": "KS-C-03-n60",
+        "group": "KS-C-03-n60",
+        "seed": 64081,
+        "relative_l2_error": 0.06241003399464343,
+        "oracle_lambda_error": 0.05139621577700042,
+        "lambda_selected": 0.0023263050671536284,
+        "sensitivity_diff": 1.0396209801051137
+      },
+      {
+        "fixture_id": "KS-C-04-n60",
+        "group": "KS-C-04-n60",
+        "seed": 64083,
+        "relative_l2_error": 0.01331525201980905,
+        "oracle_lambda_error": 0.013310691026050588,
+        "lambda_selected": 0.006309573444801942,
+        "sensitivity_diff": 0.4632645320706399
+      }
+    ]
+  }
+}

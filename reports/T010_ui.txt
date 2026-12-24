@@ -1,0 +1,36 @@
+T010 Streamlit UI evidence (2026-12-23)
+======================================
+Implementation: app.py + src/kernelscope/ui/{layout,plots,tabs}.py
+Five tabs: 数据检查 / 记忆核反演 / 衰减判定 / 长时重建与频谱 / 导出与报告
+Left controls: preset select (all 84 frozen fixtures), CSV/JSON import,
+time unit, equilibrium-autocorrelation assumption confirmation, basis
+count (12/24/32/48), regularization mode (frozen Tikhonov D2 + GCV,
+BOOK 5.5; robust-GCV variant reverted in T013, ADR-008), horizon
+factor (2x/3x/5x). SYNTHETIC / LOCAL_IMPORT source label
+on the banner and every tab. Rejected gate: no prediction chart, no
+correlation_reconstructed.csv download; diagnostics are text/table
+outside the Plotly figures (legend cannot hide them). Plotly figures:
+C(t), K(t) with GCV-neighbourhood envelope band, GCV curve, decay
+envelope,
+reconstruction (observed/prediction line types), short/long spectrum
+(FINITE_HORIZON). PNG export via the Plotly chart toolbar (kaleido is
+not in the pinned lock; no dependency added).
+
+Verification: Streamlit AppTest (tests/e2e/test_ui_app.py, 11 tests):
+five tab labels; allowed preset KS-A-01 (6 plotly charts, 4 downloads);
+rejected KS-F-01/KS-D-01/KS-E-01 (5 charts, no prediction download,
+diagnostics table present); KS-C-01 allowed; unconfirmed assumption
+blocks extrapolation; basis 32 + horizon 5x; CSV import LOCAL_IMPORT
+with assumption gate; invalid CSV explicit error; reconstruction
+figure is None when rejected and carries C_pred (prediction) trace
+when allowed.
+Local server smoke: `streamlit run app.py --server.address 127.0.0.1`
+headless on port 8791; GET /healthz -> 200, GET / -> 200.
+
+Playwright screenshots: CAPTURED (FR12, SPEC 1.1). Five real browser
+screenshots (1440x2000 PNG, one per tab) are delivered in
+screenshots/ (tab1-data-check.png .. tab5-export-report.png), taken
+2026-12-23 with Playwright 1.66.1 driving headless Chromium against a
+locally running app.py. Playwright is dev-only tooling, deliberately
+not in requirements.lock / .venv. File sizes, SHA-256 hashes,
+versions and capture commands: screenshots/README.md.

@@ -1,0 +1,43 @@
+T012 privacy / offline evidence (G-K10)
+=======================================
+Method: unshare -rn network namespace, loopback only, no external route
+
+Static checks (product code src/ + app.py):
+  network/LLM import hits: []
+  gatherUsageStats = false: True
+  server address 127.0.0.1: True
+  server headless: True
+
+Offline run (network namespace, loopback only):
+{
+  "external_connect": "blocked: OSError",
+  "apptest_exception": [],
+  "apptest_tabs": [
+    "\u6570\u636e\u68c0\u67e5",
+    "\u8bb0\u5fc6\u6838\u53cd\u6f14",
+    "\u8870\u51cf\u5224\u5b9a",
+    "\u957f\u65f6\u91cd\u5efa\u4e0e\u9891\u8c31",
+    "\u5bfc\u51fa\u4e0e\u62a5\u544a"
+  ],
+  "apptest_plotly_charts": 6,
+  "apptest_downloads": [
+    "\u4e0b\u8f7d analysis.json",
+    "\u4e0b\u8f7d kernel.csv",
+    "\u4e0b\u8f7d correlation_reconstructed.csv",
+    "\u4e0b\u8f7d spectrum.csv"
+  ],
+  "export_files": [
+    "analysis.json",
+    "correlation_reconstructed.csv",
+    "kernel.csv",
+    "spectrum.csv"
+  ],
+  "streamlit_healthz_status": 200
+}
+
+Data handling: imported CSV/JSON is parsed in local process memory;
+exports are browser downloads (default: nothing written to the
+project directory); no telemetry, external API, LLM or GPU call;
+0 real humans in validation (synthetic fixtures only).
+
+G-K10 offline: PASS

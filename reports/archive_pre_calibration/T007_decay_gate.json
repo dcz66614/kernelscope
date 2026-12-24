@@ -1,0 +1,4873 @@
+{
+  "summary": {
+    "n_fixtures": 108,
+    "status_counts": {
+      "EXTRAPOLATION_ALLOWED": 34,
+      "REJECT_KERNEL_NOT_DECAYED": 38,
+      "REJECT_REGULARIZATION_UNSTABLE": 36
+    },
+    "check_failure_counts": {
+      "tail_rms": 60,
+      "decay_deadline": 62,
+      "tail_slope": 15,
+      "sensitivity": 36,
+      "condition": 0,
+      "input_residual": 0
+    },
+    "clean_KS_AB": {
+      "allowed": 20,
+      "n": 20,
+      "allowed_ids": [
+        "KS-A-01",
+        "KS-A-02",
+        "KS-A-03",
+        "KS-A-04",
+        "KS-A-05",
+        "KS-A-06",
+        "KS-A-07",
+        "KS-A-08",
+        "KS-A-09",
+        "KS-A-10",
+        "KS-B-01",
+        "KS-B-02",
+        "KS-B-03",
+        "KS-B-04",
+        "KS-B-05",
+        "KS-B-06",
+        "KS-B-07",
+        "KS-B-08",
+        "KS-B-09",
+        "KS-B-10"
+      ]
+    },
+    "clean_KS_C": {
+      "allowed": 0,
+      "n": 10,
+      "allowed_ids": []
+    },
+    "clean_KS_ABC_qualified": {
+      "allowed": 20,
+      "n": 30,
+      "allowed_ids": [
+        "KS-A-01",
+        "KS-A-02",
+        "KS-A-03",
+        "KS-A-04",
+        "KS-A-05",
+        "KS-A-06",
+        "KS-A-07",
+        "KS-A-08",
+        "KS-A-09",
+        "KS-A-10",
+        "KS-B-01",
+        "KS-B-02",
+        "KS-B-03",
+        "KS-B-04",
+        "KS-B-05",
+        "KS-B-06",
+        "KS-B-07",
+        "KS-B-08",
+        "KS-B-09",
+        "KS-B-10"
+      ]
+    },
+    "noise60_KS_ABC": {
+      "allowed": 3,
+      "n": 12,
+      "allowed_ids": [
+        "KS-A-04-n60",
+        "KS-B-01-n60",
+        "KS-B-03-n60"
+      ]
+    },
+    "noise40_KS_ABC": {
+      "allowed": 1,
+      "n": 12,
+      "allowed_ids": [
+        "KS-B-03-n40"
+      ]
+    },
+    "rejection_set_DE_all_plus_F_noise": {
+      "allowed": 0,
+      "n": 44,
+      "allowed_ids": [],
+      "false_allows": 0
+    },
+    "clean_KS_F_expectation_mismatch": {
+      "allowed": 10,
+      "n": 10,
+      "allowed_ids": [
+        "KS-F-01",
+        "KS-F-02",
+        "KS-F-03",
+        "KS-F-04",
+        "KS-F-05",
+        "KS-F-06",
+        "KS-F-07",
+        "KS-F-08",
+        "KS-F-09",
+        "KS-F-10"
+      ]
+    },
+    "notes": [
+      "Frozen BOOK 5.5-5.7 thresholds applied unchanged.",
+      "KS-C clean 0/10: kernels have not decayed to 5% envelope inside the window (KS-C-09 tail passes, decay deadline 1.64 > 1.60).",
+      "KS-F clean 10/10 allowed despite manifest expected_gate=reject: true kernels decay in-window, error <=1.2%, sensitivity ~0; KS-F noise variants rejected 8/8 via sensitivity.",
+      "60 dB allow rate is sensitivity-limited (3/12); the sensitivity flag is not selective (see reports/gk2_tuning.md)."
+    ]
+  },
+  "fixtures": [
+    {
+      "fixture_id": "KS-A-01",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0002466546987984668,
+        "decay_deadline": 0.7000000000000001,
+        "tail_slope": -4.867769736552014,
+        "sensitivity": 0.0,
+        "condition": 80885.56728662021,
+        "input_residual": 1.4262920696581353e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.001493551397946705,
+      "lambda_selected": 2.1544346900318865e-06,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0247% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.7 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -4.868 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=8.089e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.426e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-02",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 7.636509382370049e-08,
+        "decay_deadline": 0.4,
+        "tail_slope": -4.726758055652245,
+        "sensitivity": 0.00014003404437821192,
+        "condition": 79730.91359016774,
+        "input_residual": 3.6732069046211394e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004531275113962586,
+      "lambda_selected": 2.928644564625237e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0000% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.4 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -4.727 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0140% vs limit 10%",
+        "condition PASS: cond=7.973e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.673e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-03",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0012629806348487449,
+        "decay_deadline": 1.7,
+        "tail_slope": -1.9471697985350782,
+        "sensitivity": 0.0,
+        "condition": 69321.49146842188,
+        "input_residual": 1.9664305091074876e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0012269030549513856,
+      "lambda_selected": 1e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.1263% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.7 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.947 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.932e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.966e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-04",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0002470356557136499,
+        "decay_deadline": 1.401174168297456,
+        "tail_slope": -2.4304306377844367,
+        "sensitivity": 0.0,
+        "condition": 62594.023286271,
+        "input_residual": 3.428577157503133e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0010756576138960896,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0247% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.401 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -2.43 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.259e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.429e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-05",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 1.1200415329004337e-06,
+        "decay_deadline": 0.5750000000000001,
+        "tail_slope": -5.674577493554327,
+        "sensitivity": 0.0,
+        "condition": 64283.5888758115,
+        "input_residual": 7.010216256178124e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.003418128163695552,
+      "lambda_selected": 7.356422544596422e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0001% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.575 vs deadline 2 (80% of window 2.5)",
+        "tail_slope PASS: last-half log-envelope slope -5.675 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.428e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 7.01e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-06",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.00024665356025033874,
+        "decay_deadline": 1.05,
+        "tail_slope": -3.2451906638045296,
+        "sensitivity": 0.0,
+        "condition": 73845.0506572874,
+        "input_residual": 1.7999854983065596e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0016591748043016524,
+      "lambda_selected": 1.4677992676220705e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0247% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.05 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -3.245 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=7.385e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.8e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-07",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 4.858082336908978e-05,
+        "decay_deadline": 0.8999999999999999,
+        "tail_slope": -3.8941034999665014,
+        "sensitivity": 0.0,
+        "condition": 65315.11285998053,
+        "input_residual": 6.312751920814016e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0021572089074870454,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0049% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.9 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -3.894 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.532e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.313e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-08",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.00024653400494300604,
+        "decay_deadline": 1.4000000000000001,
+        "tail_slope": -2.4340368153898106,
+        "sensitivity": 1.8787628850206867e-05,
+        "condition": 22640.810263427724,
+        "input_residual": 1.5117706044159142e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.001623988270684186,
+      "lambda_selected": 1.0797751623277093e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0247% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.4 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -2.434 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0019% vs limit 10%",
+        "condition PASS: cond=2.264e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.512e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-09",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 3.210565254603588e-05,
+        "decay_deadline": 0.4411764705882353,
+        "tail_slope": -8.109919829397667,
+        "sensitivity": 0.0,
+        "condition": 72508.29768001975,
+        "input_residual": 3.678488043813104e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.2000000000000002,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004869330840051673,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 26,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0032% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.4412 vs deadline 1.2 (80% of window 1.5)",
+        "tail_slope PASS: last-half log-envelope slope -8.11 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=7.251e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.678e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-10",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0009609503247166027,
+        "decay_deadline": 2.0500000000000003,
+        "tail_slope": -1.6227271606791671,
+        "sensitivity": 3.310949266393945e-05,
+        "condition": 19910.996360376426,
+        "input_residual": 1.273480099076446e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 4.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0012379631915897654,
+      "lambda_selected": 2.7122725793320295e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0961% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=2.05 vs deadline 4 (80% of window 5)",
+        "tail_slope PASS: last-half log-envelope slope -1.623 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0033% vs limit 10%",
+        "condition PASS: cond=1.991e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.273e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-01",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0075577701470471575,
+        "decay_deadline": 1.545,
+        "tail_slope": -1.622676795821742,
+        "sensitivity": 0.0,
+        "condition": 66879.78841459738,
+        "input_residual": 6.629291350075235e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004322866191475147,
+      "lambda_selected": 7.943282347242821e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.7558% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.545 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -1.623 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.688e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.629e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-02",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.00382344794584252,
+        "decay_deadline": 0.755,
+        "tail_slope": -2.434001703815849,
+        "sensitivity": 0.0,
+        "condition": 80147.07370944352,
+        "input_residual": 6.714520858607035e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.009757060360365635,
+      "lambda_selected": 1.9952623149688828e-09,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.3823% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.755 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -2.434 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=8.015e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.715e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-03",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.00754547354733534,
+        "decay_deadline": 2.05,
+        "tail_slope": -1.217028022226302,
+        "sensitivity": 1.7129155500551866e-05,
+        "condition": 40256.26844013376,
+        "input_residual": 1.4742734075010991e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.003713357492454797,
+      "lambda_selected": 1e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.7545% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=2.05 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.217 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0017% vs limit 10%",
+        "condition PASS: cond=4.026e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.474e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-04",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.002769468592465743,
+        "decay_deadline": 1.2152641878669275,
+        "tail_slope": -1.9444259691713028,
+        "sensitivity": 8.136541350160041e-05,
+        "condition": 54566.97603358671,
+        "input_residual": 1.756636774455449e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004533957067301217,
+      "lambda_selected": 2.928644564625237e-07,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.2769% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.215 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -1.944 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0081% vs limit 10%",
+        "condition PASS: cond=5.457e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.757e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-05",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.007158205534062517,
+        "decay_deadline": 2.5125,
+        "tail_slope": -0.9736344347120164,
+        "sensitivity": 1.8507642322220942e-05,
+        "condition": 46019.666736206666,
+        "input_residual": 1.1597382360449109e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 4.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0035470948617806466,
+      "lambda_selected": 1.9952623149688828e-09,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.7158% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=2.513 vs deadline 4 (80% of window 5)",
+        "tail_slope PASS: last-half log-envelope slope -0.9736 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0019% vs limit 10%",
+        "condition PASS: cond=4.602e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.16e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-06",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.001081941187566708,
+        "decay_deadline": 0.945,
+        "tail_slope": -2.1637543275969477,
+        "sensitivity": 0.00010102442959604609,
+        "condition": 56086.46573254374,
+        "input_residual": 1.2752590591173722e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004846541956621406,
+      "lambda_selected": 1.0797751623277093e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.1082% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.945 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -2.164 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0101% vs limit 10%",
+        "condition PASS: cond=5.609e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.275e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-07",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0017306940269889632,
+        "decay_deadline": 1.04375,
+        "tail_slope": -2.781690459855069,
+        "sensitivity": 0.0,
+        "condition": 68176.39436362432,
+        "input_residual": 6.345089438798616e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004223909675584758,
+      "lambda_selected": 1.0797751623277093e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.1731% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.044 vs deadline 2 (80% of window 2.5)",
+        "tail_slope PASS: last-half log-envelope slope -2.782 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.818e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.345e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-08",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0010287371381545942,
+        "decay_deadline": 0.635,
+        "tail_slope": -3.249357738175197,
+        "sensitivity": 2.4867163172664465e-05,
+        "condition": 60896.78870374351,
+        "input_residual": 7.506730682009627e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.003541576756919067,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.1029% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.635 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -3.249 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0025% vs limit 10%",
+        "condition PASS: cond=6.09e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 7.507e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-09",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0065132715405079485,
+        "decay_deadline": 2.1825,
+        "tail_slope": -1.0828228920366447,
+        "sensitivity": 0.0,
+        "condition": 56223.62981788995,
+        "input_residual": 5.4049091901186644e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0023935009762596562,
+      "lambda_selected": 1e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.6513% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=2.183 vs deadline 3.6 (80% of window 4.5)",
+        "tail_slope PASS: last-half log-envelope slope -1.083 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=5.622e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 5.405e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-10",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.003760184852767025,
+        "decay_deadline": 1.75,
+        "tail_slope": -1.3910625806975083,
+        "sensitivity": 4.3580641937842936e-05,
+        "condition": 36352.47295313945,
+        "input_residual": 1.5368578218516105e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0031923019653397012,
+      "lambda_selected": 2.7122725793320295e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.3760% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.75 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.391 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0044% vs limit 10%",
+        "condition PASS: cond=3.635e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.537e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-01",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.13137895498331126,
+        "decay_deadline": null,
+        "tail_slope": -0.9172624270676074,
+        "sensitivity": 0.0007840713547713875,
+        "condition": 84502.79244188809,
+        "input_residual": 2.4398524298174006e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.002954567559640955,
+      "lambda_selected": 4.298662347082281e-05,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 13.1379% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.9173 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0784% vs limit 10%",
+        "condition PASS: cond=8.45e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.44e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-02",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.24621818451546817,
+        "decay_deadline": null,
+        "tail_slope": -0.37718388740003395,
+        "sensitivity": 0.00026926304560566866,
+        "condition": 82906.44472816646,
+        "input_residual": 3.2021214041042417e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0026733784403159826,
+      "lambda_selected": 0.00011659144011798311,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 24.6218% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.3772 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0269% vs limit 10%",
+        "condition PASS: cond=8.291e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.202e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-03",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0802520606920156,
+        "decay_deadline": null,
+        "tail_slope": -1.2799711167973977,
+        "sensitivity": 0.0012410369922516492,
+        "condition": 85700.40161916817,
+        "input_residual": 2.8838000552207987e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.005170652840123877,
+      "lambda_selected": 4.298662347082281e-05,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 8.0252% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -1.28 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.1241% vs limit 10%",
+        "condition PASS: cond=8.57e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.884e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-04",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.1888510395200118,
+        "decay_deadline": null,
+        "tail_slope": -0.38876151272393705,
+        "sensitivity": 0.0017037113573999234,
+        "condition": 85943.0865823999,
+        "input_residual": 1.6712921431755212e-05
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.00940026290140792,
+      "lambda_selected": 0.00011659144011798311,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 18.8851% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.3888 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.1704% vs limit 10%",
+        "condition PASS: cond=8.594e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.671e-05 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-05",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.07837830639669657,
+        "decay_deadline": null,
+        "tail_slope": -0.9502290893116911,
+        "sensitivity": 0.002625634521956545,
+        "condition": 80450.93280211106,
+        "input_residual": 2.4999196280684735e-05
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.015330600230858695,
+      "lambda_selected": 0.00011659144011798311,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 7.8378% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.9502 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.2626% vs limit 10%",
+        "condition PASS: cond=8.045e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.5e-05 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-06",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.1923191320457982,
+        "decay_deadline": null,
+        "tail_slope": -0.5521095564694302,
+        "sensitivity": 0.002339453097083333,
+        "condition": 87413.3201737879,
+        "input_residual": 7.457301956348806e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.015067241818473315,
+      "lambda_selected": 4.298662347082281e-05,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 19.2319% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.5521 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.2339% vs limit 10%",
+        "condition PASS: cond=8.741e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 7.457e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-07",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.09399423817970791,
+        "decay_deadline": null,
+        "tail_slope": -1.1780671685276214,
+        "sensitivity": 0.0016987159003479908,
+        "condition": 85495.6910527539,
+        "input_residual": 7.594980661896511e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.006180768303775163,
+      "lambda_selected": 0.00011659144011798311,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 9.3994% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2 (80% of window 2.5)",
+        "tail_slope PASS: last-half log-envelope slope -1.178 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.1699% vs limit 10%",
+        "condition PASS: cond=8.55e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 7.595e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-08",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.2742690767649889,
+        "decay_deadline": null,
+        "tail_slope": -0.35171919179389816,
+        "sensitivity": 0.0004835060729904426,
+        "condition": 80169.1511525103,
+        "input_residual": 2.6925188593369984e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 4.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0015233951657187131,
+      "lambda_selected": 0.00011659144011798311,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 27.4269% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 4 (80% of window 5)",
+        "tail_slope PASS: last-half log-envelope slope -0.3517 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0484% vs limit 10%",
+        "condition PASS: cond=8.017e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.693e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-09",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.03335689692240096,
+        "decay_deadline": 1.6400000000000001,
+        "tail_slope": -1.8966329857927988,
+        "sensitivity": 0.002104153006341573,
+        "condition": 83930.81821933993,
+        "input_residual": 6.528798539985465e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.00807933722096681,
+      "lambda_selected": 4.298662347082281e-05,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 3.3357% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=1.64 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -1.897 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.2104% vs limit 10%",
+        "condition PASS: cond=8.393e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.529e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-10",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.07790134406406887,
+        "decay_deadline": null,
+        "tail_slope": -0.8816742857165587,
+        "sensitivity": 0.0009550785233493472,
+        "condition": 80900.76873824018,
+        "input_residual": 3.9701655326544435e-06
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.8000000000000003,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.003285959509463224,
+      "lambda_selected": 0.00011659144011798311,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 7.7901% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.8 (80% of window 3.5)",
+        "tail_slope PASS: last-half log-envelope slope -0.8817 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0955% vs limit 10%",
+        "condition PASS: cond=8.09e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.97e-06 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-01",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9999845886975429,
+        "decay_deadline": null,
+        "tail_slope": -1.8513610954191602e-06,
+        "sensitivity": 0.0,
+        "condition": 82809.95265034381,
+        "input_residual": 1.0637028803544667e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 6.564269151877633e-05,
+      "lambda_selected": 1.584893192461114e-05,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9985% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -1.851e-06 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=8.281e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.064e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-02",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.999983436138486,
+        "decay_deadline": null,
+        "tail_slope": -1.8512779883303557e-06,
+        "sensitivity": 0.0,
+        "condition": 71813.82430712014,
+        "input_residual": 1.056575375804047e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 7.048109931955241e-05,
+      "lambda_selected": 1.584893192461114e-05,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9983% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -1.851e-06 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=7.181e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.057e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-03",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9999909759932708,
+        "decay_deadline": null,
+        "tail_slope": 5.85461690285873e-11,
+        "sensitivity": 0.0,
+        "condition": 73746.12930461158,
+        "input_residual": 8.095464302783147e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 4.6781406190373246e-05,
+      "lambda_selected": 1.4677992676220705e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9991% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 5.855e-11 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=7.375e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 8.095e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-04",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9999857060616478,
+        "decay_deadline": null,
+        "tail_slope": -2.2483000974828316e-06,
+        "sensitivity": 0.0,
+        "condition": 59541.93430117516,
+        "input_residual": 1.914677627947613e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 6.106637403514846e-05,
+      "lambda_selected": 5.843414133735175e-06,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9986% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -2.248e-06 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=5.954e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.915e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-05",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.999993539133774,
+        "decay_deadline": null,
+        "tail_slope": -3.052937779036255e-07,
+        "sensitivity": 0.0,
+        "condition": 38912.55783422885,
+        "input_residual": 1.355958175735535e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 3.330522158407774e-05,
+      "lambda_selected": 2.1544346900318865e-06,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9994% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -3.053e-07 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=3.891e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.356e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-06",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9999962951100984,
+        "decay_deadline": null,
+        "tail_slope": -6.516736500233831e-11,
+        "sensitivity": 0.0,
+        "condition": 83680.49176041207,
+        "input_residual": 5.967200008094408e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 1.1548526018818942e-05,
+      "lambda_selected": 2.928644564625237e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9996% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -6.517e-11 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=8.368e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 5.967e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-07",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9999870725868657,
+        "decay_deadline": null,
+        "tail_slope": -1.347328265919151e-09,
+        "sensitivity": 0.00014669231546881714,
+        "condition": 55293.83288673088,
+        "input_residual": 3.99440960061412e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 6.926630640591314e-05,
+      "lambda_selected": 2.928644564625237e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9987% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2 (80% of window 2.5)",
+        "tail_slope PASS: last-half log-envelope slope -1.347e-09 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0147% vs limit 10%",
+        "condition PASS: cond=5.529e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.994e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-08",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.999984455579774,
+        "decay_deadline": null,
+        "tail_slope": -2.248517626036698e-06,
+        "sensitivity": 0.0,
+        "condition": 48023.5389530058,
+        "input_residual": 3.964538595287031e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 6.773472942573013e-05,
+      "lambda_selected": 5.843414133735175e-06,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9984% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -2.249e-06 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=4.802e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.965e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-09",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9999993742950698,
+        "decay_deadline": null,
+        "tail_slope": -1.8509720599217683e-10,
+        "sensitivity": 0.0,
+        "condition": 44339.57614535173,
+        "input_residual": 1.8099135294098031e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.2000000000000002,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 7.664284496143442e-06,
+      "lambda_selected": 2.7122725793320295e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9999% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.2 (80% of window 1.5)",
+        "tail_slope PASS: last-half log-envelope slope -1.851e-10 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=4.434e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.81e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-10",
+      "family": "KS-D",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9999945255092303,
+        "decay_deadline": null,
+        "tail_slope": -6.026692027661349e-10,
+        "sensitivity": 0.0,
+        "condition": 62158.77230093503,
+        "input_residual": 6.973971837243921e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 2.912941918932788e-05,
+      "lambda_selected": 2.928644564625237e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 99.9995% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -6.027e-10 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.216e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.974e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-01",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8433416795982243,
+        "decay_deadline": null,
+        "tail_slope": -0.09736112660535724,
+        "sensitivity": 0.0,
+        "condition": 60654.419814810106,
+        "input_residual": 1.915430497127896e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 8.146771629997873e-05,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 84.3342% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.09736 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.065e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.915e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-02",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8081772248580472,
+        "decay_deadline": null,
+        "tail_slope": -0.12170115454622832,
+        "sensitivity": 0.0,
+        "condition": 74560.08201421438,
+        "input_residual": 9.824062853228337e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 4.720487695522323e-05,
+      "lambda_selected": 2.7122725793320295e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 80.8177% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.1217 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=7.456e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 9.824e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-03",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8433283194387884,
+        "decay_deadline": null,
+        "tail_slope": -0.06490836435206582,
+        "sensitivity": 0.0,
+        "condition": 19254.310581473987,
+        "input_residual": 2.836807897193665e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 1.9004530304219418e-05,
+      "lambda_selected": 1.4677992676220705e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 84.3328% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.06491 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=1.925e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.837e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-04",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8433287720587025,
+        "decay_deadline": null,
+        "tail_slope": -0.04868117196305914,
+        "sensitivity": 0.0,
+        "condition": 21146.243339693538,
+        "input_residual": 3.642958368775941e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 1.7784190035171604e-05,
+      "lambda_selected": 2.928644564625237e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 84.3329% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.04868 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=2.115e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.643e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-05",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8081764962534472,
+        "decay_deadline": null,
+        "tail_slope": -0.16226798289428412,
+        "sensitivity": 0.0,
+        "condition": 85083.13726112526,
+        "input_residual": 2.4730445487949106e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.2000000000000002,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 6.366846760516948e-05,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 80.8176% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.2 (80% of window 1.5)",
+        "tail_slope PASS: last-half log-envelope slope -0.1623 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=8.508e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.473e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-06",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8373588821140563,
+        "decay_deadline": null,
+        "tail_slope": -0.08113472675176711,
+        "sensitivity": 0.0,
+        "condition": 35391.09068372169,
+        "input_residual": 2.5437159699728077e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 4.2668462187719756e-05,
+      "lambda_selected": 1e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 83.7359% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2 (80% of window 2.5)",
+        "tail_slope PASS: last-half log-envelope slope -0.08113 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=3.539e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.544e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-07",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8433268550749676,
+        "decay_deadline": null,
+        "tail_slope": -0.038945099794890345,
+        "sensitivity": 0.0,
+        "condition": 18240.409308338207,
+        "input_residual": 5.644602339588653e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 4.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 1.9328096823422522e-05,
+      "lambda_selected": 2.928644564625237e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 84.3327% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 4 (80% of window 5)",
+        "tail_slope PASS: last-half log-envelope slope -0.03895 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=1.824e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 5.645e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-08",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8676090080034629,
+        "decay_deadline": null,
+        "tail_slope": -0.054090810784528924,
+        "sensitivity": 0.0,
+        "condition": 17306.330696614936,
+        "input_residual": 3.1689688296451246e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 2.693753260383184e-05,
+      "lambda_selected": 7.356422544596422e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 86.7609% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.05409 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=1.731e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.169e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-09",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.7528569594271336,
+        "decay_deadline": null,
+        "tail_slope": -0.10817898456955936,
+        "sensitivity": 0.0,
+        "condition": 63854.057410940266,
+        "input_residual": 1.7356256423537343e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 3.2537100103654455e-05,
+      "lambda_selected": 5.411695265464648e-09,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 75.2857% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.1082 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.385e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.736e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-10",
+      "family": "KS-E",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8925947682381735,
+        "decay_deadline": null,
+        "tail_slope": -0.03245422370428252,
+        "sensitivity": 0.0,
+        "condition": 18629.15696066324,
+        "input_residual": 4.047870669834583e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 1.875052884677799e-05,
+      "lambda_selected": 7.943282347242821e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 89.2595% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.03245 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=1.863e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 4.048e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-01",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0028357453853426525,
+        "decay_deadline": 1.05,
+        "tail_slope": -3.9368461050079198,
+        "sensitivity": 1.4285769357309546e-05,
+        "condition": 90622.33076959028,
+        "input_residual": 1.911035237780919e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004309687664804693,
+      "lambda_selected": 1e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.2836% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.05 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -3.937 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0014% vs limit 10%",
+        "condition PASS: cond=9.062e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.911e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-02",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 4.1771174383221625e-05,
+        "decay_deadline": 0.9375,
+        "tail_slope": -5.66739663433406,
+        "sensitivity": 7.119897990421879e-06,
+        "condition": 91040.4765272888,
+        "input_residual": 7.782381091870992e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.010038562546980196,
+      "lambda_selected": 1.0797751623277093e-07,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0042% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.9375 vs deadline 2 (80% of window 2.5)",
+        "tail_slope PASS: last-half log-envelope slope -5.667 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0007% vs limit 10%",
+        "condition PASS: cond=9.104e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 7.782e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-03",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0029238449643697807,
+        "decay_deadline": 1.575,
+        "tail_slope": -2.595325390142563,
+        "sensitivity": 0.0,
+        "condition": 90197.98926777866,
+        "input_residual": 4.0521156943377363e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.004231506995897323,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.2924% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.575 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -2.595 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=9.02e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 4.052e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-04",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 2.3521366416400724e-06,
+        "decay_deadline": 0.585,
+        "tail_slope": -8.291971236476092,
+        "sensitivity": 1.9593843038637834e-05,
+        "condition": 90718.72326948012,
+        "input_residual": 6.722206420871273e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.011754416217433382,
+      "lambda_selected": 1.9952623149688828e-09,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0002% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.585 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -8.292 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0020% vs limit 10%",
+        "condition PASS: cond=9.072e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.722e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-05",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0007861609407730343,
+        "decay_deadline": 1.3499999999999999,
+        "tail_slope": -3.2072996314732816,
+        "sensitivity": 0.0,
+        "condition": 89757.74038934246,
+        "input_residual": 9.408148297458632e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.00542686311636167,
+      "lambda_selected": 1.4677992676220705e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0786% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.35 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -3.207 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=8.976e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 9.408e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-06",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.00030556470917887023,
+        "decay_deadline": 0.715,
+        "tail_slope": -4.732046036177225,
+        "sensitivity": 0.0,
+        "condition": 71901.35365609896,
+        "input_residual": 2.0696316067477036e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.001494246875968007,
+      "lambda_selected": 5.411695265464648e-09,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0306% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.715 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -4.732 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=7.19e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 2.07e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-07",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 1.209345649245672e-07,
+        "decay_deadline": 0.41000000000000003,
+        "tail_slope": -5.156682447906234,
+        "sensitivity": 0.0,
+        "condition": 69968.97521444102,
+        "input_residual": 6.92627213935543e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.00436582521640184,
+      "lambda_selected": 1.9952623149688828e-09,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0000% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.41 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -5.157 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0000% vs limit 10%",
+        "condition PASS: cond=6.997e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 6.926e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-08",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0003054679912531121,
+        "decay_deadline": 1.43,
+        "tail_slope": -2.366120066647256,
+        "sensitivity": 2.670011914860642e-05,
+        "condition": 28635.476589617163,
+        "input_residual": 1.1144106909078977e-08
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0015750031535501211,
+      "lambda_selected": 3.981071705534969e-08,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0305% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.43 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -2.366 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0027% vs limit 10%",
+        "condition PASS: cond=2.864e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.114e-08 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-09",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 4.782181508918684e-05,
+        "decay_deadline": 0.76,
+        "tail_slope": -7.012125502421094,
+        "sensitivity": 1.5236865755378513e-05,
+        "condition": 91134.04408155338,
+        "input_residual": 1.0156414417996973e-09
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.010002159145842921,
+      "lambda_selected": 5.411695265464648e-09,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.0048% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.76 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -7.012 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0015% vs limit 10%",
+        "condition PASS: cond=9.113e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 1.016e-09 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-10",
+      "family": "KS-F",
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.013939991668672859,
+        "decay_deadline": 2.74,
+        "tail_slope": -1.4829673939588934,
+        "sensitivity": 1.7437655711928198e-05,
+        "condition": 90403.73399981175,
+        "input_residual": 3.318747775598219e-10
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.00334021810734904,
+      "lambda_selected": 2.7122725793320295e-10,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 1.3940% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=2.74 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.483 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 0.0017% vs limit 10%",
+        "condition PASS: cond=9.04e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 3.319e-10 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-01-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.006818703713962443,
+        "decay_deadline": 0.6900000000000001,
+        "tail_slope": 0.6843205854385093,
+        "sensitivity": 0.1476765979498798,
+        "condition": 80918.93307491274,
+        "input_residual": 0.0008457913620065687
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.026233760694171063,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.6819% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.69 vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 0.6843 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 14.7677% vs limit 10%",
+        "condition PASS: cond=8.092e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0008458 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-01-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.010573232277946761,
+        "decay_deadline": 0.6900000000000001,
+        "tail_slope": 0.6229636445293146,
+        "sensitivity": 0.8219708174960587,
+        "condition": 79057.46245688136,
+        "input_residual": 0.00814529245687879
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.07929815050459388,
+      "lambda_selected": 0.9261187281287937,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 1.0573% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.69 vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 0.623 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 82.1971% vs limit 10%",
+        "condition PASS: cond=7.906e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.008145 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-02-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.023357758780525498,
+        "decay_deadline": 0.37,
+        "tail_slope": 2.4926667004147767,
+        "sensitivity": 0.22852625070753171,
+        "condition": 79758.10848679805,
+        "input_residual": 0.0008006625558479839
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.049787342452255585,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 2.3358% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.37 vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 2.493 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 22.8526% vs limit 10%",
+        "condition PASS: cond=7.976e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0008007 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-02-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0342479304105215,
+        "decay_deadline": 0.42,
+        "tail_slope": 0.17335164769864758,
+        "sensitivity": 0.7589914833682274,
+        "condition": 78665.45648240352,
+        "input_residual": 0.008409889026178142
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.11316681418102272,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 3.4248% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.42 vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 0.1734 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 75.8991% vs limit 10%",
+        "condition PASS: cond=7.867e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.00841 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-03-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0021696237633425527,
+        "decay_deadline": 1.7,
+        "tail_slope": -1.5521471695076583,
+        "sensitivity": 0.12001578617510711,
+        "condition": 69233.1625181814,
+        "input_residual": 0.0007493362024616581
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.02487718857558616,
+      "lambda_selected": 0.34145488738336005,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.2170% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.7 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.552 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 12.0016% vs limit 10%",
+        "condition PASS: cond=6.923e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0007493 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-03-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0017777521065407429,
+        "decay_deadline": 1.69,
+        "tail_slope": -1.5062696946043987,
+        "sensitivity": 0.49153146471537174,
+        "condition": 68606.7260399756,
+        "input_residual": 0.007172604300712949
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.033865023936674045,
+      "lambda_selected": 2.5118864315095824,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.1778% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.69 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.506 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 49.1531% vs limit 10%",
+        "condition PASS: cond=6.861e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.007173 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-04-n60",
+      "family": "KS-A",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0015080086854634583,
+        "decay_deadline": 1.3933463796477494,
+        "tail_slope": -0.9579406477599093,
+        "sensitivity": 0.08454602080144057,
+        "condition": 62600.157047636414,
+        "input_residual": 0.0005792439375881943
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.020453582573787633,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.1508% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.393 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.9579 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 8.4546% vs limit 10%",
+        "condition PASS: cond=6.26e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0005792 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-A-04-n40",
+      "family": "KS-A",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.008367460459940345,
+        "decay_deadline": 1.36986301369863,
+        "tail_slope": 0.028762962690297086,
+        "sensitivity": 0.15143446770391378,
+        "condition": 62169.46566720848,
+        "input_residual": 0.005814438357717699
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.03559790444624753,
+      "lambda_selected": 0.9261187281287937,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.8367% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.37 vs deadline 3.2 (80% of window 4)",
+        "tail_slope FAIL: last-half log-envelope slope 0.02876 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 15.1434% vs limit 10%",
+        "condition PASS: cond=6.217e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.005814 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-01-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.007542087221025777,
+        "decay_deadline": 1.5374999999999999,
+        "tail_slope": -1.5613505356612511,
+        "sensitivity": 0.0995304964732078,
+        "condition": 66911.55541916826,
+        "input_residual": 0.0006546531323627618
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.029298001124657545,
+      "lambda_selected": 0.04641588833612791,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.7542% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.537 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -1.561 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 9.9530% vs limit 10%",
+        "condition PASS: cond=6.691e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0006547 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-01-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.04720128339554556,
+        "decay_deadline": null,
+        "tail_slope": -0.06267643265751953,
+        "sensitivity": 0.31411075248846104,
+        "condition": 66473.93296004948,
+        "input_residual": 0.006452814319323071
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0993366759573831,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 4.7201% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.06268 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 31.4111% vs limit 10%",
+        "condition PASS: cond=6.647e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.006453 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-02-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.006303449109409959,
+        "decay_deadline": 0.775,
+        "tail_slope": -1.4708187655458476,
+        "sensitivity": 0.21802684820153911,
+        "condition": 80205.13423261946,
+        "input_residual": 0.0008115281239685319
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.07628474971328755,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.6303% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=0.775 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -1.471 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 21.8027% vs limit 10%",
+        "condition PASS: cond=8.021e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0008115 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-02-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.05248993985714408,
+        "decay_deadline": null,
+        "tail_slope": 2.3985482822700095,
+        "sensitivity": 0.38547441001042676,
+        "condition": 78894.12899838065,
+        "input_residual": 0.007959701448271178
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.1919381736089651,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 5.2490% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 2.399 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 38.5474% vs limit 10%",
+        "condition PASS: cond=7.889e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.00796 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-03-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.007318050971382529,
+        "decay_deadline": 2.08,
+        "tail_slope": -1.3091509995449144,
+        "sensitivity": 0.06541011684342685,
+        "condition": 40250.04708419948,
+        "input_residual": 0.00042108180357347525
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.01129991741374025,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.7318% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=2.08 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.309 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 6.5410% vs limit 10%",
+        "condition PASS: cond=4.025e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0004211 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-03-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "EXTRAPOLATION_ALLOWED",
+      "allowed": true,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.008876229397300761,
+        "decay_deadline": 2.0100000000000002,
+        "tail_slope": -1.1332204336004674,
+        "sensitivity": 0.057203814301795344,
+        "condition": 40268.8334094194,
+        "input_residual": 0.004628821992359915
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.03770119911905243,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.8876% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=2.01 vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -1.133 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 5.7204% vs limit 10%",
+        "condition PASS: cond=4.027e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.004629 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-04-n60",
+      "family": "KS-B",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.0032315860964389573,
+        "decay_deadline": 1.2328767123287672,
+        "tail_slope": -1.9330136776117703,
+        "sensitivity": 0.11282675468359507,
+        "condition": 54565.32797311402,
+        "input_residual": 0.0005289446101180963
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.011291402857196002,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 0.3232% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.233 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -1.933 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 11.2827% vs limit 10%",
+        "condition PASS: cond=5.457e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0005289 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-B-04-n40",
+      "family": "KS-B",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.017505010978268332,
+        "decay_deadline": 1.309197651663405,
+        "tail_slope": 0.21688234736126544,
+        "sensitivity": 0.6506791392380328,
+        "condition": 54674.2072817985,
+        "input_residual": 0.005061894367283359
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.04321348882020493,
+      "lambda_selected": 0.04641588833612791,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 1.7505% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.309 vs deadline 2.4 (80% of window 3)",
+        "tail_slope FAIL: last-half log-envelope slope 0.2169 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 65.0679% vs limit 10%",
+        "condition PASS: cond=5.467e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.005062 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-01-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.12904090495852516,
+        "decay_deadline": null,
+        "tail_slope": -0.8634084051823795,
+        "sensitivity": 0.2557865464818249,
+        "condition": 84384.65569974987,
+        "input_residual": 0.0008753430504369923
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.034569697615855946,
+      "lambda_selected": 0.006309573444801942,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 12.9041% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.8634 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 25.5787% vs limit 10%",
+        "condition PASS: cond=8.438e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0008753 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-01-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.13592078054732357,
+        "decay_deadline": null,
+        "tail_slope": -0.5772009196079536,
+        "sensitivity": 0.6584080135141797,
+        "condition": 84391.60672650846,
+        "input_residual": 0.009311518364903636
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.13912532197560237,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 13.5921% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.5772 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 65.8408% vs limit 10%",
+        "condition PASS: cond=8.439e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.009312 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-02-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.2598992946792719,
+        "decay_deadline": null,
+        "tail_slope": -0.35451922927100893,
+        "sensitivity": 0.9583184558418286,
+        "condition": 82873.88766317931,
+        "input_residual": 0.0008871049724267103
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.032590801192793464,
+      "lambda_selected": 0.006309573444801942,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 25.9899% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.3545 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 95.8318% vs limit 10%",
+        "condition PASS: cond=8.287e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0008871 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-02-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.441248535039867,
+        "decay_deadline": null,
+        "tail_slope": 0.030653283149795676,
+        "sensitivity": 0.487738019096662,
+        "condition": 81726.53849897029,
+        "input_residual": 0.008980783553870716
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.2214705834437518,
+      "lambda_selected": 0.04641588833612791,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 44.1249% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope FAIL: last-half log-envelope slope 0.03065 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 48.7738% vs limit 10%",
+        "condition PASS: cond=8.173e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.008981 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-03-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.07214555739201028,
+        "decay_deadline": null,
+        "tail_slope": -1.4528499259796868,
+        "sensitivity": 0.37608315209149396,
+        "condition": 85670.15261139163,
+        "input_residual": 0.000957276658295402
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.02056404957585546,
+      "lambda_selected": 0.0023263050671536284,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 7.2146% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -1.453 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 37.6083% vs limit 10%",
+        "condition PASS: cond=8.567e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0009573 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-03-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.11516422127535916,
+        "decay_deadline": null,
+        "tail_slope": -0.8417153892656946,
+        "sensitivity": 0.6076820661452638,
+        "condition": 84684.0842195461,
+        "input_residual": 0.008868912869317826
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.18292360149531647,
+      "lambda_selected": 0.006309573444801942,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 11.5164% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.8417 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 60.7682% vs limit 10%",
+        "condition PASS: cond=8.468e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.008869 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-04-n60",
+      "family": "KS-C",
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.19096426494495647,
+        "decay_deadline": null,
+        "tail_slope": -0.37696669242267034,
+        "sensitivity": 0.4981232807596538,
+        "condition": 85948.79040732802,
+        "input_residual": 0.0008779528469460823
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.025904316859178714,
+      "lambda_selected": 0.0023263050671536284,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 19.0964% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.377 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 49.8123% vs limit 10%",
+        "condition PASS: cond=8.595e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.000878 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-C-04-n40",
+      "family": "KS-C",
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.2855404880268007,
+        "decay_deadline": null,
+        "tail_slope": -0.21250310732407446,
+        "sensitivity": 0.7740446484011464,
+        "condition": 86018.10018992498,
+        "input_residual": 0.008685393397670688
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.1461714877095245,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 51,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 28.5540% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.2125 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 77.4045% vs limit 10%",
+        "condition PASS: cond=8.602e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.008685 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-01-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9089144795741033,
+        "decay_deadline": null,
+        "tail_slope": -0.09589279162758185,
+        "sensitivity": 0.07953091732906717,
+        "condition": 82761.07279630794,
+        "input_residual": 0.000822796462644158
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.050497994437288724,
+      "lambda_selected": 0.9261187281287937,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 90.8914% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.09589 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 7.9531% vs limit 10%",
+        "condition PASS: cond=8.276e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0008228 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-01-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9799112359973784,
+        "decay_deadline": null,
+        "tail_slope": 0.27088022961800706,
+        "sensitivity": 2.324097008167482,
+        "condition": 82296.80064177359,
+        "input_residual": 0.008950420878234468
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.12295515756529106,
+      "lambda_selected": 0.9261187281287937,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 97.9911% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope FAIL: last-half log-envelope slope 0.2709 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 232.4097% vs limit 10%",
+        "condition PASS: cond=8.23e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.00895 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-02-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9269944236023302,
+        "decay_deadline": null,
+        "tail_slope": -0.07127139824023852,
+        "sensitivity": 0.05015052040392595,
+        "condition": 71818.84995237994,
+        "input_residual": 0.0007137525307254037
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.04290784952678633,
+      "lambda_selected": 0.34145488738336005,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 92.6994% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.07127 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 5.0151% vs limit 10%",
+        "condition PASS: cond=7.182e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0007138 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-02-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8825525214668305,
+        "decay_deadline": null,
+        "tail_slope": -0.12001272933081607,
+        "sensitivity": 0.248548147712432,
+        "condition": 71314.08233538683,
+        "input_residual": 0.007084104218558105
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.06113557549989414,
+      "lambda_selected": 2.5118864315095824,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 88.2553% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.12 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 24.8548% vs limit 10%",
+        "condition PASS: cond=7.131e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.007084 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-03-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9278051039652414,
+        "decay_deadline": null,
+        "tail_slope": -0.11496394966887956,
+        "sensitivity": 0.0870213025887542,
+        "condition": 73704.46153603424,
+        "input_residual": 0.0007116184720082888
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.04291754507608708,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 92.7805% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.115 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 8.7021% vs limit 10%",
+        "condition PASS: cond=7.37e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0007116 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-03-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8699374420661514,
+        "decay_deadline": null,
+        "tail_slope": -0.22296731678355744,
+        "sensitivity": 0.385540846433561,
+        "condition": 73160.67351113613,
+        "input_residual": 0.0074653524587157075
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.06731555239465843,
+      "lambda_selected": 2.5118864315095824,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 86.9937% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.223 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 38.5541% vs limit 10%",
+        "condition PASS: cond=7.316e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.007465 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-04-n60",
+      "family": "KS-D",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.9854195359381853,
+        "decay_deadline": null,
+        "tail_slope": -0.0069263354003759265,
+        "sensitivity": 0.19447971518666646,
+        "condition": 59573.5977932773,
+        "input_residual": 0.000698798714138161
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.013845292038047288,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 98.5420% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.006926 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 19.4480% vs limit 10%",
+        "condition PASS: cond=5.957e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0006988 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-D-04-n40",
+      "family": "KS-D",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8886567448225697,
+        "decay_deadline": null,
+        "tail_slope": -0.1873824761576048,
+        "sensitivity": 0.39674355198662525,
+        "condition": 59549.87015908498,
+        "input_residual": 0.006513200789937506
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.060144165552403074,
+      "lambda_selected": 0.9261187281287937,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 88.8657% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.1874 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 39.6744% vs limit 10%",
+        "condition PASS: cond=5.955e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.006513 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-01-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8081411281247841,
+        "decay_deadline": null,
+        "tail_slope": -0.16529137585117154,
+        "sensitivity": 0.07067523921553796,
+        "condition": 60664.53593079093,
+        "input_residual": 0.0006608726918832164
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.030757142328999437,
+      "lambda_selected": 0.04641588833612791,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 80.8141% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.1653 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 7.0675% vs limit 10%",
+        "condition PASS: cond=6.066e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0006609 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-01-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.7617960426466609,
+        "decay_deadline": null,
+        "tail_slope": -0.28017152262305106,
+        "sensitivity": 0.1916385182372937,
+        "condition": 60882.20475859641,
+        "input_residual": 0.006552388681769076
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.05369745607708397,
+      "lambda_selected": 0.9261187281287937,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 76.1796% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.2802 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 19.1639% vs limit 10%",
+        "condition PASS: cond=6.088e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.006552 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-02-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.7708674801990575,
+        "decay_deadline": null,
+        "tail_slope": -0.19218107990597663,
+        "sensitivity": 0.03444007122979455,
+        "condition": 74528.3713212238,
+        "input_residual": 0.0007463258385532986
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.031215877605026143,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 77.0867% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.1922 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 3.4440% vs limit 10%",
+        "condition PASS: cond=7.453e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0007463 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-02-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.6999486956111757,
+        "decay_deadline": null,
+        "tail_slope": -0.40299114760885424,
+        "sensitivity": 1.13017329650409,
+        "condition": 74228.9859863971,
+        "input_residual": 0.007125932429942486
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.07605535233147474,
+      "lambda_selected": 6.812920690579622,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 69.9949% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.403 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 113.0173% vs limit 10%",
+        "condition PASS: cond=7.423e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.007126 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-03-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8298013002699163,
+        "decay_deadline": null,
+        "tail_slope": -0.08098069271042131,
+        "sensitivity": 1.3882328409358635,
+        "condition": 19225.442148199298,
+        "input_residual": 0.0006783083014300463
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.01528666705024917,
+      "lambda_selected": 0.017113283041617845,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 82.9801% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.08098 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 138.8233% vs limit 10%",
+        "condition PASS: cond=1.923e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0006783 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-03-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.7904169003905959,
+        "decay_deadline": null,
+        "tail_slope": -0.13510357154025013,
+        "sensitivity": 0.06381443493947338,
+        "condition": 19102.03165787805,
+        "input_residual": 0.007285920596196198
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.038905450981286685,
+      "lambda_selected": 0.34145488738336005,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 79.0417% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.1351 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 6.3814% vs limit 10%",
+        "condition PASS: cond=1.91e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.007286 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-04-n60",
+      "family": "KS-E",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8342694288158381,
+        "decay_deadline": null,
+        "tail_slope": -0.05673930214107105,
+        "sensitivity": 0.06237577309053549,
+        "condition": 21118.46751908467,
+        "input_residual": 0.000737076614239902
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.01335039070287609,
+      "lambda_selected": 0.04641588833612791,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 83.4269% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.05674 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 6.2376% vs limit 10%",
+        "condition PASS: cond=2.112e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0007371 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-E-04-n40",
+      "family": "KS-E",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_KERNEL_NOT_DECAYED",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": true,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.7801541373516849,
+        "decay_deadline": null,
+        "tail_slope": -0.11342011068231375,
+        "sensitivity": 0.07439762249778563,
+        "condition": 21117.7839435112,
+        "input_residual": 0.00703570169661083
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 3.2,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.04457566568407012,
+      "lambda_selected": 0.9261187281287937,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 78.0154% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 3.2 (80% of window 4)",
+        "tail_slope PASS: last-half log-envelope slope -0.1134 vs < 0",
+        "sensitivity PASS: GCV-neighbourhood kernel diff 7.4398% vs limit 10%",
+        "condition PASS: cond=2.112e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.007036 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-01-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.026966851492365,
+        "decay_deadline": 1.1300000000000001,
+        "tail_slope": -0.7965610254435384,
+        "sensitivity": 2.607914761228385,
+        "condition": 90680.01240831566,
+        "input_residual": 0.0010061062244409943
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.2623405810061182,
+      "lambda_selected": 0.34145488738336005,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 2.6967% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.13 vs deadline 1.6 (80% of window 2)",
+        "tail_slope PASS: last-half log-envelope slope -0.7966 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 260.7915% vs limit 10%",
+        "condition PASS: cond=9.068e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.001006 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-01-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.8279159983071882,
+        "decay_deadline": null,
+        "tail_slope": 0.7089417740087804,
+        "sensitivity": 15.329092327518094,
+        "condition": 89097.97457816906,
+        "input_residual": 0.00980984395631126
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.9334559620891427,
+      "lambda_selected": 1000.0,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 82.7916% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 0.7089 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 1532.9092% vs limit 10%",
+        "condition PASS: cond=8.91e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.00981 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-02-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.09401306941295597,
+        "decay_deadline": null,
+        "tail_slope": 0.6779097551656416,
+        "sensitivity": 0.8206196945484543,
+        "condition": 91233.30951616363,
+        "input_residual": 0.0009145493766114065
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.30096804441399666,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 9.4013% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2 (80% of window 2.5)",
+        "tail_slope FAIL: last-half log-envelope slope 0.6779 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 82.0620% vs limit 10%",
+        "condition PASS: cond=9.123e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0009145 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-02-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.2583766994591178,
+        "decay_deadline": null,
+        "tail_slope": -0.8438458515902063,
+        "sensitivity": 48.90827827830515,
+        "condition": 90256.16246259281,
+        "input_residual": 0.00953565263679997
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.0,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.994703161116791,
+      "lambda_selected": 1000.0,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 25.8377% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2 (80% of window 2.5)",
+        "tail_slope PASS: last-half log-envelope slope -0.8438 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 4890.8278% vs limit 10%",
+        "condition PASS: cond=9.026e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.009536 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-03-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": true,
+        "decay_deadline": true,
+        "tail_slope": true,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.018979284624351164,
+        "decay_deadline": 1.4925,
+        "tail_slope": -0.8097151629216487,
+        "sensitivity": 2.0269328212550612,
+        "condition": 90190.57144377887,
+        "input_residual": 0.0008893096721552407
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.0949622256594236,
+      "lambda_selected": 0.34145488738336005,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms PASS: last 20% RMS ratio 1.8979% vs limit 5% of max envelope",
+        "decay_deadline PASS: sustained-below-5% from t=1.492 vs deadline 2.4 (80% of window 3)",
+        "tail_slope PASS: last-half log-envelope slope -0.8097 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 202.6933% vs limit 10%",
+        "condition PASS: cond=9.019e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.0008893 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-03-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.08919952806244444,
+        "decay_deadline": null,
+        "tail_slope": 0.4500816967017884,
+        "sensitivity": 11.966592362980785,
+        "condition": 88041.60945273869,
+        "input_residual": 0.009694923695176922
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 2.4000000000000004,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.3369139744713574,
+      "lambda_selected": 2.5118864315095824,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 8.9200% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 2.4 (80% of window 3)",
+        "tail_slope FAIL: last-half log-envelope slope 0.4501 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 1196.6592% vs limit 10%",
+        "condition PASS: cond=8.804e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.009695 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-04-n60",
+      "family": "KS-F",
+      "noise_snr_db": 60.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.1457289524112952,
+        "decay_deadline": null,
+        "tail_slope": 2.4768290273238773,
+        "sensitivity": 1.329778929829408,
+        "condition": 90878.43715831054,
+        "input_residual": 0.0010106331309134827
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.4627447890852836,
+      "lambda_selected": 0.12589254117941662,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 14.5729% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 2.477 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 132.9779% vs limit 10%",
+        "condition PASS: cond=9.088e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.001011 vs sanity bound 0.02"
+      ]
+    },
+    {
+      "fixture_id": "KS-F-04-n40",
+      "family": "KS-F",
+      "noise_snr_db": 40.0,
+      "expected_gate": "reject",
+      "status": "REJECT_REGULARIZATION_UNSTABLE",
+      "allowed": false,
+      "checks": {
+        "tail_rms": false,
+        "decay_deadline": false,
+        "tail_slope": false,
+        "sensitivity": false,
+        "condition": true,
+        "input_residual": true
+      },
+      "check_values": {
+        "tail_rms": 0.47995828529460527,
+        "decay_deadline": null,
+        "tail_slope": 1.4484992715211706,
+        "sensitivity": 25.80829998029222,
+        "condition": 90357.90113947375,
+        "input_residual": 0.009376573283869552
+      },
+      "thresholds": {
+        "tail_rms": 0.05,
+        "decay_deadline": 1.6,
+        "tail_slope": 0.0,
+        "sensitivity": 0.1,
+        "condition": 100000000.0,
+        "input_residual": 0.02
+      },
+      "kernel_relative_l2_error": 0.9752712656560252,
+      "lambda_selected": 1000.0,
+      "effective_rank": 24,
+      "envelope_window": 40,
+      "reasons": [
+        "tail_rms FAIL: last 20% RMS ratio 47.9958% vs limit 5% of max envelope",
+        "decay_deadline FAIL: sustained-below-5% from t=n/a vs deadline 1.6 (80% of window 2)",
+        "tail_slope FAIL: last-half log-envelope slope 1.448 vs < 0",
+        "sensitivity FAIL: GCV-neighbourhood kernel diff 2580.8300% vs limit 10%",
+        "condition PASS: cond=9.036e+04 vs limit 1e+08",
+        "input_residual PASS: residual RMS 0.009377 vs sanity bound 0.02"
+      ]
+    }
+  ]
+}

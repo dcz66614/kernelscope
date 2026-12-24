@@ -1,0 +1,1524 @@
+{
+  "summary": {
+    "n_fixtures": 84,
+    "families": [
+      "KS-A",
+      "KS-B",
+      "KS-C",
+      "KS-D",
+      "KS-E",
+      "KS-F"
+    ],
+    "decaying_families": [
+      "KS-A",
+      "KS-B",
+      "KS-C"
+    ],
+    "rejection_families": [
+      "KS-D",
+      "KS-E",
+      "KS-F"
+    ],
+    "max_abs_correlation_diff": 2.377209540327385e-12,
+    "max_abs_kernel_diff": 0.0,
+    "max_abs_analytic_diff": 1.907585200910944e-12,
+    "max_integrated_equation_residual": 0.0001612734284235362,
+    "oracle_tolerance": 1e-06,
+    "oracle_method": "explicit fixed-step RK4 (h<=2.5e-4) on auxiliary-state ODEs; closed-form C(t) for KS-A/KS-D/KS-E; explicit trapezoid integrated-equation residual; no kernelscope imports",
+    "pass": true
+  },
+  "fixtures": [
+    {
+      "fixture_id": "KS-A-01",
+      "family": "KS-A",
+      "params": {
+        "A": 1.0,
+        "tau": 0.2
+      },
+      "seed": 64001,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 4.451994328746878e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 4.340972026284362e-14,
+      "integrated_equation_residual": 1.9080770012558368e-05
+    },
+    {
+      "fixture_id": "KS-A-02",
+      "family": "KS-A",
+      "params": {
+        "A": 2.0,
+        "tau": 0.1
+      },
+      "seed": 64002,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 2.1649348980190553e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 2.1871393585115584e-14,
+      "integrated_equation_residual": 7.254910223519762e-05
+    },
+    {
+      "fixture_id": "KS-A-03",
+      "family": "KS-A",
+      "params": {
+        "A": 0.5,
+        "tau": 0.5
+      },
+      "seed": 64003,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.438849039914203e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.4377388168895777e-13,
+      "integrated_equation_residual": 2.3984531097975825e-05
+    },
+    {
+      "fixture_id": "KS-A-04",
+      "family": "KS-A",
+      "params": {
+        "A": 1.0,
+        "tau": 0.4
+      },
+      "seed": 64004,
+      "t_max": 4.0,
+      "n_points": 512,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.8629542353210127e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.851852005074761e-13,
+      "integrated_equation_residual": 2.799952343135459e-05
+    },
+    {
+      "fixture_id": "KS-A-05",
+      "family": "KS-A",
+      "params": {
+        "A": 3.0,
+        "tau": 0.15
+      },
+      "seed": 64005,
+      "t_max": 2.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.2118084313783584e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.234568003383174e-13,
+      "integrated_equation_residual": 0.0001043098752916416
+    },
+    {
+      "fixture_id": "KS-A-06",
+      "family": "KS-A",
+      "params": {
+        "A": 0.8,
+        "tau": 0.3
+      },
+      "seed": 64006,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 7.949196856316121e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 7.949196856316121e-14,
+      "integrated_equation_residual": 2.9776389153524097e-05
+    },
+    {
+      "fixture_id": "KS-A-07",
+      "family": "KS-A",
+      "params": {
+        "A": 1.5,
+        "tau": 0.25
+      },
+      "seed": 64007,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.0758061108617767e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.0413891970983968e-13,
+      "integrated_equation_residual": 5.5357515468479335e-05
+    },
+    {
+      "fixture_id": "KS-A-08",
+      "family": "KS-A",
+      "params": {
+        "A": 4.0,
+        "tau": 0.4
+      },
+      "seed": 64008,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.652761261183855e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.652900039061933e-12,
+      "integrated_equation_residual": 5.217516312105985e-05
+    },
+    {
+      "fixture_id": "KS-A-09",
+      "family": "KS-A",
+      "params": {
+        "A": 0.6,
+        "tau": 0.12
+      },
+      "seed": 64009,
+      "t_max": 1.5,
+      "n_points": 256,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 9.43689570931383e-15,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.0103029524088925e-14,
+      "integrated_equation_residual": 2.2206621846876384e-05
+    },
+    {
+      "fixture_id": "KS-A-10",
+      "family": "KS-A",
+      "params": {
+        "A": 2.5,
+        "tau": 0.6
+      },
+      "seed": 64010,
+      "t_max": 5.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.6707225880541188e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.6704606448092463e-12,
+      "integrated_equation_residual": 3.673034650886198e-05
+    },
+    {
+      "fixture_id": "KS-B-01",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.0,
+        "tau1": 0.1,
+        "A2": 0.5,
+        "tau2": 0.6
+      },
+      "seed": 64011,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 2.3581137043038325e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.99799241218069e-05
+    },
+    {
+      "fixture_id": "KS-B-02",
+      "family": "KS-B",
+      "params": {
+        "A1": 2.0,
+        "tau1": 0.05,
+        "A2": 0.3,
+        "tau2": 0.4
+      },
+      "seed": 64012,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 8.149037000748649e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.0001457030027014472
+    },
+    {
+      "fixture_id": "KS-B-03",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.5,
+        "tau1": 0.15,
+        "A2": 0.8,
+        "tau2": 0.8
+      },
+      "seed": 64013,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 9.11909436851488e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.00011358731358279694
+    },
+    {
+      "fixture_id": "KS-B-04",
+      "family": "KS-B",
+      "params": {
+        "A1": 3.0,
+        "tau1": 0.08,
+        "A2": 1.0,
+        "tau2": 0.5
+      },
+      "seed": 64014,
+      "t_max": 3.0,
+      "n_points": 512,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 2.3198110099542646e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.0001495105201709812
+    },
+    {
+      "fixture_id": "KS-B-05",
+      "family": "KS-B",
+      "params": {
+        "A1": 0.8,
+        "tau1": 0.2,
+        "A2": 0.4,
+        "tau2": 1.0
+      },
+      "seed": 64015,
+      "t_max": 5.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.0191847366058937e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.00010598814398410372
+    },
+    {
+      "fixture_id": "KS-B-06",
+      "family": "KS-B",
+      "params": {
+        "A1": 2.5,
+        "tau1": 0.12,
+        "A2": 0.6,
+        "tau2": 0.45
+      },
+      "seed": 64016,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.6903145549918008e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.0001612734284235362
+    },
+    {
+      "fixture_id": "KS-B-07",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.0,
+        "tau1": 0.07,
+        "A2": 1.0,
+        "tau2": 0.35
+      },
+      "seed": 64017,
+      "t_max": 2.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.5265566588595902e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.497253269674655e-05
+    },
+    {
+      "fixture_id": "KS-B-08",
+      "family": "KS-B",
+      "params": {
+        "A1": 4.0,
+        "tau1": 0.1,
+        "A2": 1.0,
+        "tau2": 0.3
+      },
+      "seed": 64018,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.3444800828210646e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.00010557826288981609
+    },
+    {
+      "fixture_id": "KS-B-09",
+      "family": "KS-B",
+      "params": {
+        "A1": 0.6,
+        "tau1": 0.25,
+        "A2": 0.3,
+        "tau2": 0.9
+      },
+      "seed": 64019,
+      "t_max": 4.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.5432100042289676e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 6.555839893074289e-05
+    },
+    {
+      "fixture_id": "KS-B-10",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.8,
+        "tau1": 0.18,
+        "A2": 0.9,
+        "tau2": 0.7
+      },
+      "seed": 64020,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 7.924216838262055e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.00010347470520621904
+    },
+    {
+      "fixture_id": "KS-C-01",
+      "family": "KS-C",
+      "params": {
+        "A": 1.5,
+        "gamma": 1.6,
+        "omega": 6.0
+      },
+      "seed": 64021,
+      "t_max": 3.4,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 8.22675261247241e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 5.0103718733512936e-05
+    },
+    {
+      "fixture_id": "KS-C-02",
+      "family": "KS-C",
+      "params": {
+        "A": 1.0,
+        "gamma": 1.0,
+        "omega": 4.0
+      },
+      "seed": 64022,
+      "t_max": 5.4,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.2589929099249275e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 7.804933096033917e-05
+    },
+    {
+      "fixture_id": "KS-C-03",
+      "family": "KS-C",
+      "params": {
+        "A": 3.0,
+        "gamma": 1.9,
+        "omega": 10.0
+      },
+      "seed": 64023,
+      "t_max": 2.75,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 7.227551890309769e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 6.588652121683469e-05
+    },
+    {
+      "fixture_id": "KS-C-04",
+      "family": "KS-C",
+      "params": {
+        "A": 2.0,
+        "gamma": 1.2,
+        "omega": 5.0
+      },
+      "seed": 64024,
+      "t_max": 4.5,
+      "n_points": 512,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.5432100042289676e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 6.269125948432652e-05
+    },
+    {
+      "fixture_id": "KS-C-05",
+      "family": "KS-C",
+      "params": {
+        "A": 4.0,
+        "gamma": 1.8,
+        "omega": 8.0
+      },
+      "seed": 64025,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.2922996006636822e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.600070345006095e-05
+    },
+    {
+      "fixture_id": "KS-C-06",
+      "family": "KS-C",
+      "params": {
+        "A": 1.2,
+        "gamma": 1.7,
+        "omega": 7.0
+      },
+      "seed": 64026,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 5.062616992290714e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 3.147982046644571e-05
+    },
+    {
+      "fixture_id": "KS-C-07",
+      "family": "KS-C",
+      "params": {
+        "A": 2.5,
+        "gamma": 2.2,
+        "omega": 9.0
+      },
+      "seed": 64027,
+      "t_max": 2.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 7.738254481637341e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 4.723522310040584e-05
+    },
+    {
+      "fixture_id": "KS-C-08",
+      "family": "KS-C",
+      "params": {
+        "A": 0.8,
+        "gamma": 0.9,
+        "omega": 3.0
+      },
+      "seed": 64028,
+      "t_max": 6.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 2.0339285811132868e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 7.1465915801594e-05
+    },
+    {
+      "fixture_id": "KS-C-09",
+      "family": "KS-C",
+      "params": {
+        "A": 5.0,
+        "gamma": 2.7,
+        "omega": 12.0
+      },
+      "seed": 64029,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 5.850875339774575e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 5.867756827435122e-05
+    },
+    {
+      "fixture_id": "KS-C-10",
+      "family": "KS-C",
+      "params": {
+        "A": 1.8,
+        "gamma": 1.55,
+        "omega": 5.5
+      },
+      "seed": 64030,
+      "t_max": 3.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "allow",
+      "max_abs_correlation_diff": 1.0191847366058937e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 5.9978318938946895e-05
+    },
+    {
+      "fixture_id": "KS-D-01",
+      "family": "KS-D",
+      "params": {
+        "A0": 0.1
+      },
+      "seed": 64031,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.8263168755083825e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.8246515409714448e-12,
+      "integrated_equation_residual": 3.91168395674768e-07
+    },
+    {
+      "fixture_id": "KS-D-02",
+      "family": "KS-D",
+      "params": {
+        "A0": 0.25
+      },
+      "seed": 64032,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.86106685617915e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.8602897000619123e-12,
+      "integrated_equation_residual": 2.1779588418313622e-06
+    },
+    {
+      "fixture_id": "KS-D-03",
+      "family": "KS-D",
+      "params": {
+        "A0": 0.5
+      },
+      "seed": 64033,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.8900436771218665e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.8913759447514167e-12,
+      "integrated_equation_residual": 1.7584500140443993e-06
+    },
+    {
+      "fixture_id": "KS-D-04",
+      "family": "KS-D",
+      "params": {
+        "A0": 1.0
+      },
+      "seed": 64034,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.899813639738568e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.9005907958558055e-12,
+      "integrated_equation_residual": 5.900608020859011e-06
+    },
+    {
+      "fixture_id": "KS-D-05",
+      "family": "KS-D",
+      "params": {
+        "A0": 2.0
+      },
+      "seed": 64035,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.9019230634853557e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.901812041182893e-12,
+      "integrated_equation_residual": 1.626133892274062e-05
+    },
+    {
+      "fixture_id": "KS-D-06",
+      "family": "KS-D",
+      "params": {
+        "A0": 0.05
+      },
+      "seed": 64036,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.8125501100030306e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.8134382884227307e-12,
+      "integrated_equation_residual": 3.1169523784235764e-07
+    },
+    {
+      "fixture_id": "KS-D-07",
+      "family": "KS-D",
+      "params": {
+        "A0": 0.75
+      },
+      "seed": 64037,
+      "t_max": 2.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.8932633238932794e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.892264123171117e-12,
+      "integrated_equation_residual": 7.616701925394764e-06
+    },
+    {
+      "fixture_id": "KS-D-08",
+      "family": "KS-D",
+      "params": {
+        "A0": 1.5
+      },
+      "seed": 64038,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.9081403124232565e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.907585200910944e-12,
+      "integrated_equation_residual": 1.1061900301312377e-05
+    },
+    {
+      "fixture_id": "KS-D-09",
+      "family": "KS-D",
+      "params": {
+        "A0": 3.0
+      },
+      "seed": 64039,
+      "t_max": 1.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.8948176361277547e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.8941515023129796e-12,
+      "integrated_equation_residual": 1.3049250994434658e-05
+    },
+    {
+      "fixture_id": "KS-D-10",
+      "family": "KS-D",
+      "params": {
+        "A0": 0.4
+      },
+      "seed": 64040,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.8844925619987407e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.8838264281839656e-12,
+      "integrated_equation_residual": 4.952983822859025e-06
+    },
+    {
+      "fixture_id": "KS-E-01",
+      "family": "KS-E",
+      "params": {
+        "A": 1.0,
+        "tau": 10.0
+      },
+      "seed": 64041,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 7.425171588693047e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 7.424061365668422e-13,
+      "integrated_equation_residual": 4.772136272368499e-06
+    },
+    {
+      "fixture_id": "KS-E-02",
+      "family": "KS-E",
+      "params": {
+        "A": 0.5,
+        "tau": 8.0
+      },
+      "seed": 64042,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 3.8613556796462944e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 3.8458125573015423e-13,
+      "integrated_equation_residual": 1.1393416314842142e-06
+    },
+    {
+      "fixture_id": "KS-E-03",
+      "family": "KS-E",
+      "params": {
+        "A": 2.0,
+        "tau": 15.0
+      },
+      "seed": 64043,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.4527268277220173e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.4516166046973922e-12,
+      "integrated_equation_residual": 3.3556193810069246e-05
+    },
+    {
+      "fixture_id": "KS-E-04",
+      "family": "KS-E",
+      "params": {
+        "A": 1.0,
+        "tau": 20.0
+      },
+      "seed": 64044,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.5012435738981367e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.4999113062685865e-12,
+      "integrated_equation_residual": 2.9626839368912528e-05
+    },
+    {
+      "fixture_id": "KS-E-05",
+      "family": "KS-E",
+      "params": {
+        "A": 0.3,
+        "tau": 6.0
+      },
+      "seed": 64045,
+      "t_max": 1.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 8.948397578478762e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 8.915090887740007e-14,
+      "integrated_equation_residual": 4.177116808001813e-08
+    },
+    {
+      "fixture_id": "KS-E-06",
+      "family": "KS-E",
+      "params": {
+        "A": 1.5,
+        "tau": 12.0
+      },
+      "seed": 64046,
+      "t_max": 2.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.3100631690576847e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.3115064589896974e-12,
+      "integrated_equation_residual": 1.663215421854325e-05
+    },
+    {
+      "fixture_id": "KS-E-07",
+      "family": "KS-E",
+      "params": {
+        "A": 0.8,
+        "tau": 25.0
+      },
+      "seed": 64047,
+      "t_max": 5.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.4694911953938572e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.4599432773820809e-12,
+      "integrated_equation_residual": 3.7498130229574045e-05
+    },
+    {
+      "fixture_id": "KS-E-08",
+      "family": "KS-E",
+      "params": {
+        "A": 3.0,
+        "tau": 18.0
+      },
+      "seed": 64048,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.5143442055887135e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.5139001163788635e-12,
+      "integrated_equation_residual": 5.2155107658879984e-05
+    },
+    {
+      "fixture_id": "KS-E-09",
+      "family": "KS-E",
+      "params": {
+        "A": 0.4,
+        "tau": 9.0
+      },
+      "seed": 64049,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 7.811737368079719e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 7.782038902170996e-13,
+      "integrated_equation_residual": 3.3483018955227095e-06
+    },
+    {
+      "fixture_id": "KS-E-10",
+      "family": "KS-E",
+      "params": {
+        "A": 1.2,
+        "tau": 30.0
+      },
+      "seed": 64050,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.4026557693114228e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.404432126150823e-12,
+      "integrated_equation_residual": 3.723265128852127e-05
+    },
+    {
+      "fixture_id": "KS-F-01",
+      "family": "KS-F",
+      "params": {
+        "A1": 2.0,
+        "tau1": 2.4,
+        "A2": -1.9,
+        "tau2": 2.52
+      },
+      "seed": 64051,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 9.9253938401489e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 4.655345111903575e-07
+    },
+    {
+      "fixture_id": "KS-F-02",
+      "family": "KS-F",
+      "params": {
+        "A1": 3.0,
+        "tau1": 3.6,
+        "A2": -2.85,
+        "tau2": 3.84
+      },
+      "seed": 64052,
+      "t_max": 2.5,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.2073675392798577e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.153089104985135e-07
+    },
+    {
+      "fixture_id": "KS-F-03",
+      "family": "KS-F",
+      "params": {
+        "A1": 1.5,
+        "tau1": 3.3,
+        "A2": -1.4,
+        "tau2": 3.52
+      },
+      "seed": 64053,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 3.022027073029676e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.82303557939268e-07
+    },
+    {
+      "fixture_id": "KS-F-04",
+      "family": "KS-F",
+      "params": {
+        "A1": 4.0,
+        "tau1": 2.4,
+        "A2": -3.8,
+        "tau2": 2.52
+      },
+      "seed": 64054,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 3.248512570053208e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 8.31825488711857e-07
+    },
+    {
+      "fixture_id": "KS-F-05",
+      "family": "KS-F",
+      "params": {
+        "A1": 2.5,
+        "tau1": 3.3,
+        "A2": -2.3,
+        "tau2": 3.56
+      },
+      "seed": 64055,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 2.0389245847241e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 1.475526605065891e-06
+    },
+    {
+      "fixture_id": "KS-F-06",
+      "family": "KS-F",
+      "params": {
+        "A1": 1.0,
+        "tau1": 1.2,
+        "A2": 1.0,
+        "tau2": 1.26
+      },
+      "seed": 64056,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.6456835894018695e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 2.6718345997878146e-06
+    },
+    {
+      "fixture_id": "KS-F-07",
+      "family": "KS-F",
+      "params": {
+        "A1": 2.0,
+        "tau1": 1.1,
+        "A2": 2.0,
+        "tau2": 1.16
+      },
+      "seed": 64057,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.215194611603465e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.970823292348996e-06
+    },
+    {
+      "fixture_id": "KS-F-08",
+      "family": "KS-F",
+      "params": {
+        "A1": 1.5,
+        "tau1": 2.4,
+        "A2": 1.5,
+        "tau2": 2.52
+      },
+      "seed": 64058,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 1.1295409052536343e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 5.6426939025966405e-05
+    },
+    {
+      "fixture_id": "KS-F-09",
+      "family": "KS-F",
+      "params": {
+        "A1": 5.0,
+        "tau1": 2.6,
+        "A2": -4.7,
+        "tau2": 2.82
+      },
+      "seed": 64059,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 2.377209540327385e-12,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 1.2607106736339802e-06
+    },
+    {
+      "fixture_id": "KS-F-10",
+      "family": "KS-F",
+      "params": {
+        "A1": 1.0,
+        "tau1": 5.0,
+        "A2": -0.95,
+        "tau2": 5.3
+      },
+      "seed": 64060,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": null,
+      "expected_gate": "reject",
+      "max_abs_correlation_diff": 4.076738946423575e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 8.875403229302581e-07
+    },
+    {
+      "fixture_id": "KS-A-01-n60",
+      "family": "KS-A",
+      "params": {
+        "A": 1.0,
+        "tau": 0.2
+      },
+      "seed": 64061,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 4.451994328746878e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 4.340972026284362e-14,
+      "integrated_equation_residual": 1.9080770012558368e-05
+    },
+    {
+      "fixture_id": "KS-A-01-n40",
+      "family": "KS-A",
+      "params": {
+        "A": 1.0,
+        "tau": 0.2
+      },
+      "seed": 64062,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 4.451994328746878e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 4.340972026284362e-14,
+      "integrated_equation_residual": 1.9080770012558368e-05
+    },
+    {
+      "fixture_id": "KS-A-02-n60",
+      "family": "KS-A",
+      "params": {
+        "A": 2.0,
+        "tau": 0.1
+      },
+      "seed": 64063,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 2.1649348980190553e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 2.1871393585115584e-14,
+      "integrated_equation_residual": 7.254910223519762e-05
+    },
+    {
+      "fixture_id": "KS-A-02-n40",
+      "family": "KS-A",
+      "params": {
+        "A": 2.0,
+        "tau": 0.1
+      },
+      "seed": 64064,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 2.1649348980190553e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 2.1871393585115584e-14,
+      "integrated_equation_residual": 7.254910223519762e-05
+    },
+    {
+      "fixture_id": "KS-A-03-n60",
+      "family": "KS-A",
+      "params": {
+        "A": 0.5,
+        "tau": 0.5
+      },
+      "seed": 64065,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.438849039914203e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.4377388168895777e-13,
+      "integrated_equation_residual": 2.3984531097975825e-05
+    },
+    {
+      "fixture_id": "KS-A-03-n40",
+      "family": "KS-A",
+      "params": {
+        "A": 0.5,
+        "tau": 0.5
+      },
+      "seed": 64066,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.438849039914203e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.4377388168895777e-13,
+      "integrated_equation_residual": 2.3984531097975825e-05
+    },
+    {
+      "fixture_id": "KS-A-04-n60",
+      "family": "KS-A",
+      "params": {
+        "A": 1.0,
+        "tau": 0.4
+      },
+      "seed": 64067,
+      "t_max": 4.0,
+      "n_points": 512,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.8629542353210127e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.851852005074761e-13,
+      "integrated_equation_residual": 2.799952343135459e-05
+    },
+    {
+      "fixture_id": "KS-A-04-n40",
+      "family": "KS-A",
+      "params": {
+        "A": 1.0,
+        "tau": 0.4
+      },
+      "seed": 64068,
+      "t_max": 4.0,
+      "n_points": 512,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.8629542353210127e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": 1.851852005074761e-13,
+      "integrated_equation_residual": 2.799952343135459e-05
+    },
+    {
+      "fixture_id": "KS-B-01-n60",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.0,
+        "tau1": 0.1,
+        "A2": 0.5,
+        "tau2": 0.6
+      },
+      "seed": 64069,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 2.3581137043038325e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.99799241218069e-05
+    },
+    {
+      "fixture_id": "KS-B-01-n40",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.0,
+        "tau1": 0.1,
+        "A2": 0.5,
+        "tau2": 0.6
+      },
+      "seed": 64070,
+      "t_max": 3.0,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 2.3581137043038325e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 9.99799241218069e-05
+    },
+    {
+      "fixture_id": "KS-B-02-n60",
+      "family": "KS-B",
+      "params": {
+        "A1": 2.0,
+        "tau1": 0.05,
+        "A2": 0.3,
+        "tau2": 0.4
+      },
+      "seed": 64071,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 8.149037000748649e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.0001457030027014472
+    },
+    {
+      "fixture_id": "KS-B-02-n40",
+      "family": "KS-B",
+      "params": {
+        "A1": 2.0,
+        "tau1": 0.05,
+        "A2": 0.3,
+        "tau2": 0.4
+      },
+      "seed": 64072,
+      "t_max": 2.0,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 8.149037000748649e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.0001457030027014472
+    },
+    {
+      "fixture_id": "KS-B-03-n60",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.5,
+        "tau1": 0.15,
+        "A2": 0.8,
+        "tau2": 0.8
+      },
+      "seed": 64073,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 9.11909436851488e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.00011358731358279694
+    },
+    {
+      "fixture_id": "KS-B-03-n40",
+      "family": "KS-B",
+      "params": {
+        "A1": 1.5,
+        "tau1": 0.15,
+        "A2": 0.8,
+        "tau2": 0.8
+      },
+      "seed": 64074,
+      "t_max": 4.0,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 9.11909436851488e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.00011358731358279694
+    },
+    {
+      "fixture_id": "KS-B-04-n60",
+      "family": "KS-B",
+      "params": {
+        "A1": 3.0,
+        "tau1": 0.08,
+        "A2": 1.0,
+        "tau2": 0.5
+      },
+      "seed": 64075,
+      "t_max": 3.0,
+      "n_points": 512,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 2.3198110099542646e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.0001495105201709812
+    },
+    {
+      "fixture_id": "KS-B-04-n40",
+      "family": "KS-B",
+      "params": {
+        "A1": 3.0,
+        "tau1": 0.08,
+        "A2": 1.0,
+        "tau2": 0.5
+      },
+      "seed": 64076,
+      "t_max": 3.0,
+      "n_points": 512,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 2.3198110099542646e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 0.0001495105201709812
+    },
+    {
+      "fixture_id": "KS-C-01-n60",
+      "family": "KS-C",
+      "params": {
+        "A": 1.5,
+        "gamma": 1.6,
+        "omega": 6.0
+      },
+      "seed": 64077,
+      "t_max": 3.4,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 8.22675261247241e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 5.0103718733512936e-05
+    },
+    {
+      "fixture_id": "KS-C-01-n40",
+      "family": "KS-C",
+      "params": {
+        "A": 1.5,
+        "gamma": 1.6,
+        "omega": 6.0
+      },
+      "seed": 64078,
+      "t_max": 3.4,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 8.22675261247241e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 5.0103718733512936e-05
+    },
+    {
+      "fixture_id": "KS-C-02-n60",
+      "family": "KS-C",
+      "params": {
+        "A": 1.0,
+        "gamma": 1.0,
+        "omega": 4.0
+      },
+      "seed": 64079,
+      "t_max": 5.4,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.2589929099249275e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 7.804933096033917e-05
+    },
+    {
+      "fixture_id": "KS-C-02-n40",
+      "family": "KS-C",
+      "params": {
+        "A": 1.0,
+        "gamma": 1.0,
+        "omega": 4.0
+      },
+      "seed": 64080,
+      "t_max": 5.4,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.2589929099249275e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 7.804933096033917e-05
+    },
+    {
+      "fixture_id": "KS-C-03-n60",
+      "family": "KS-C",
+      "params": {
+        "A": 3.0,
+        "gamma": 1.9,
+        "omega": 10.0
+      },
+      "seed": 64081,
+      "t_max": 2.75,
+      "n_points": 401,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 7.227551890309769e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 6.588652121683469e-05
+    },
+    {
+      "fixture_id": "KS-C-03-n40",
+      "family": "KS-C",
+      "params": {
+        "A": 3.0,
+        "gamma": 1.9,
+        "omega": 10.0
+      },
+      "seed": 64082,
+      "t_max": 2.75,
+      "n_points": 401,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 7.227551890309769e-14,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 6.588652121683469e-05
+    },
+    {
+      "fixture_id": "KS-C-04-n60",
+      "family": "KS-C",
+      "params": {
+        "A": 2.0,
+        "gamma": 1.2,
+        "omega": 5.0
+      },
+      "seed": 64083,
+      "t_max": 4.5,
+      "n_points": 512,
+      "noise_snr_db": 60.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.5432100042289676e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 6.269125948432652e-05
+    },
+    {
+      "fixture_id": "KS-C-04-n40",
+      "family": "KS-C",
+      "params": {
+        "A": 2.0,
+        "gamma": 1.2,
+        "omega": 5.0
+      },
+      "seed": 64084,
+      "t_max": 4.5,
+      "n_points": 512,
+      "noise_snr_db": 40.0,
+      "expected_gate": "allow_or_reject_unstable",
+      "max_abs_correlation_diff": 1.5432100042289676e-13,
+      "max_abs_kernel_diff": 0.0,
+      "max_abs_analytic_diff": null,
+      "integrated_equation_residual": 6.269125948432652e-05
+    }
+  ]
+}

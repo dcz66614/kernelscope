@@ -1,0 +1,12 @@
+d2       tuning       n=72 mean  3.47% max  10.77% over5 16/72 | oracle mean  3.00% max   7.44% over 10
+d2       validation   n=72 mean  3.52% max  11.55% over5 15/72 | oracle mean  3.00% max  11.24% over 8
+d2       gate         n=12 mean  3.32% max   6.24% over5 3/12 | oracle mean  2.84% max   5.40% over 2
+d2       noiselessABC n=30 mean  0.30% max   1.00% over5 0/30 | oracle mean  0.20% max   0.93% over 0
+cont     tuning       n=72 mean  7.24% max  25.24% over5 40/72 | oracle mean  6.33% max  22.04% over 36
+cont     validation   n=72 mean  6.96% max  27.31% over5 37/72 | oracle mean  6.35% max  24.49% over 34
+cont     gate         n=12 mean  7.57% max  19.37% over5 7/12 | oracle mean  7.20% max  18.98% over 7
+cont     noiselessABC n=30 mean  0.30% max   1.01% over5 0/30 | oracle mean  0.26% max   0.93% over 0
+contw2   tuning       n=72 mean  3.29% max  13.17% over5 14/72 | oracle mean  2.58% max   8.23% over 10
+contw2   validation   n=72 mean  3.67% max  17.42% over5 16/72 | oracle mean  2.78% max  17.08% over 10
+contw2   gate         n=12 mean  4.05% max  13.27% over5 4/12 | oracle mean  3.19% max   8.51% over 3
+contw2   noiselessABC n=30 mean  0.30% max   0.91% over5 0/30 | oracle mean  0.18% max   0.58% over 0

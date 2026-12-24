@@ -1,0 +1,1014 @@
+{
+  "summary": {
+    "n_gate_passing": 30,
+    "gate_rmse": 0.05,
+    "gate_spectrum_error": 0.05,
+    "max_rmse_full": {
+      "2x": 0.0022019157690875337,
+      "3x": 0.00384330632480872,
+      "5x": 0.005511682826196602
+    },
+    "max_rmse_extrapolation": {
+      "2x": 0.0031151192374650866,
+      "3x": 0.0047089323661599165,
+      "5x": 0.006163751587554475
+    },
+    "max_spectrum_error_rectangular": 0.009678574584103553,
+    "max_spectrum_error_hann": 0.004254221422421817,
+    "truth": "independent Oracle RK4 auxiliary-state ODE extended to 5x (tests/numerical/oracle_forward.py)",
+    "method": "BDF2 + trapezoid convolution, finite-support kernel (T_K=t_max, cosine taper over final 10%)",
+    "pass": true
+  },
+  "fixtures": [
+    {
+      "fixture_id": "KS-A-01",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 8.983541377842123e-06,
+          "rmse_extrapolation": 1.0852647125704806e-05,
+          "end_amplitude": 0.4537225480368362,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.5652959412764605e-05,
+          "rmse_extrapolation": 1.859876489447565e-05,
+          "end_amplitude": 0.29890060239184874,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 2.096734260453806e-05,
+          "rmse_extrapolation": 2.3213231740438314e-05,
+          "end_amplitude": 0.1297178214204229,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        }
+      },
+      "spectrum_error_rectangular": 3.99076407232734e-05,
+      "spectrum_error_hann": 1.659924291981606e-05
+    },
+    {
+      "fixture_id": "KS-A-02",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 9.240790805560494e-06,
+          "rmse_extrapolation": 6.3004513547478644e-06,
+          "end_amplitude": 0.4513001919803232,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 7.931262536039816e-06,
+          "rmse_extrapolation": 5.365156841733816e-06,
+          "end_amplitude": 0.30000395948714803,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 6.331521927116732e-06,
+          "rmse_extrapolation": 4.160494180535678e-06,
+          "end_amplitude": 0.13257142464653543,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        }
+      },
+      "spectrum_error_rectangular": 1.2088010242154423e-05,
+      "spectrum_error_hann": 1.2398716240924565e-05
+    },
+    {
+      "fixture_id": "KS-A-03",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0001100756505406756,
+          "rmse_extrapolation": 0.00015530104992968926,
+          "end_amplitude": 0.11612493005221519,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00014018185472267048,
+          "rmse_extrapolation": 0.0001715470946485257,
+          "end_amplitude": 0.036062856881703055,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00012033685323568704,
+          "rmse_extrapolation": 0.00013443941054635557,
+          "end_amplitude": 0.003477997301055986,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        }
+      },
+      "spectrum_error_rectangular": 0.00036837660836616865,
+      "spectrum_error_hann": 0.00021458192653929034
+    },
+    {
+      "fixture_id": "KS-A-04",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 2.069491585190506e-05,
+          "rmse_extrapolation": 2.641352364829906e-05,
+          "end_amplitude": 0.024448340426661583,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.974781351281458e-05,
+          "rmse_extrapolation": 2.2482978062949637e-05,
+          "end_amplitude": 0.003313169794316005,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.5439999350654146e-05,
+          "rmse_extrapolation": 1.6067914069898288e-05,
+          "end_amplitude": 6.084597737179977e-05,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        }
+      },
+      "spectrum_error_rectangular": 5.69166547178386e-05,
+      "spectrum_error_hann": 4.204797570579373e-05
+    },
+    {
+      "fixture_id": "KS-A-05",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.633071417914781e-05,
+          "rmse_extrapolation": 4.830458972960247e-06,
+          "end_amplitude": 0.09585515983832883,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.3367860693108955e-05,
+          "rmse_extrapolation": 3.5936054251467953e-06,
+          "end_amplitude": 0.028488646503437704,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.035921814161134e-05,
+          "rmse_extrapolation": 2.5552611486950803e-06,
+          "end_amplitude": 0.0025164277035923974,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        }
+      },
+      "spectrum_error_rectangular": 3.0477053205641295e-05,
+      "spectrum_error_hann": 3.098274168022453e-05
+    },
+    {
+      "fixture_id": "KS-A-06",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.4525704901702844e-05,
+          "rmse_extrapolation": 1.7460211221331528e-05,
+          "end_amplitude": 0.22915586321024245,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 2.0078723218770048e-05,
+          "rmse_extrapolation": 2.3375334713718445e-05,
+          "end_amplitude": 0.10495619089934499,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.9799966858525403e-05,
+          "rmse_extrapolation": 2.146807405524593e-05,
+          "end_amplitude": 0.022017207468522464,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        }
+      },
+      "spectrum_error_rectangular": 5.1133844205286955e-05,
+      "spectrum_error_hann": 2.684390585053518e-05
+    },
+    {
+      "fixture_id": "KS-A-07",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.2609961516666423e-05,
+          "rmse_extrapolation": 2.3326037045592232e-06,
+          "end_amplitude": 0.09174454833768726,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 1.0415846895706522e-05,
+          "rmse_extrapolation": 2.526071816681206e-06,
+          "end_amplitude": 0.026114090407154244,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 8.10471840437702e-06,
+          "rmse_extrapolation": 1.9759663166126623e-06,
+          "end_amplitude": 0.0021157491540247206,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        }
+      },
+      "spectrum_error_rectangular": 2.2785071479635493e-05,
+      "spectrum_error_hann": 2.3290381323284403e-05
+    },
+    {
+      "fixture_id": "KS-A-08",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 5.083304147433402e-05,
+          "rmse_extrapolation": 2.226985648237158e-05,
+          "end_amplitude": 4.157462232184215e-05,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 4.151461570532463e-05,
+          "rmse_extrapolation": 1.5751014430730122e-05,
+          "end_amplitude": 2.6141831474628054e-07,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 3.2162439538938755e-05,
+          "rmse_extrapolation": 1.1137649473644245e-05,
+          "end_amplitude": 9.84675242603327e-12,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        }
+      },
+      "spectrum_error_rectangular": 0.0001945835318927988,
+      "spectrum_error_hann": 0.0001919224222241495
+    },
+    {
+      "fixture_id": "KS-A-09",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 4.855887090604435e-06,
+          "rmse_extrapolation": 3.7826504461639947e-06,
+          "end_amplitude": 0.811337083941898,
+          "kernel_support_time": 1.5,
+          "taper_start_time": 1.35
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 4.265970714067134e-06,
+          "rmse_extrapolation": 3.2957230952220176e-06,
+          "end_amplitude": 0.7275879476333352,
+          "kernel_support_time": 1.5,
+          "taper_start_time": 1.35
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 3.442229676803804e-06,
+          "rmse_extrapolation": 2.566509718523869e-06,
+          "end_amplitude": 0.5851319811501706,
+          "kernel_support_time": 1.5,
+          "taper_start_time": 1.35
+        }
+      },
+      "spectrum_error_rectangular": 4.178537335860024e-06,
+      "spectrum_error_hann": 5.067307012766031e-06
+    },
+    {
+      "fixture_id": "KS-A-10",
+      "family": "KS-A",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 9.410135699204462e-05,
+          "rmse_extrapolation": 0.00011175519905288598,
+          "end_amplitude": 0.0002765052493588502,
+          "kernel_support_time": 5.0,
+          "taper_start_time": 4.5
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 7.698152083473839e-05,
+          "rmse_extrapolation": 7.921563959489063e-05,
+          "end_amplitude": 3.7136713387435998e-06,
+          "kernel_support_time": 5.0,
+          "taper_start_time": 4.5
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 5.9639665696479836e-05,
+          "rmse_extrapolation": 5.60140538674061e-05,
+          "end_amplitude": 3.2766764323781927e-10,
+          "kernel_support_time": 5.0,
+          "taper_start_time": 4.5
+        }
+      },
+      "spectrum_error_rectangular": 0.0003711991991360477,
+      "spectrum_error_hann": 0.0003320916110164781
+    },
+    {
+      "fixture_id": "KS-B-01",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0014566096353326927,
+          "rmse_extrapolation": 0.002061164623586856,
+          "end_amplitude": 0.06331158201130015,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0017929266511013476,
+          "rmse_extrapolation": 0.0021967551593876544,
+          "end_amplitude": 0.013019418670989874,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0014652688703969128,
+          "rmse_extrapolation": 0.001638604887693424,
+          "end_amplitude": 0.0005502753671540833,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        }
+      },
+      "spectrum_error_rectangular": 0.004799653442494111,
+      "spectrum_error_hann": 0.0029401118115169912
+    },
+    {
+      "fixture_id": "KS-B-02",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0005399707169801415,
+          "rmse_extrapolation": 0.0007640114948974594,
+          "end_amplitude": 0.42084257778815465,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0010384359135980979,
+          "rmse_extrapolation": 0.0012723189863047197,
+          "end_amplitude": 0.2648008147943309,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.001362367895398595,
+          "rmse_extrapolation": 0.0015235418783853122,
+          "end_amplitude": 0.10483796422531155,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        }
+      },
+      "spectrum_error_rectangular": 0.0027532104144151054,
+      "spectrum_error_hann": 0.0011082416864677622
+    },
+    {
+      "fixture_id": "KS-B-03",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0015535859410443337,
+          "rmse_extrapolation": 0.002198059773730611,
+          "end_amplitude": 0.002901305350045965,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0012773972945619274,
+          "rmse_extrapolation": 0.0015648458466193565,
+          "end_amplitude": 0.00016289440563934028,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0009896802084647244,
+          "rmse_extrapolation": 0.001106566467242523,
+          "end_amplitude": 4.6028802124058454e-07,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        }
+      },
+      "spectrum_error_rectangular": 0.004800286993271734,
+      "spectrum_error_hann": 0.0038240424726644255
+    },
+    {
+      "fixture_id": "KS-B-04",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0005668759885314203,
+          "rmse_extrapolation": 0.0008017625462893837,
+          "end_amplitude": 0.0002479040652212267,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0005000116156015977,
+          "rmse_extrapolation": 0.0006123812753522804,
+          "end_amplitude": 3.931976871338821e-05,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0003874095015928783,
+          "rmse_extrapolation": 0.00043307674444180606,
+          "end_amplitude": 2.3518471141040532e-08,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        }
+      },
+      "spectrum_error_rectangular": 0.0016642347813897143,
+      "spectrum_error_hann": 0.001246764683273833
+    },
+    {
+      "fixture_id": "KS-B-05",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0015636522984807132,
+          "rmse_extrapolation": 0.002212432685869418,
+          "end_amplitude": 0.0006512685588153679,
+          "kernel_support_time": 5.0,
+          "taper_start_time": 4.5
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0013057697258016707,
+          "rmse_extrapolation": 0.001599702341693844,
+          "end_amplitude": 8.449812821259461e-05,
+          "kernel_support_time": 5.0,
+          "taper_start_time": 4.5
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0010118828901909884,
+          "rmse_extrapolation": 0.0011314618345202772,
+          "end_amplitude": 3.1581034193755635e-07,
+          "kernel_support_time": 5.0,
+          "taper_start_time": 4.5
+        }
+      },
+      "spectrum_error_rectangular": 0.004580037870482732,
+      "spectrum_error_hann": 0.003554243049926949
+    },
+    {
+      "fixture_id": "KS-B-06",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0002014195950949149,
+          "rmse_extrapolation": 0.0002834653816713053,
+          "end_amplitude": 0.0183928153934364,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00019890267995473947,
+          "rmse_extrapolation": 0.00024279335386929855,
+          "end_amplitude": 0.0021012686904009117,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00015545579230444388,
+          "rmse_extrapolation": 0.0001732082738063152,
+          "end_amplitude": 2.7423299115012684e-05,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        }
+      },
+      "spectrum_error_rectangular": 0.0006112628749686066,
+      "spectrum_error_hann": 0.00042871209827817486
+    },
+    {
+      "fixture_id": "KS-B-07",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00020612506982910749,
+          "rmse_extrapolation": 0.0002912411026593403,
+          "end_amplitude": 0.10307807919707059,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0002599801110821876,
+          "rmse_extrapolation": 0.0003183378871681825,
+          "end_amplitude": 0.029968156406065777,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00022054286631968543,
+          "rmse_extrapolation": 0.00024650428470176426,
+          "end_amplitude": 0.0025330668059186765,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        }
+      },
+      "spectrum_error_rectangular": 0.000692426704809504,
+      "spectrum_error_hann": 0.0004081683231617583
+    },
+    {
+      "fixture_id": "KS-B-08",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00017541020709291926,
+          "rmse_extrapolation": 0.00024711388896796595,
+          "end_amplitude": 0.0446662397426562,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00019204928698065917,
+          "rmse_extrapolation": 0.00023472522656836737,
+          "end_amplitude": 0.008445811343136914,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00015341813342858136,
+          "rmse_extrapolation": 0.00017116901873363456,
+          "end_amplitude": 0.0003019699619858003,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        }
+      },
+      "spectrum_error_rectangular": 0.0005535383309803086,
+      "spectrum_error_hann": 0.00036242272302732496
+    },
+    {
+      "fixture_id": "KS-B-09",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0014056069239749998,
+          "rmse_extrapolation": 0.0019889257004531906,
+          "end_amplitude": 0.0017757307538488506,
+          "kernel_support_time": 4.5,
+          "taper_start_time": 4.05
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0013369217837742415,
+          "rmse_extrapolation": 0.0016379823614493837,
+          "end_amplitude": 9.665168476841384e-05,
+          "kernel_support_time": 4.5,
+          "taper_start_time": 4.05
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0010371187387590397,
+          "rmse_extrapolation": 0.0011597618176839043,
+          "end_amplitude": 4.622222099853925e-09,
+          "kernel_support_time": 4.5,
+          "taper_start_time": 4.05
+        }
+      },
+      "spectrum_error_rectangular": 0.004084389288315786,
+      "spectrum_error_hann": 0.002928284990507611
+    },
+    {
+      "fixture_id": "KS-B-10",
+      "family": "KS-B",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0006540425950385014,
+          "rmse_extrapolation": 0.0009244379627589431,
+          "end_amplitude": 0.0011713857259744382,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0005357825578689039,
+          "rmse_extrapolation": 0.0006556977927266213,
+          "end_amplitude": 3.3617465447679544e-05,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0004150890312115851,
+          "rmse_extrapolation": 0.000463653413626666,
+          "end_amplitude": 1.2012496347345795e-08,
+          "kernel_support_time": 4.0,
+          "taper_start_time": 3.6
+        }
+      },
+      "spectrum_error_rectangular": 0.0021415443107352674,
+      "spectrum_error_hann": 0.0017377165395669693
+    },
+    {
+      "fixture_id": "KS-C-01",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00023901293216660818,
+          "rmse_extrapolation": 0.00033667561688325226,
+          "end_amplitude": 0.6414987485520677,
+          "kernel_support_time": 3.4,
+          "taper_start_time": 3.06
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0005423700581453797,
+          "rmse_extrapolation": 0.0006638396685552325,
+          "end_amplitude": 0.5221778877788031,
+          "kernel_support_time": 3.4,
+          "taper_start_time": 3.06
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0009528009514382487,
+          "rmse_extrapolation": 0.001065107784299491,
+          "end_amplitude": 0.34599024048565613,
+          "kernel_support_time": 3.4,
+          "taper_start_time": 3.06
+        }
+      },
+      "spectrum_error_rectangular": 0.001165221438742051,
+      "spectrum_error_hann": 0.0005027901631245465
+    },
+    {
+      "fixture_id": "KS-C-02",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00212838452133181,
+          "rmse_extrapolation": 0.0030115637837165627,
+          "end_amplitude": 0.5146127691968138,
+          "kernel_support_time": 5.4,
+          "taper_start_time": 4.86
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00384330632480872,
+          "rmse_extrapolation": 0.0047089323661599165,
+          "end_amplitude": 0.37721442951609707,
+          "kernel_support_time": 5.4,
+          "taper_start_time": 4.86
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.005511682826196602,
+          "rmse_extrapolation": 0.006163751587554475,
+          "end_amplitude": 0.20267658787583082,
+          "kernel_support_time": 5.4,
+          "taper_start_time": 4.86
+        }
+      },
+      "spectrum_error_rectangular": 0.00893223854104293,
+      "spectrum_error_hann": 0.004098731647555117
+    },
+    {
+      "fixture_id": "KS-C-03",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0011281645459566393,
+          "rmse_extrapolation": 0.0015960486379783733,
+          "end_amplitude": 0.722518634061487,
+          "kernel_support_time": 2.75,
+          "taper_start_time": 2.475
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0023236776355358042,
+          "rmse_extrapolation": 0.0028469818086204165,
+          "end_amplitude": 0.6212881100439637,
+          "kernel_support_time": 2.75,
+          "taper_start_time": 2.475
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.004105402987049284,
+          "rmse_extrapolation": 0.004591091459167409,
+          "end_amplitude": 0.45938947367758565,
+          "kernel_support_time": 2.75,
+          "taper_start_time": 2.475
+        }
+      },
+      "spectrum_error_rectangular": 0.004551717178430387,
+      "spectrum_error_hann": 0.001998217579852635
+    },
+    {
+      "fixture_id": "KS-C-04",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0022019157690875337,
+          "rmse_extrapolation": 0.0031151192374650866,
+          "end_amplitude": 0.43078654614566436,
+          "kernel_support_time": 4.5,
+          "taper_start_time": 4.05
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00363817351544867,
+          "rmse_extrapolation": 0.004457153574089814,
+          "end_amplitude": 0.29103692180254304,
+          "kernel_support_time": 4.5,
+          "taper_start_time": 4.05
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.004688707096252033,
+          "rmse_extrapolation": 0.005243102761634151,
+          "end_amplitude": 0.13283719157215146,
+          "kernel_support_time": 4.5,
+          "taper_start_time": 4.05
+        }
+      },
+      "spectrum_error_rectangular": 0.009678574584103553,
+      "spectrum_error_hann": 0.004254221422421817
+    },
+    {
+      "fixture_id": "KS-C-05",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0010515684350284429,
+          "rmse_extrapolation": 0.0014868408438122652,
+          "end_amplitude": 0.5179262637509155,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0020246057346479857,
+          "rmse_extrapolation": 0.0024802894559464847,
+          "end_amplitude": 0.38377804956043887,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0030044124274532934,
+          "rmse_extrapolation": 0.0033597386529149375,
+          "end_amplitude": 0.21071954826063732,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        }
+      },
+      "spectrum_error_rectangular": 0.00486173002457654,
+      "spectrum_error_hann": 0.002133555453520053
+    },
+    {
+      "fixture_id": "KS-C-06",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0009270125104092977,
+          "rmse_extrapolation": 0.0013116969708091247,
+          "end_amplitude": 0.7753390218123843,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0019678900500419002,
+          "rmse_extrapolation": 0.0024111357696236613,
+          "end_amplitude": 0.6887583786642666,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0036455704293095297,
+          "rmse_extrapolation": 0.004076881173412495,
+          "end_amplitude": 0.5435223651373576,
+          "kernel_support_time": 3.0,
+          "taper_start_time": 2.7
+        }
+      },
+      "spectrum_error_rectangular": 0.0037782322938787046,
+      "spectrum_error_hann": 0.0016332435906883523
+    },
+    {
+      "fixture_id": "KS-C-07",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0010054453124734614,
+          "rmse_extrapolation": 0.0014225252357932322,
+          "end_amplitude": 0.7109320445202819,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0019380084878573068,
+          "rmse_extrapolation": 0.0023744715814572677,
+          "end_amplitude": 0.6064089086205416,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.003281530474814418,
+          "rmse_extrapolation": 0.0036697528044934277,
+          "end_amplitude": 0.4412050928256697,
+          "kernel_support_time": 2.5,
+          "taper_start_time": 2.25
+        }
+      },
+      "spectrum_error_rectangular": 0.0037180996975205017,
+      "spectrum_error_hann": 0.0017429484453212296
+    },
+    {
+      "fixture_id": "KS-C-08",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.001956338242590582,
+          "rmse_extrapolation": 0.0027680872272001157,
+          "end_amplitude": 0.41413297282734823,
+          "kernel_support_time": 6.0,
+          "taper_start_time": 5.4
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0033693217056036708,
+          "rmse_extrapolation": 0.00412817073288465,
+          "end_amplitude": 0.2771743240441135,
+          "kernel_support_time": 6.0,
+          "taper_start_time": 5.4
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.004366314327273039,
+          "rmse_extrapolation": 0.004882862528399851,
+          "end_amplitude": 0.12415947876842715,
+          "kernel_support_time": 6.0,
+          "taper_start_time": 5.4
+        }
+      },
+      "spectrum_error_rectangular": 0.009344421129438394,
+      "spectrum_error_hann": 0.003966586915265073
+    },
+    {
+      "fixture_id": "KS-C-09",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0006672737349938377,
+          "rmse_extrapolation": 0.0009435876410829988,
+          "end_amplitude": 0.6880465406208958,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0014116842580616888,
+          "rmse_extrapolation": 0.0017294906028184258,
+          "end_amplitude": 0.5800141230506771,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.002470528304027045,
+          "rmse_extrapolation": 0.0027627678741722057,
+          "end_amplitude": 0.41217355780053666,
+          "kernel_support_time": 2.0,
+          "taper_start_time": 1.8
+        }
+      },
+      "spectrum_error_rectangular": 0.0028474541407777255,
+      "spectrum_error_hann": 0.0012739653748084978
+    },
+    {
+      "fixture_id": "KS-C-10",
+      "family": "KS-C",
+      "noise_snr_db": null,
+      "horizons": {
+        "2x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0015227430072131999,
+          "rmse_extrapolation": 0.0021518694587293954,
+          "end_amplitude": 0.542330660646597,
+          "kernel_support_time": 3.5,
+          "taper_start_time": 3.15
+        },
+        "3x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.0027001310679104986,
+          "rmse_extrapolation": 0.0033061950888721332,
+          "end_amplitude": 0.4099379599273084,
+          "kernel_support_time": 3.5,
+          "taper_start_time": 3.15
+        },
+        "5x": {
+          "status": "EXTRAPOLATION_ALLOWED",
+          "rmse_full": 0.00391111881212738,
+          "rmse_extrapolation": 0.004372457178448946,
+          "end_amplitude": 0.23422106090163392,
+          "kernel_support_time": 3.5,
+          "taper_start_time": 3.15
+        }
+      },
+      "spectrum_error_rectangular": 0.0061507542320524715,
+      "spectrum_error_hann": 0.0028415862147984886
+    }
+  ]
+}
